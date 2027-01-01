@@ -4,60 +4,60 @@
     "sports_fan": {
       "fan": {
         "headline": {
-          "solved": 9,
-          "missed": 1
+          "solved": 12,
+          "missed": 0
         },
         "hinted": {
           "solved": 3,
-          "missed": 1
+          "missed": 0
         },
         "deep": {
-          "solved": 0,
-          "missed": 1
+          "solved": 4,
+          "missed": 0
         }
       },
       "outsider": {
         "headline": {
-          "solved": 12,
-          "missed": 2
+          "solved": 7,
+          "missed": 0
         },
         "hinted": {
-          "solved": 0,
-          "missed": 5
+          "solved": 2,
+          "missed": 0
         },
         "deep": {
-          "solved": 1,
-          "missed": 2
+          "solved": 3,
+          "missed": 9
         }
       }
     },
     "entertainment_fan": {
       "fan": {
         "headline": {
-          "solved": 7,
-          "missed": 1
+          "solved": 2,
+          "missed": 0
         },
         "hinted": {
-          "solved": 4,
+          "solved": 2,
           "missed": 0
         },
         "deep": {
-          "solved": 1,
-          "missed": 0
+          "solved": 6,
+          "missed": 1
         }
       },
       "outsider": {
         "headline": {
-          "solved": 13,
-          "missed": 3
+          "solved": 17,
+          "missed": 0
         },
         "hinted": {
-          "solved": 0,
-          "missed": 5
+          "solved": 1,
+          "missed": 2
         },
         "deep": {
-          "solved": 1,
-          "missed": 4
+          "solved": 4,
+          "missed": 5
         }
       }
     },
@@ -65,39 +65,39 @@
       "fan": {
         "headline": {
           "solved": 5,
-          "missed": 1
+          "missed": 0
         },
         "hinted": {
-          "solved": 2,
+          "solved": 0,
           "missed": 0
         },
         "deep": {
-          "solved": 4,
+          "solved": 5,
           "missed": 0
         }
       },
       "outsider": {
         "headline": {
-          "solved": 16,
-          "missed": 2
+          "solved": 14,
+          "missed": 0
         },
         "hinted": {
-          "solved": 0,
-          "missed": 8
+          "solved": 2,
+          "missed": 3
         },
         "deep": {
-          "solved": 0,
-          "missed": 2
+          "solved": 5,
+          "missed": 6
         }
       }
     }
   },
   "playbook": [
-    "Choose a distinctive, non‑generic word from the headline as the answer.",
-    "Phrase the headline clue using a recognizable word or phrase from that headline, without using the answer itself.",
-    "Keep every clue to fourteen words or fewer.",
-    "For hinted clues, embed an exact phrase from the headline; the answer must not appear in the headline and crossing letters complete it.",
-    "For deep clues, ensure the answer never appears in the headline and the clue contains no wording that appears in the headline; only article‑body facts should be used.",
-    "Ensure the answer is a single word of three to nine letters that appears somewhere in the article."
+    "Describe the headline story plainly enough that a headline-only solver can recognise it and supply the missing headline word.",
+    "For headline clues, use the story's distinctive dispute, ranking, claim, or decisive event rather than generic topic wording.",
+    "Anchor every deep clue in a body detail absent from the headline and unnecessary to anyone who only saw it.",
+    "Avoid deep clues solvable from a named person, team, employer, role label, or other easily recognised identifier; use a less exposed body detail instead.",
+    "For deep clues with unfamiliar answers, include a concrete article detail that strongly points to that printed word.",
+    "Phrase every clue so one printed article word fits better than any plausible alternative."
   ]
 }

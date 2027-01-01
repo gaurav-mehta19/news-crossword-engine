@@ -13,7 +13,8 @@ import type { Logger } from "../application/ports";
 import type { AppConfig } from "../infrastructure/config/env";
 import { LlmDecisionModel } from "../infrastructure/decision/llmDecisionModel";
 import { CachedTextModel } from "../infrastructure/llm/cachedTextModel";
-import { GroqTextModel } from "../infrastructure/llm/groqTextModel";
+import { ChatCompletionsTextModel } from "../infrastructure/llm/chatCompletionsTextModel";
+import { providerFor } from "../infrastructure/llm/providers";
 import { CachedNewsSource } from "../infrastructure/news/cachedNewsSource";
 import { GuardianNewsSource } from "../infrastructure/news/guardianNewsSource";
 import { FileDocumentStore } from "../infrastructure/storage/fileDocumentStore";
@@ -32,9 +33,13 @@ export const buildContainer = (config: AppConfig, logger: Logger): Container => 
     cacheStore,
   );
   const textModel = new CachedTextModel(
-    new GroqTextModel(config.groqApiKey, config.models, logger),
+    new ChatCompletionsTextModel(
+      providerFor(config.llmProvider, config.llmApiKey),
+      config.models,
+      logger,
+    ),
     cacheStore,
-    JSON.stringify(config.models),
+    (role) => `${config.llmProvider}:${config.models[role]}`,
   );
   const decisionModel = new LlmDecisionModel(textModel);
 

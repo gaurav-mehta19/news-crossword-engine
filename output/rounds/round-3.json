@@ -2,80 +2,38 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-26",
   "grid": [
-    "#W##D#B##",
-    "BACKROOMS",
-    "#N##A#U##",
-    "#DEFIANCE",
-    "#E##N#D##",
-    "#RED##A##",
-    "#E##KORAM",
-    "#R####Y##",
-    "#SONGS###"
+    "#########",
+    "###D####B",
+    "##MORAN#A",
+    "M##K####V",
+    "U#CUBA##U",
+    "R###Y###M",
+    "P##ARTETA",
+    "H###D####",
+    "YORKSHIRE"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 2,
-      "answer": "WANDERERS",
-      "clue": "Stadium where Bavuma was first out by a short ball in the previous innings",
+      "row": 2,
+      "col": 4,
+      "answer": "DOKU",
+      "clue": "Scorer whose strike beat Newcastle despite goalkeeper's latest blunder",
       "topic": "sports",
       "source": {
-        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "DRAIN",
-      "clue": "Descriptor of drug impact on national finances in the headline",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "BOUNDARY",
-      "clue": "Pitch feature whose metal posts were taken down after captain's fall",
-      "topic": "sports",
-      "source": {
-        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "BACKROOMS",
-      "clue": "Inventive horror film that began as an online urban legend about strange rooms",
-      "topic": "entertainment",
-      "source": {
-        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 2,
-      "answer": "DEFIANCE",
-      "clue": "South Africa's captain showed this when resisting England's pressure",
+      "col": 9,
+      "answer": "BAVUMA",
+      "clue": "Captain's defiance resisted England after South Africa reeled at 18 for two",
       "topic": "sports",
       "source": {
         "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
@@ -84,16 +42,58 @@
       }
     },
     {
-      "id": "6A",
+      "id": "3A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "RED",
-      "clue": "Colour of scarves waved by supporters during Gloucester's victory celebration",
+      "row": 3,
+      "col": 3,
+      "answer": "MORAN",
+      "clue": "Kansas Republican senator saying no imminent threat was shown",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MURPHY",
+      "clue": "Newcastle winger gifted an equaliser by a wayward throw",
       "topic": "sports",
       "source": {
-        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CUBA",
+      "clue": "Island nation Trump suggested could face US military action",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "BYRDS",
+      "clue": "Band whose lyrics made Ecclesiastes phrase iconic for modern listeners",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best songs of 2026 … you might not have heard",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
         "published_date": "2026-12-26"
       }
     },
@@ -101,13 +101,13 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 5,
-      "answer": "KORAM",
-      "clue": "Professor urging MPs to break silence on drug fallout",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "ARTETA",
+      "clue": "Manager preferring 3-2 wins still demanded total control at the back",
+      "topic": "sports",
       "source": {
-        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
         "published_date": "2026-12-26"
       }
     },
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 2,
-      "answer": "SONGS",
-      "clue": "What this list ranks as the year's top selections",
+      "col": 1,
+      "answer": "YORKSHIRE",
+      "clue": "County where John, Lucy and Henry head for a Christmas break",
       "topic": "entertainment",
       "source": {
-        "title": "The best songs of 2026 … you might not have heard",
-        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
         "published_date": "2026-12-26"
       }
     }
@@ -131,114 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "RED"
+          "word": "2D",
+          "guess": "BAVUMA"
         },
         {
-          "word": "2D",
-          "guess": "DRAIN"
+          "word": "4D",
+          "guess": "MURPHY"
         },
         {
           "word": "5A",
-          "guess": "DEFIANCE"
+          "guess": "CUBA"
         },
         {
-          "word": "8A",
-          "guess": "SONGS"
+          "word": "7A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6D",
+          "guess": "BYRDS"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "DOKU"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "8A",
+          "guess": "YORKSHIRE"
         },
         {
-          "word": "4A",
+          "word": "3A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "BACKROOMS"
-        },
-        {
-          "word": "2D",
-          "guess": "DRAIN"
-        },
-        {
           "word": "5A",
-          "guess": "DEFIANCE"
+          "guess": "CUBA"
         },
         {
           "word": "8A",
-          "guess": "SONGS"
+          "guess": "YORKSHIRE"
         },
         {
-          "word": "6A",
-          "guess": "RED"
+          "word": "2D",
+          "guess": "BAVUMA"
         },
         {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "word": "6D",
+          "guess": "BYRDS"
         },
         {
           "word": "7A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "1D",
+          "guess": "DOKU"
+        },
+        {
+          "word": "3A",
+          "guess": "MORAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "DRAIN"
+          "word": "5A",
+          "guess": "CUBA"
         },
         {
-          "word": "5A",
-          "guess": "DEFIANCE"
+          "word": "2D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3A",
+          "guess": "MORAN"
         },
         {
           "word": "7A",
-          "guess": "KORAM"
-        },
-        {
-          "word": "8A",
-          "guess": "SONGS"
-        },
-        {
-          "word": "6A",
-          "guess": "RED"
+          "guess": "ARTETA"
         },
         {
           "word": "1D",
+          "guess": "DOKU"
+        },
+        {
+          "word": "6D",
+          "guess": "BYRDS"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "4A",
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

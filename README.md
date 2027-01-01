@@ -21,7 +21,7 @@ Fill in `.env`:
 | Variable | Where to get it |
 | --- | --- |
 | `GUARDIAN_API_KEY` | Free key from https://open-platform.theguardian.com/access/ |
-| `GROQ_API_KEY` | Free key from https://console.groq.com/keys |
+| `OPENAI_API_KEY` | Key from https://platform.openai.com/api-keys |
 
 One command runs all five training rounds and then the three final puzzles:
 
@@ -45,7 +45,7 @@ Other commands:
 | `pnpm test` | Unit tests plus an offline end-to-end run with fake news and a fake model |
 | `pnpm typecheck` / `pnpm lint` | Static checks |
 
-A full run makes about 100 model calls and takes about 25 minutes on Groq's free tier, because the client waits for the per-minute token budget instead of failing. The free tier also caps each model at 200,000 tokens a day and one full run uses most of the player model's share, so a second run on the same day stops with exit code 75. Run the same command again later and it carries on. Model responses and news are cached in `.cache/`, so an interrupted run resumes where it stopped and a repeated run is identical. Delete `.cache/` to force fresh calls.
+A full run makes about 100 model calls (at most 48 by the player) and takes 30 to 40 minutes on a low rate-limit tier. The client reads the provider's rate-limit headers and waits for the per-minute token budget instead of failing. Model responses and news are cached in `.cache/`, so an interrupted run resumes where it stopped and a repeated run is identical. Delete `.cache/` to force fresh calls.
 
 ## What comes out
 
@@ -58,7 +58,7 @@ A full run makes about 100 model calls and takes about 25 minutes on Groq's free
 | `output/creator-state.json` | The trained creator: solve-rate tallies and the clue-writing playbook |
 | `output/rounds/round-N.json` | Each training puzzle in the same format, plus `round-N.insights.json` |
 | `docs/one-page.md` | Key choices, what was rejected, what the creator learned |
-| `docs/first-run/improvement-log.md` | Log of the first run, which was abandoned; the write-up explains why |
+| `docs/earlier-runs/` | Logs of three earlier runs that were abandoned or stopped by quotas; the write-up explains each |
 
 ## How the creator works
 
@@ -71,9 +71,9 @@ A full run makes about 100 model calls and takes about 25 minutes on Groq's free
 
 ## How the player works
 
-Each persona gets the first 350 words of the five articles on its own topic and only the headlines of everything else. It never receives the grid letters or the answers: the referee (`PlaySession`) holds the answer key and returns only right or wrong, then reveals crossing letters of solved words. A persona answers what it can, most confident first, gets one more look at what is left with the new letters, and finally leaves blanks. An answer that does not fit the squares is never written in, and a reply with nothing that fits is asked for once more. Misses in a row are counted against the persona's limit (3, 4 or 6) and play stops there.
+Each persona gets the first 350 words of the five articles on its own topic and only the headlines of everything else. It never receives the grid letters or the answers: the referee (`PlaySession`) holds the answer key and returns only right or wrong, then reveals crossing letters of solved words. A persona answers what it can, most confident first, then looks once more at what is left with the new crossing letters, and finally leaves blanks. An answer that does not fit the squares is never written in; the persona is told it did not fit. A reply with nothing that fits is asked for once more. Misses in a row are counted against the persona's limit (3, 4 or 6) and play stops there.
 
-The player model is a different family from the creator model, is stateless and is never changed.
+The player is a different model from the creator, is stateless and is never changed.
 
 ## How the creator improves
 
@@ -106,7 +106,7 @@ src/
     learning/      Round review, miss diagnoser, playbook reflector, learner
     pipeline/      Round runner, training run, final run
     reporting/     Improvement log and final report
-  infrastructure/  Adapters: Guardian, Groq, file storage, caches, config
+  infrastructure/  Adapters: Guardian, chat-completions LLM, file storage, caches, config
   cli/             Composition root and command line
 tests/             Unit tests and an offline end-to-end test
 ```
@@ -132,8 +132,8 @@ Failures are typed (`AppError` with a code) and mapped to a process exit code. U
 
 | Role | Model | Why |
 | --- | --- | --- |
-| Creator (clues, playbook) | `openai/gpt-oss-120b` | Strongest writer available on the key |
-| Player | `qwen/qwen3.8-27b` | A different model family, so the creator cannot lean on shared quirks |
-| Judge (typed decisions) | `openai/gpt-oss-20b` | Short structured judgements; cheap and fast |
+| Creator (clues, playbook) | `gpt-5.4` | Strong writer |
+| Player | `gpt-5.1` | A different model, so the creator is not playing against itself |
+| Judge (typed decisions) | `gpt-5.2` | Short structured judgements |
 
-All three can be changed in `.env`.
+All calls run at temperature 0 with a fixed seed. The models can be changed in `.env`. The LLM adapter speaks the chat-completions API with strict JSON schemas, so `LLM_PROVIDER=groq` with a `GROQ_API_KEY` also works. The model choice was shaped by quotas: the OpenAI account used here allows 50 requests a day per model, so each role runs on its own model and the player is limited to two looks per persona.

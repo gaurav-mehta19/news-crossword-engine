@@ -2,15 +2,15 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-24",
   "grid": [
-    "#MAMMA###",
-    "#O#I#####",
-    "#E#R##P#J",
-    "#E#ALTRIA",
-    "#N#N##E#K",
-    "###DOUMBE",
-    "###A##I##",
-    "######E##",
-    "SHELTER##"
+    "#KUSHER##",
+    "####A##I#",
+    "###ALBUMS",
+    "#M##E##P#",
+    "FOREST#E#",
+    "#E###R#R#",
+    "#E###I#I#",
+    "#NAMIBIA#",
+    "#####E#L#"
   ],
   "words": [
     {
@@ -18,22 +18,22 @@
       "direction": "across",
       "row": 1,
       "col": 2,
-      "answer": "MAMMA",
-      "clue": "Film series referenced in final season",
-      "topic": "entertainment",
+      "answer": "KUSHER",
+      "clue": "Independent economist saying demand may not recover before 2028 without cuts",
+      "topic": "current_affairs",
       "source": {
-        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "1D",
+      "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "MOEEN",
-      "clue": "One of the two England internationals who lost an appeal over the APL block",
+      "col": 5,
+      "answer": "HALES",
+      "clue": "Batter considering legal challenge to ECB policy",
       "topic": "sports",
       "source": {
         "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
@@ -42,54 +42,12 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "MIRANDA",
-      "clue": "Host returning in Celebrity Parlour Games",
-      "topic": "entertainment",
-      "source": {
-        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "PREMIER",
-      "clue": "Word opening the headline about ten things to watch this weekend",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League: 10 things to look out for this weekend",
-        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "JAKE",
-      "clue": "First name in the headline about a boxer's career at a crossroads",
-      "topic": "sports",
-      "source": {
-        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 4,
-      "answer": "ALTRIA",
-      "clue": "Marlboro parent involved in £40-per-share takeover offer",
+      "row": 2,
+      "col": 8,
+      "answer": "IMPERIAL",
+      "clue": "Brands group said to have capitulated too cheaply",
       "topic": "current_affairs",
       "source": {
         "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
@@ -98,30 +56,72 @@
       }
     },
     {
-      "id": "6A",
+      "id": "4A",
       "direction": "across",
-      "row": 6,
+      "row": 3,
       "col": 4,
-      "answer": "DOUMBE",
-      "clue": "Former kickboxing champion who knocked out Paul in Dubai",
-      "topic": "sports",
+      "answer": "ALBUMS",
+      "clue": "The headline ranks the 10 best folk ones of 2026",
+      "topic": "entertainment",
       "source": {
-        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "title": "The 10 best folk albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "SHELTER",
-      "clue": "Charity on Reform's anti-party blocklist",
-      "topic": "current_affairs",
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "MOEEN",
+      "clue": "Former England all-rounder who lost appeal over ECB block",
+      "topic": "sports",
       "source": {
-        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "FOREST",
+      "clue": "Rivals held up as model for sane recruitment",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+        "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "TRIBE",
+      "clue": "Fearless debutant urged to keep his England place if fit",
+      "topic": "sports",
+      "source": {
+        "title": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his England place if fit",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "NAMIBIA",
+      "clue": "African country visited on the film's expansive canvas",
+      "topic": "entertainment",
+      "source": {
+        "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
         "published_date": "2026-12-24"
       }
     }
@@ -131,32 +131,32 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "MOEEN"
-        },
-        {
           "word": "2D",
-          "guess": "MIRANDA"
-        },
-        {
-          "word": "4D",
-          "guess": "JAKE"
-        },
-        {
-          "word": "6A",
-          "guess": "DOUMBE"
-        },
-        {
-          "word": "7A",
-          "guess": "SHELTER"
+          "guess": "HALES"
         },
         {
           "word": "3D",
-          "guess": "PREMIER"
+          "guess": "IMPERIAL"
         },
         {
-          "word": "5A",
-          "guess": "ALTRUA"
+          "word": "4A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "5D",
+          "guess": "MOEEN"
+        },
+        {
+          "word": "6A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "7D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "8A",
+          "guess": "NAMIBIA"
         },
         {
           "word": "1A",
@@ -164,42 +164,42 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "MIRANDA"
+          "word": "4A",
+          "guess": "ALBUMS"
         },
         {
-          "word": "4D",
-          "guess": "JAKE"
-        },
-        {
-          "word": "7A",
-          "guess": "SHELTER"
-        },
-        {
-          "word": "1A",
-          "guess": "MAMMA"
-        },
-        {
-          "word": "3D",
-          "guess": "PREMIER"
-        },
-        {
-          "word": "1D",
+          "word": "5D",
           "guess": "MOEEN"
         },
         {
           "word": "6A",
-          "guess": "DOUMBE"
+          "guess": "FOREST"
         },
         {
-          "word": "5A",
-          "guess": "ALTRUA"
+          "word": "7D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "8A",
+          "guess": "NAMIBIA"
+        },
+        {
+          "word": "2D",
+          "guess": "HALES"
+        },
+        {
+          "word": "3D",
+          "guess": "IMPERIAL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
         }
       ],
       "gave_up": false,
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "MOEEN"
+          "word": "1A",
+          "guess": "KUSHER"
         },
         {
           "word": "2D",
-          "guess": "MIRANDA"
+          "guess": "HALES"
         },
         {
           "word": "3D",
-          "guess": "PREMIER"
+          "guess": "IMPERIAL"
         },
         {
-          "word": "4D",
-          "guess": "JAKE"
-        },
-        {
-          "word": "5A",
-          "guess": "ALTRIA"
+          "word": "5D",
+          "guess": "MOEEN"
         },
         {
           "word": "6A",
-          "guess": "DOUMBE"
+          "guess": "FOREST"
         },
         {
-          "word": "7A",
-          "guess": "SHELTER"
+          "word": "7D",
+          "guess": "TRIBE"
         },
         {
-          "word": "1A",
-          "guess": "MUMMY"
+          "word": "4A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "8A",
+          "guess": "NAMIBIA"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

@@ -51,12 +51,13 @@ const fits = (guess: string, pattern: string): boolean =>
   guess.length === pattern.length &&
   [...pattern].every((letter, index) => letter === "_" || letter === guess[index]);
 
-const clueLine = (clue: PlayerWordView, open: BoardWord): string => {
+const clueLine = (clue: PlayerWordView, open: BoardWord, misfits: readonly string[]): string => {
   const tried =
     open.wrongGuesses.length > 0
       ? ` | already tried and wrong: ${open.wrongGuesses.join(", ")}`
       : "";
-  return `${clue.id} | ${clue.direction} | ${clue.length} letters | ${open.pattern.split("").join(" ")} | ${clue.clue}${tried}`;
+  const unfit = misfits.length > 0 ? ` | does not fit the squares: ${misfits.join(", ")}` : "";
+  return `${clue.id} | ${clue.direction} | ${clue.length} letters | ${open.pattern.split("").join(" ")} | ${clue.clue}${tried}${unfit}`;
 };
 
 export class PlayerAgent {
@@ -71,6 +72,11 @@ export class PlayerAgent {
   ): Promise<void> {
     const system = systemPrompt(persona, news);
     const clueById = new Map(clues.map((clue) => [clue.id, clue]));
+    const misfits = new Map<string, Set<string>>();
+    const noteMisfit = (word: string, guess: string): void => {
+      if (guess.length === 0) return;
+      misfits.set(word, (misfits.get(word) ?? new Set<string>()).add(guess));
+    };
 
     let pass = 1;
     let retriesLeft = MAX_EMPTY_RETRIES;
@@ -79,7 +85,7 @@ export class PlayerAgent {
       const open = table.openWords();
       const lines = open.flatMap((word) => {
         const clue = clueById.get(word.id);
-        return clue ? [clueLine(clue, word)] : [];
+        return clue ? [clueLine(clue, word, [...(misfits.get(word.id) ?? [])])] : [];
       });
       const { answers } = await this.textModel.generate({
         role: "player",
@@ -98,6 +104,7 @@ export class PlayerAgent {
         })),
         patterns,
         table,
+        noteMisfit,
       );
       if (moves.length === 0) {
         if (retriesLeft === 0) break;
@@ -109,7 +116,11 @@ export class PlayerAgent {
       for (const move of moves) {
         if (table.isOver) break;
         const current = table.openWords().find((word) => word.id === move.word);
-        if (!current || !fits(move.guess, current.pattern)) continue;
+        if (!current) continue;
+        if (!fits(move.guess, current.pattern)) {
+          noteMisfit(move.word, move.guess);
+          continue;
+        }
         if (table.canAttempt(move.word)) table.submit(move.word, move.guess);
       }
       pass += 1;
@@ -125,6 +136,7 @@ export class PlayerAgent {
     answers: readonly Move[],
     patterns: ReadonlyMap<string, string>,
     table: GameTable,
+    noteMisfit: (word: string, guess: string) => void,
   ): Move[] {
     const seen = new Set<string>();
     return answers
@@ -132,7 +144,11 @@ export class PlayerAgent {
       .filter((move) => {
         const pattern = patterns.get(move.word);
         if (!pattern || seen.has(move.word)) return false;
-        if (!fits(move.guess, pattern) || table.hasTried(move.word, move.guess)) return false;
+        if (!fits(move.guess, pattern)) {
+          noteMisfit(move.word, move.guess);
+          return false;
+        }
+        if (table.hasTried(move.word, move.guess)) return false;
         seen.add(move.word);
         return true;
       })

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#OECD####",
+    "##V##D###",
+    "##EUROPE#",
+    "##R##W###",
+    "WTTW#M#I#",
+    "##O##A#T#",
+    "##NGONDA#",
+    "#######L#",
+    "BOUNDARY#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "OECD",
+      "clue": "Body reporting London lost most residents among industrialised capitals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "EVERTON",
+      "clue": "Opponents in March when teenager became youngest Premier League scorer",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "DOWMAN",
+      "clue": "Teen Arsenal talent Arteta hinted may play more",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "EUROPE",
+      "clue": "Continent urged to show cohesion and courage over China trade threat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "WTTW",
+      "clue": "Chicago public broadcaster that aired her 1981 interview",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "ITALY",
+      "clue": "Country where 60% of manufacturing output was exposed, commission said",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "NGONDA",
+      "clue": "Singer praised for Doctrine of Love and Burning Temptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BOUNDARY",
+      "clue": "Cricket themed Chelsea pub at centre of allegations",
+      "topic": "sports",
+      "source": {
+        "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BOUNDARY"
+        },
+        {
+          "word": "1A",
+          "guess": "OECD"
+        },
+        {
+          "word": "4A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "5A",
+          "guess": "WTTW"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WTTW"
+        },
+        {
+          "word": "7A",
+          "guess": "NGONDA"
+        },
+        {
+          "word": "1A",
+          "guess": "OECD"
+        },
+        {
+          "word": "3D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "4A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "CRICKETS"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OECD"
+        },
+        {
+          "word": "4A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "6D",
+          "guess": "ITALY"
+        },
+        {
+          "word": "3D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "WTTW"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "BOUNDARY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

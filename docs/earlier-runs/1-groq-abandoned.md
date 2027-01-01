@@ -1,6 +1,6 @@
-# Improvement log of the first, abandoned run
+# Earlier run 1: Groq models, abandoned in round 4
 
-Kept as evidence for `docs/one-page.md`. This run was stopped during round 4. The creator had taught itself to quote the headline as the clue, its own validity check then threw every such clue away, and the puzzles were built from the hard clues that were left. The submitted log is `output/improvement-log.md`.
+Kept as evidence for `docs/one-page.md`. This run was stopped during round 4. The creator had taught itself to quote the headline as the clue, its own validity check then threw every such clue away, and the puzzles were built from the hard clues that were left. The submitted log is `output/improvement-log.md`. Models: `openai/gpt-oss-120b` creator, `qwen/qwen3.8-27b` player.
 
 Written by the engine after every training round; nothing here is edited by hand.
 Target: each persona solves 5 or 6 of the 8 words. ✗ marks a persona outside the target.

@@ -6,32 +6,30 @@ Target: each persona solves 5 or 6 of the 8 words. ✗ marks a persona outside t
 
 | Puzzle | News date | Sports fan | Entertainment fan | Current affairs fan | In band | Words off target | Forecast error |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Round 1 | 2026-12-24 | 6/8 | 7/8 ✗ | 7/8 ✗ | 1/3 | 2 | 1.33 |
-| Round 2 | 2026-12-25 | 4/8 (gave up) ✗ | 3/8 (gave up) ✗ | 4/8 ✗ | 0/3 | 4 | 2.03 |
-| Round 3 | 2026-12-26 | 4/8 (gave up) ✗ | 5/8 | 5/8 | 2/3 | 1 | 0.89 |
-| Round 4 | 2026-12-27 | 4/8 (gave up) ✗ | 4/8 (gave up) ✗ | 5/8 | 1/3 | 2 | 0.98 |
-| Round 5 | 2026-12-28 | 7/8 ✗ | 7/8 ✗ | 6/8 | 1/3 | 2 | 1.59 |
+| Round 1 | 2026-12-24 | 7/8 ✗ | 7/8 ✗ | 8/8 ✗ | 0/3 | 4 | 2 |
+| Round 2 | 2026-12-25 | 6/8 | 5/8 | 5/8 | 3/3 | 0 | 0.45 |
+| Round 3 | 2026-12-26 | 7/8 ✗ | 7/8 ✗ | 6/8 | 1/3 | 2 | 0.86 |
+| Round 4 | 2026-12-27 | 5/8 (gave up) | 6/8 | 6/8 | 3/3 | 0 | 0.57 |
+| Round 5 | 2026-12-28 | 6/8 | 7/8 ✗ | 6/8 | 2/3 | 1 | 0.84 |
 
 ## Round 1: news of 2026-12-24
 
-**Words solved:** Sports fan 6/8, Entertainment fan 7/8 ✗, Current affairs fan 7/8 ✗
+**Words solved:** Sports fan 7/8 ✗, Entertainment fan 7/8 ✗, Current affairs fan 8/8 ✗
 
-**Creator's forecast before play:** Sports fan 5.27, Entertainment fan 5.36, Current affairs fan 5.37 (average error 1.33 words)
+**Creator's forecast before play:** Sports fan 5.27, Entertainment fan 5.36, Current affairs fan 5.37 (average error 2 words)
 
 **Word mix it chose:** sports: 4 headline; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep
 
-**Clue pool it chose from:** 42 usable clues from 45 drafts; thrown away by its own checks: 3 answer was not 3 to 9 letters
+**Clue pool it chose from:** 36 usable clues from 45 drafts; thrown away by its own checks: 2 answer was not 3 to 9 letters
 
 **What the play showed**
-- Headline clues consistently reached all solvers when they described the headline without using the answer.
-- Deep clues correctly blocked headline‑only solvers when they relied on body‑only facts.
-- Mis‑cluing (multiple possible answers) caused a deep clue to be missed, so ambiguity must be eliminated.
+- Headline clues worked reliably: every headline-only solver got all six of them.
+- The entertainment deep clue misbehaved because headline-only solvers could infer the answer from broad world knowledge rather than the article.
+- Overall difficulty was too low, so deep clues need article-specific details that point to one printed word only.
 
 **Misses and their causes**
-- Sports fan missed 1A MAMMA (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 1A MAMMA (tried: MUMMY): clue fit more than one answer
-- Sports fan missed 5A ALTRIA (tried: ALTRUA): guess was a close variant
-- Entertainment fan missed 5A ALTRIA (tried: ALTRUA): guess was a close variant
+- Sports fan missed 1A KUSHER (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 1A KUSHER (tried: blank): needed a fact the solver never read
 
 **What the creator changed**
 
@@ -39,211 +37,186 @@ Solve-rate estimates (chance a reader gets a clue of that kind):
 - fan on headline clues: 92% → 97%
 - fan on deep clues: 85% → 90%
 - outsider on headline clues: 70% → 93%
-- outsider on deep clues: 10% → 5%
+- outsider on deep clues: 10% → 30%
 
 Clue-writing playbook:
-- added: For headline clues, describe the story’s headline context without using the answer word.
-- added: Use only answers that appear verbatim in the article’s headline for headline clues.
-- added: Keep every clue to fourteen words or fewer.
-- added: For deep clues, base the clue on a fact that appears only in the article body, never in the headline.
-- added: Avoid wording that could plausibly match more than one answer.
-- added: For hinted clues, reference a detail mentioned in the headline but require crossing letters to resolve.
+- added: Describe the headline story plainly enough that a headline-only solver can recognise it and supply the missing headline word.
+- added: For headline clues, use the story's distinctive dispute, ranking, or claim rather than generic topic wording.
+- added: For deep clues, anchor the clue in a detail stated in the article body but absent from the headline.
+- added: Avoid deep clues solvable by general knowledge or broad category cues; require a specific article detail instead.
+- added: Phrase every clue so one printed article word fits better than any plausible alternative.
 - 0 earlier rule(s) kept unchanged
 
-Word mix planned for the next puzzle: sports: 3 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep
+Word mix planned for the next puzzle: sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-Forecast for that mix: Sports fan 5.8, Entertainment fan 5.81, Current affairs fan 5.81
+Forecast for that mix: Sports fan 5.74, Entertainment fan 5.48, Current affairs fan 5.41
 
 ## Round 2: news of 2026-12-25
 
-**Words solved:** Sports fan 4/8 (gave up) ✗, Entertainment fan 3/8 (gave up) ✗, Current affairs fan 4/8 ✗
+**Words solved:** Sports fan 6/8, Entertainment fan 5/8, Current affairs fan 5/8
 
-**Creator's forecast before play:** Sports fan 5.81, Entertainment fan 5.41, Current affairs fan 5.88 (average error 2.03 words)
+**Creator's forecast before play:** Sports fan 5.7, Entertainment fan 5.63, Current affairs fan 5.41 (average error 0.45 words)
 
-**Word mix it chose:** sports: 2 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 2 hinted
+**Word mix it chose:** sports: 1 headline + 1 hinted + 1 deep; entertainment: 1 headline + 2 deep; current_affairs: 1 headline + 1 deep
 
-**Clue pool it chose from:** 40 usable clues from 45 drafts; thrown away by its own checks: 2 answer was not a word in the article
+**Clue pool it chose from:** 33 usable clues from 45 drafts; thrown away by its own checks: 5 answer was not 3 to 9 letters, 1 answer was not a word in the article
 
 **What the play showed**
-- Headline clues that omit a clear headline phrase fail for headline‑only solvers.
-- Hinted clues need an explicit headline fragment to give the intended half‑success rate.
-- Deep clues behaved as expected, confirming the body‑only fact rule.
+- One deep clue was too gettable from general knowledge, so deep clues must avoid famous standalone references that bypass the article.
+- The hinted clue invited equally plausible near-fits, so hinted clues need a sharper article-specific pointer to one printed word.
+- Headline clues worked as intended: headline-only solvers consistently recognised the story and supplied the answer.
 
 **Misses and their causes**
-- Sports fan missed 1D ALBUMS (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 1D ALBUMS (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 1D ALBUMS (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 2D CROCKERY (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 2D CROCKERY (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 3A GALLAGHER (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 3A GALLAGHER (tried: blank): needed a fact the solver never read
-- Sports fan missed 4A SPEM (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 4A SPEM (tried: SUIT): needed a fact the solver never read
-- Sports fan missed 6D RBC (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 6D RBC (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 2D RECITAL (tried: blank): answer too unfamiliar to produce
+- Current affairs fan missed 2D RECITAL (tried: blank): answer too unfamiliar to produce
+- Sports fan missed 3D SYBIL (tried: blank): needed a fact the solver never read
+- Current affairs fan missed 3D SYBIL (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 4A CROCKERY (tried: CRICKETY): guess was a close variant
+- Current affairs fan missed 4A CROCKERY (tried: CRACKERS): guess was a close variant
+- Sports fan missed 6A PALMER (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 6A PALMER (tried: blank): needed a fact the solver never read
 
 **What the creator changed**
 
 Solve-rate estimates (chance a reader gets a clue of that kind):
-- fan on headline clues: 97% → 90%
-- fan on hinted clues: 90% → 96%
-- outsider on headline clues: 93% → 85%
-- outsider on hinted clues: 40% → 13%
+- fan on headline clues: 97% → 98%
+- fan on hinted clues: 90% → 92%
+- fan on deep clues: 90% → 94%
+- outsider on headline clues: 93% → 95%
+- outsider on hinted clues: 40% → 27%
+- outsider on deep clues: 30% → 28%
 
 Clue-writing playbook:
-- added: For headline clues, reference a distinctive word or phrase from the headline so solvers can identify the missing answer without reading the article.
-- added: The answer must appear verbatim in the article’s headline, and the clue must not contain the answer word itself.
-- added: For hinted clues, include an exact headline phrase plus a crossing‑dependent detail, allowing headline‑only solvers to succeed about half the time.
-- added: For deep clues, base the clue on a fact that appears only in the article body and never in the headline.
-- dropped: For headline clues, describe the story’s headline context without using the answer word.
-- dropped: Use only answers that appear verbatim in the article’s headline for headline clues.
-- dropped: For deep clues, base the clue on a fact that appears only in the article body, never in the headline.
-- dropped: For hinted clues, reference a detail mentioned in the headline but require crossing letters to resolve.
-- 2 earlier rule(s) kept unchanged
+- added: For hinted clues, add one article-specific detail that singles out the answer from close plausible variants.
+- 5 earlier rule(s) kept unchanged
 
-Word mix planned for the next puzzle: sports: 3 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep
+Word mix planned for the next puzzle: sports: 3 headline + 1 deep; entertainment: 2 hinted; current_affairs: 1 headline + 1 deep
 
-Forecast for that mix: Sports fan 5.45, Entertainment fan 5.52, Current affairs fan 5.38
+Forecast for that mix: Sports fan 5.73, Entertainment fan 6.11, Current affairs fan 5.68
 
 ## Round 3: news of 2026-12-26
 
-**Words solved:** Sports fan 4/8 (gave up) ✗, Entertainment fan 5/8, Current affairs fan 5/8
+**Words solved:** Sports fan 7/8 ✗, Entertainment fan 7/8 ✗, Current affairs fan 6/8
 
-**Creator's forecast before play:** Sports fan 5.58, Entertainment fan 5.62, Current affairs fan 5.47 (average error 0.89 words)
+**Creator's forecast before play:** Sports fan 5.71, Entertainment fan 6.15, Current affairs fan 5.55 (average error 0.86 words)
 
-**Word mix it chose:** sports: 3 headline + 1 hinted; entertainment: 1 headline + 1 hinted; current_affairs: 1 headline + 1 deep
+**Word mix it chose:** sports: 3 headline + 1 hinted; entertainment: 2 hinted; current_affairs: 1 headline + 1 deep
 
-**Clue pool it chose from:** 40 usable clues from 45 drafts; thrown away by its own checks: 4 answer was not 3 to 9 letters
+**Clue pool it chose from:** 39 usable clues from 45 drafts; thrown away by its own checks: 2 answer was not 3 to 9 letters
 
 **What the play showed**
-- Hinted clues that omitted a headline phrase failed for all headline‑only solvers, so the phrase must be mandatory.
-- Deep clues performed as intended; keeping the fact exclusive to the article body prevents accidental solves.
-- Four drafts were discarded for answer length, confirming the need for an explicit length rule.
+- Headline clues worked as intended, but hinted clues split: one was too hard for headline-only solvers while two were too easy through broad cultural knowledge.
+- One deep clue was gettable without the article because the clue named a uniquely identifying public figure and stance.
+- The only discarded drafts were overlength answers, so no clue-phrasing rule needs changing for writer-check reasons.
 
 **Misses and their causes**
-- Sports fan missed 1D WANDERERS (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 1D WANDERERS (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 1D WANDERERS (tried: blank): needed a fact the solver never read
-- Sports fan missed 3D BOUNDARY (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 3D BOUNDARY (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 3D BOUNDARY (tried: blank): needed a fact the solver never read
-- Sports fan missed 4A BACKROOMS (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 4A BACKROOMS (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 7A KORAM (tried: blank): needed a fact the solver never read
+- Sports fan missed 3A MORAN (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 4D MURPHY (tried: blank): needed a fact the solver never read
+- Current affairs fan missed 4D MURPHY (tried: blank): needed a fact the solver never read
+- Current affairs fan missed 8A YORKSHIRE (tried: blank): needed a fact the solver never read
 
 **What the creator changed**
 
 Solve-rate estimates (chance a reader gets a clue of that kind):
-- fan on headline clues: 90% → 87%
-- fan on hinted clues: 96% → 87%
-- fan on deep clues: 90% → 91%
-- outsider on headline clues: 85% → 84%
-- outsider on hinted clues: 13% → 10%
-- outsider on deep clues: 5% → 4%
+- fan on headline clues: 98% → 98%
+- fan on hinted clues: 92% → 95%
+- fan on deep clues: 94% → 95%
+- outsider on headline clues: 95% → 96%
+- outsider on hinted clues: 27% → 38%
+- outsider on deep clues: 28% → 30%
 
 Clue-writing playbook:
-- added: For hinted clues, include an exact phrase from the headline and add a crossing‑dependent detail, letting headline‑only solvers succeed about half the time.
-- added: All answers must be a single word of three to nine letters that appears in the article.
-- dropped: For hinted clues, include an exact headline phrase plus a crossing‑dependent detail, allowing headline‑only solvers to succeed about half the time.
-- dropped: Avoid wording that could plausibly match more than one answer.
+- added: Avoid deep clues solvable from a uniquely identifying public figure, office, or widely reported stance; require a less famous article detail instead.
+- added: For hinted clues, use a clueable detail from the article body that narrows the answer without making it inferable from broad cultural knowledge alone.
+- dropped: Avoid deep clues solvable by general knowledge or broad category cues; require a specific article detail instead.
+- dropped: For hinted clues, add one article-specific detail that singles out the answer from close plausible variants.
 - 4 earlier rule(s) kept unchanged
 
-Word mix planned for the next puzzle: sports: 1 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 3 headline + 1 deep
+Word mix planned for the next puzzle: sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-Forecast for that mix: Sports fan 5.22, Entertainment fan 5.3, Current affairs fan 5.39
+Forecast for that mix: Sports fan 5.81, Entertainment fan 5.72, Current affairs fan 5.44
 
 ## Round 4: news of 2026-12-27
 
-**Words solved:** Sports fan 4/8 (gave up) ✗, Entertainment fan 4/8 (gave up) ✗, Current affairs fan 5/8
+**Words solved:** Sports fan 5/8 (gave up), Entertainment fan 6/8, Current affairs fan 6/8
 
-**Creator's forecast before play:** Sports fan 5.26, Entertainment fan 5.28, Current affairs fan 5.41 (average error 0.98 words)
+**Creator's forecast before play:** Sports fan 5.82, Entertainment fan 5.73, Current affairs fan 5.39 (average error 0.57 words)
 
-**Word mix it chose:** sports: 1 headline + 1 deep; entertainment: 1 headline + 1 hinted; current_affairs: 3 headline + 1 deep
+**Word mix it chose:** sports: 2 headline + 1 hinted + 1 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-**Clue pool it chose from:** 40 usable clues from 45 drafts; thrown away by its own checks: 3 answer was not 3 to 9 letters, 2 answer was not a word in the article
+**Clue pool it chose from:** 38 usable clues from 45 drafts; thrown away by its own checks: 2 answer was not 3 to 9 letters, 1 answer was not a word in the article
 
 **What the play showed**
-- Headline clues failed when the chosen answer was a common word; distinctiveness is essential.
-- Hinted clues must contain a verbatim headline fragment to give headline‑only solvers a foothold.
-- Deep clues behaved as intended, confirming the body‑only fact requirement.
+- One deep clue failed because the article reader knew the fact but still could not retrieve an unfamiliar answer from it.
+- Another deep clue was too guessable from broad sports knowledge and a distinctive role label, so headline-only solvers all got it.
+- The headline clues worked well when they pointed to a distinctive claim or image from the headline story.
 
 **Misses and their causes**
-- Sports fan missed 2A FLEE (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 2A FLEE (tried: blank): needed a fact the solver never read
-- Sports fan missed 3D EXECRABLE (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 3D EXECRABLE (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 3D EXECRABLE (tried: DISMISSED): guess was a close variant
-- Sports fan missed 4A HARVESTED (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 4A HARVESTED (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 4A HARVESTED (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 5D DARK (tried: blank): needed a fact the solver never read
-- Entertainment fan missed 6A BARIC (tried: blank): answer too unfamiliar to produce
+- Sports fan missed 1A CROISETTE (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 1A CROISETTE (tried: blank): answer too unfamiliar to produce
+- Current affairs fan missed 1A CROISETTE (tried: blank): needed a fact the solver never read
+- Sports fan missed 5D YEAMAN (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 5D YEAMAN (tried: blank): needed a fact the solver never read
+- Sports fan missed 6D PANDAL (tried: blank): needed a fact the solver never read
+- Current affairs fan missed 6D PANDAL (tried: blank): needed a fact the solver never read
 
 **What the creator changed**
 
 Solve-rate estimates (chance a reader gets a clue of that kind):
-- fan on headline clues: 87% → 86%
-- fan on hinted clues: 87% → 88%
-- fan on deep clues: 91% → 82%
-- outsider on headline clues: 84% → 80%
-- outsider on hinted clues: 10% → 9%
-- outsider on deep clues: 4% → 3%
+- fan on hinted clues: 95% → 96%
+- fan on deep clues: 95% → 89%
+- outsider on headline clues: 96% → 97%
+- outsider on hinted clues: 38% → 47%
+- outsider on deep clues: 30% → 28%
 
 Clue-writing playbook:
-- added: Choose a distinctive, non‑generic word from the headline as the answer.
-- added: Phrase the headline clue using a recognizable word or phrase from that headline, without using the answer itself.
-- added: For hinted clues, embed an exact phrase from the headline and rely on crossing letters to supply the answer, which does not appear in the headline.
-- added: For deep clues, base the clue on a fact that occurs only in the article body and never in the headline.
-- added: Ensure the answer is a single word of three to nine letters that appears somewhere in the article.
-- dropped: For headline clues, reference a distinctive word or phrase from the headline so solvers can identify the missing answer without reading the article.
-- dropped: The answer must appear verbatim in the article’s headline, and the clue must not contain the answer word itself.
-- dropped: For hinted clues, include an exact phrase from the headline and add a crossing‑dependent detail, letting headline‑only solvers succeed about half the time.
-- dropped: For deep clues, base the clue on a fact that appears only in the article body and never in the headline.
-- dropped: All answers must be a single word of three to nine letters that appears in the article.
-- 1 earlier rule(s) kept unchanged
+- added: Avoid deep clues solvable from a uniquely identifying public figure, office, role label, or widely reported stance; require a less famous article detail instead.
+- added: For deep clues with unfamiliar answers, include a concrete article detail that strongly points to that printed word.
+- dropped: Avoid deep clues solvable from a uniquely identifying public figure, office, or widely reported stance; require a less famous article detail instead.
+- dropped: For hinted clues, use a clueable detail from the article body that narrows the answer without making it inferable from broad cultural knowledge alone.
+- 4 earlier rule(s) kept unchanged
 
-Word mix planned for the next puzzle: sports: 1 headline + 1 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 1 headline + 1 hinted
+Word mix planned for the next puzzle: sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-Forecast for that mix: Sports fan 5.01, Entertainment fan 5.12, Current affairs fan 5.2
+Forecast for that mix: Sports fan 5.54, Entertainment fan 5.6, Current affairs fan 5.35
 
 ## Round 5: news of 2026-12-28
 
-**Words solved:** Sports fan 7/8 ✗, Entertainment fan 7/8 ✗, Current affairs fan 6/8
+**Words solved:** Sports fan 6/8, Entertainment fan 7/8 ✗, Current affairs fan 6/8
 
-**Creator's forecast before play:** Sports fan 5.04, Entertainment fan 5.02, Current affairs fan 5.17 (average error 1.59 words)
+**Creator's forecast before play:** Sports fan 5.54, Entertainment fan 5.6, Current affairs fan 5.35 (average error 0.84 words)
 
-**Word mix it chose:** sports: 2 headline + 1 hinted; entertainment: 2 headline + 1 hinted; current_affairs: 1 headline + 1 deep
+**Word mix it chose:** sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-**Clue pool it chose from:** 38 usable clues from 45 drafts; thrown away by its own checks: 6 answer was not 3 to 9 letters, 1 answer was not a word in the article
+**Clue pool it chose from:** 42 usable clues from 45 drafts; thrown away by its own checks: 1 answer was not 3 to 9 letters, 1 answer was not a word in the article
 
 **What the play showed**
-- Deep clues leaked when solvers could infer the answer from headline context, so the rule was tightened.
-- Headline clues consistently worked: every headline‑only solver got them.
-- Hinted clues behaved as intended, being solved about half the time by headline‑only solvers.
+- Deep clues failed when a headline-only solver could identify the answer from a named person, team, or role without needing the article body.
+- Headline clues worked when they described a distinctive event or action from the story rather than generic topic language.
+- For unfamiliar deep answers, article-only clues still worked when they gave a specific body detail that uniquely pointed to the printed word.
 
 **Misses and their causes**
-- Entertainment fan missed 6A MARATHON (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 6A MARATHON (tried: blank): needed a fact the solver never read
-- Sports fan missed 6D MELE (tried: blank): needed a fact the solver never read
-- Current affairs fan missed 6D MELE (tried: ALOE): guess was a close variant
+- Sports fan missed 4D MADDEN (tried: blank): needed a fact the solver never read
+- Current affairs fan missed 4D MADDEN (tried: blank): needed a fact the solver never read
+- Sports fan missed 5D TENEO (tried: blank): needed a fact the solver never read
+- Entertainment fan missed 5D TENEO (tried: BEGEB): answer too unfamiliar to produce
+- Current affairs fan missed 6A REGNEY (tried: blank): needed a fact the solver never read
 
 **What the creator changed**
 
 Solve-rate estimates (chance a reader gets a clue of that kind):
-- fan on headline clues: 86% → 88%
-- fan on hinted clues: 88% → 90%
-- fan on deep clues: 82% → 84%
-- outsider on headline clues: 80% → 84%
-- outsider on hinted clues: 9% → 7%
-- outsider on deep clues: 3% → 17%
+- fan on deep clues: 89% → 92%
+- outsider on deep clues: 28% → 34%
 
 Clue-writing playbook:
-- added: For hinted clues, embed an exact phrase from the headline; the answer must not appear in the headline and crossing letters complete it.
-- added: For deep clues, ensure the answer never appears in the headline and the clue contains no wording that appears in the headline; only article‑body facts should be used.
-- dropped: For hinted clues, embed an exact phrase from the headline and rely on crossing letters to supply the answer, which does not appear in the headline.
-- dropped: For deep clues, base the clue on a fact that occurs only in the article body and never in the headline.
-- 4 earlier rule(s) kept unchanged
+- added: For headline clues, use the story's distinctive dispute, ranking, claim, or decisive event rather than generic topic wording.
+- added: Anchor every deep clue in a body detail absent from the headline and unnecessary to anyone who only saw it.
+- added: Avoid deep clues solvable from a named person, team, employer, role label, or other easily recognised identifier; use a less exposed body detail instead.
+- dropped: For headline clues, use the story's distinctive dispute, ranking, or claim rather than generic topic wording.
+- dropped: For deep clues, anchor the clue in a detail stated in the article body but absent from the headline.
+- dropped: Avoid deep clues solvable from a uniquely identifying public figure, office, role label, or widely reported stance; require a less famous article detail instead.
+- 3 earlier rule(s) kept unchanged
 
-Word mix planned for the next puzzle: sports: 1 headline + 1 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 1 headline + 1 hinted
+Word mix planned for the next puzzle: sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep
 
-Forecast for that mix: Sports fan 5.21, Entertainment fan 5.29, Current affairs fan 5.35
+Forecast for that mix: Sports fan 5.72, Entertainment fan 5.96, Current affairs fan 5.59

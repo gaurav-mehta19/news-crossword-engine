@@ -3,11 +3,9 @@ import type { Logger, ModelRole, TextModel, TextRequest } from "../../applicatio
 import { createSerialQueue, sleep } from "../../shared/async";
 import { UpstreamError } from "../../shared/errors";
 import { HttpStatus, requestJson } from "../http/httpClient";
+import type { LlmProvider } from "./providers";
 import { estimateTokens, TokenBudget } from "./tokenBudget";
 
-const SERVICE = "Groq";
-const ENDPOINT = "https://api.groq.com/openai/v1/chat/completions";
-const TOKENS_PER_MINUTE = 8000;
 const OUTPUT_ATTEMPTS = 2;
 const BASE_SEED = 7;
 
@@ -28,15 +26,13 @@ interface ModelLane {
   readonly budget: TokenBudget;
 }
 
-const supportsReasoningEffort = (model: string): boolean => model.startsWith("openai/gpt-oss");
-
 const schemaName = (task: string): string => task.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 60);
 
-export class GroqTextModel implements TextModel {
+export class ChatCompletionsTextModel implements TextModel {
   private readonly lanes = new Map<string, ModelLane>();
 
   constructor(
-    private readonly apiKey: string,
+    private readonly provider: LlmProvider,
     private readonly models: Readonly<Record<ModelRole, string>>,
     private readonly logger: Logger,
   ) {}
@@ -67,7 +63,10 @@ export class GroqTextModel implements TextModel {
   private laneFor(model: string): ModelLane {
     const existing = this.lanes.get(model);
     if (existing) return existing;
-    const lane = { enqueue: createSerialQueue(), budget: new TokenBudget(TOKENS_PER_MINUTE) };
+    const lane = {
+      enqueue: createSerialQueue(),
+      budget: new TokenBudget(this.provider.tokensPerMinute),
+    };
     this.lanes.set(model, lane);
     return lane;
   }
@@ -97,7 +96,12 @@ export class GroqTextModel implements TextModel {
     const completion = CompletionSchema.safeParse(response.body);
     const content = completion.success ? completion.data.choices[0]?.message.content : null;
     if (!content) {
-      throw new UpstreamError("UPSTREAM_BAD_OUTPUT", SERVICE, "empty completion", response.status);
+      throw new UpstreamError(
+        "UPSTREAM_BAD_OUTPUT",
+        this.provider.service,
+        "empty completion",
+        response.status,
+      );
     }
     let payload: unknown;
     try {
@@ -105,7 +109,7 @@ export class GroqTextModel implements TextModel {
     } catch (cause) {
       throw new UpstreamError(
         "UPSTREAM_BAD_OUTPUT",
-        SERVICE,
+        this.provider.service,
         "completion is not valid JSON",
         response.status,
         { task: request.task },
@@ -116,7 +120,7 @@ export class GroqTextModel implements TextModel {
     if (!parsed.success) {
       throw new UpstreamError(
         "UPSTREAM_BAD_OUTPUT",
-        SERVICE,
+        this.provider.service,
         "completion does not match the requested schema",
         response.status,
         { task: request.task, issues: parsed.error.issues.slice(0, 5) },
@@ -138,17 +142,16 @@ export class GroqTextModel implements TextModel {
   ) {
     try {
       return await requestJson({
-        service: SERVICE,
-        url: ENDPOINT,
+        service: this.provider.service,
+        url: this.provider.endpoint,
         method: "POST",
-        headers: { authorization: `Bearer ${this.apiKey}` },
+        headers: { authorization: `Bearer ${this.provider.apiKey}` },
         timeoutMs: 120_000,
         body: {
           model,
-          temperature: 0,
           seed,
           max_completion_tokens: request.maxOutputTokens,
-          ...(supportsReasoningEffort(model) ? { reasoning_effort: "low" } : {}),
+          ...this.provider.sampling(model),
           messages: [
             { role: "system", content: request.system },
             { role: "user", content: request.prompt },
@@ -167,7 +170,7 @@ export class GroqTextModel implements TextModel {
       ) {
         throw new UpstreamError(
           "UPSTREAM_BAD_OUTPUT",
-          SERVICE,
+          this.provider.service,
           error.message,
           error.httpStatus,
           { task: request.task },

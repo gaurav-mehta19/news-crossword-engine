@@ -2,38 +2,52 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-25",
   "grid": [
-    "###A####C",
-    "GALLAGHER",
-    "H##B####O",
-    "O##U####C",
-    "SPEM##L#K",
-    "T##S##E#E",
-    "#R####A#R",
-    "#BALITSKY",
-    "#C####E##"
+    "BALDING##",
+    "R########",
+    "E##ROOT##",
+    "A##E###S#",
+    "CROCKERY#",
+    "H##I###B#",
+    "E##TALLIS",
+    "S##A###L#",
+    "#PALMER##"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 4,
-      "answer": "ALBUMS",
-      "clue": "Category highlighted in list of top releases for the year",
+      "col": 1,
+      "answer": "BALDING",
+      "clue": "New Desert Island Discs host praised in readers' letters",
       "topic": "entertainment",
       "source": {
-        "title": "The 10 best experimental albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "CROCKERY",
-      "clue": "Items stored near high-speed cricket balls in the indoor nets during training",
+      "col": 1,
+      "answer": "BREACHES",
+      "clue": "Accusations of these followed ceasefire's end",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "ROOT",
+      "clue": "England captain wanting his side to be \"fluid\"",
       "topic": "sports",
       "source": {
         "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
@@ -42,30 +56,30 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "GALLAGHER",
-      "clue": "Midfielder signed for £35m from Atlético Madrid, struggling for minutes this season",
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "RECITAL",
+      "clue": "American term for a lengthy health update from older people",
       "topic": "sports",
       "source": {
-        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "title": "OpenAI’s rogue model must do better, just like me",
+        "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "GHOST",
-      "clue": "Spectral figure mentioned in title of holiday sitcom review",
+      "row": 4,
+      "col": 8,
+      "answer": "SYBIL",
+      "clue": "New nurse Maxted arriving at the convent ahead of the blitz",
       "topic": "entertainment",
       "source": {
-        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
         "published_date": "2026-12-25"
       }
     },
@@ -74,54 +88,40 @@
       "direction": "across",
       "row": 5,
       "col": 1,
-      "answer": "SPEM",
-      "clue": "Latin choral work cited as favourite on programme",
-      "topic": "entertainment",
+      "answer": "CROCKERY",
+      "clue": "Stored beside indoor nets, adding excitement to England practice",
+      "topic": "sports",
       "source": {
-        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
-      "answer": "LEASE",
-      "clue": "Word indicating fresh start in title about new host",
-      "topic": "entertainment",
-      "source": {
-        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 7,
-      "col": 2,
-      "answer": "RBC",
-      "clue": "Bank whose analyst said house prices have run out of puff",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "7A",
+      "id": "5A",
       "direction": "across",
-      "row": 8,
+      "row": 7,
+      "col": 4,
+      "answer": "TALLIS",
+      "clue": "Composer of Spem in Alium, cited by one delighted listener",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
       "col": 2,
-      "answer": "BALITSKY",
-      "clue": "Moscow-installed head of Zaporizhzhia who reported drone injury",
+      "answer": "PALMER",
+      "clue": "BTG managing partner Julie who called tax debt a stress signal",
       "topic": "current_affairs",
       "source": {
-        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
         "published_date": "2026-12-25"
       }
     }
@@ -131,110 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "GALLAGHER"
+          "word": "2A",
+          "guess": "ROOT"
         },
         {
           "word": "2D",
-          "guess": "CROCKERY"
-        },
-        {
-          "word": "3D",
-          "guess": "GHOST"
-        },
-        {
-          "word": "5D",
-          "guess": "LEASE"
-        },
-        {
-          "word": "1D",
-          "guess": ""
+          "guess": "RECITAL"
         },
         {
           "word": "4A",
+          "guess": "CROCKERY"
+        },
+        {
+          "word": "1A",
+          "guess": "BALDING"
+        },
+        {
+          "word": "1D",
+          "guess": "BREACHES"
+        },
+        {
+          "word": "5A",
+          "guess": "TALLIS"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "6A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "BALDING"
+        },
+        {
+          "word": "2A",
+          "guess": "ROOT"
+        },
+        {
           "word": "3D",
-          "guess": "GHOST"
+          "guess": "SYBIL"
         },
         {
-          "word": "5D",
-          "guess": "LEASE"
-        },
-        {
-          "word": "4A",
-          "guess": "SPEM"
+          "word": "5A",
+          "guess": "TALLIS"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "BREACHES"
+        },
+        {
+          "word": "4A",
+          "guess": "CRICKETY"
         },
         {
           "word": "2D",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
+          "word": "6A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "GHOST"
+          "word": "2A",
+          "guess": "ROOT"
         },
         {
-          "word": "6D",
-          "guess": "RBC"
+          "word": "5A",
+          "guess": "TALLIS"
         },
         {
-          "word": "7A",
-          "guess": "BALITSKY"
+          "word": "6A",
+          "guess": "PALMER"
         },
         {
-          "word": "5D",
-          "guess": "LEASE"
-        },
-        {
-          "word": "4A",
-          "guess": "SUIT"
+          "word": "1A",
+          "guess": "BALDING"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "BREACHES"
+        },
+        {
+          "word": "4A",
+          "guess": "CRACKERS"
         },
         {
           "word": "2D",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "3D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     }
   ]
 }

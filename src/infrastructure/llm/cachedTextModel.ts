@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { z } from "zod";
-import type { DocumentStore, TextModel, TextRequest } from "../../application/ports";
+import type { DocumentStore, ModelRole, TextModel, TextRequest } from "../../application/ports";
 
 const EnvelopeSchema = z.object({ task: z.string(), value: z.unknown() });
 
@@ -8,7 +8,7 @@ export class CachedTextModel implements TextModel {
   constructor(
     private readonly inner: TextModel,
     private readonly store: DocumentStore,
-    private readonly fingerprint: string,
+    private readonly fingerprintOf: (role: ModelRole) => string,
   ) {}
 
   async generate<T>(request: TextRequest<T>): Promise<T> {
@@ -27,7 +27,7 @@ export class CachedTextModel implements TextModel {
     return createHash("sha256")
       .update(
         JSON.stringify([
-          this.fingerprint,
+          this.fingerprintOf(request.role),
           request.role,
           request.system,
           request.prompt,

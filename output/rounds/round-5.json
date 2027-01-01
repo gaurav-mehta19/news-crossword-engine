@@ -2,94 +2,24 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-28",
   "grid": [
-    "####WIGAN",
-    "###R###R#",
-    "###E#B#B#",
-    "##SCHEME#",
-    "###O#S#L#",
-    "#MARATHON",
-    "#E#D###A#",
-    "#L#######",
-    "MEDIOCRE#"
+    "##BULLISH",
+    "P#E######",
+    "A#DURHAM#",
+    "T#I####A#",
+    "E#N#T##D#",
+    "REGNEY#D#",
+    "##H#N##E#",
+    "#BAYER#N#",
+    "##M#O####"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 5,
-      "answer": "WIGAN",
-      "clue": "Metropolitan borough where Ashton-in-Makerfield lies",
-      "topic": "current_affairs",
-      "source": {
-        "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "ARBELOA",
-      "clue": "Surname of Fulham's under-fire manager mentioned in the headline",
-      "topic": "sports",
-      "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "RECORD",
-      "clue": "What Bing Crosby broke with his US No 1 album",
-      "topic": "entertainment",
-      "source": {
-        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "BEST",
-      "clue": "Superlative used to describe the 2026 film list",
-      "topic": "entertainment",
-      "source": {
-        "title": "The best films of 2026 … you might not have seen",
-        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
       "col": 3,
-      "answer": "SCHEME",
-      "clue": "Bayer to resume this giving UK patients early access to cancer drugs",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "MARATHON",
-      "clue": "Length of Bedingham's innings described as this",
+      "answer": "BULLISH",
+      "clue": "Confident, as Trescothick was about England's daunting chase",
       "topic": "sports",
       "source": {
         "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
@@ -98,12 +28,82 @@
       }
     },
     {
-      "id": "6D",
+      "id": "1D",
       "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BEDINGHAM",
+      "clue": "South Africa batter whose 182 left tourists facing a huge target",
+      "topic": "sports",
+      "source": {
+        "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "Teenager who steered Northampton past Harlequins at Twickenham",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "DURHAM",
+      "clue": "County side for whom Bedingham played more than 100 Championship innings",
+      "topic": "sports",
+      "source": {
+        "title": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "MADDEN",
+      "clue": "Actor playing the boyfriend Bethany leaves during their vacation",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "TENEO",
+      "clue": "Restructuring advisers unable to find a viable offer so far",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
       "row": 6,
-      "col": 2,
-      "answer": "MELE",
-      "clue": "Hawaiian-style Christmas song included on Crosby's compilation",
+      "col": 1,
+      "answer": "REGNEY",
+      "clue": "Songwriter of a peace plea inspired by the Cuban missile crisis",
       "topic": "entertainment",
       "source": {
         "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
@@ -114,14 +114,14 @@
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "MEDIOCRE",
-      "clue": "Word the coach says the average use when talking about luck",
-      "topic": "sports",
+      "row": 8,
+      "col": 2,
+      "answer": "BAYER",
+      "clue": "Drug company resuming a UK early-access scheme",
+      "topic": "current_affairs",
       "source": {
-        "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
-        "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
         "published_date": "2026-12-28"
       }
     }
@@ -131,75 +131,75 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ARBELOA"
+          "word": "1D",
+          "guess": "BEDINGHAM"
         },
         {
-          "word": "5A",
-          "guess": "SCHEME"
+          "word": "2D",
+          "guess": "PATER"
+        },
+        {
+          "word": "3A",
+          "guess": "DURHAM"
         },
         {
           "word": "7A",
-          "guess": "MEDIOCRE"
+          "guess": "BAYER"
         },
         {
           "word": "1A",
-          "guess": "WIGAN"
-        },
-        {
-          "word": "3D",
-          "guess": "RECORD"
+          "guess": "BULLISH"
         },
         {
           "word": "6A",
-          "guess": "MARATHON"
+          "guess": "REGNEY"
         },
         {
           "word": "4D",
-          "guess": "BEST"
+          "guess": ""
         },
         {
-          "word": "6D",
+          "word": "5D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "2D",
-          "guess": "ARBELOA"
-        },
-        {
-          "word": "3D",
-          "guess": "RECORD"
-        },
-        {
-          "word": "5A",
-          "guess": "SCHEME"
-        },
-        {
-          "word": "6D",
-          "guess": "MELE"
-        },
-        {
-          "word": "7A",
-          "guess": "MEDIOCRE"
+          "guess": "PATER"
         },
         {
           "word": "4D",
-          "guess": "BEST"
-        },
-        {
-          "word": "1A",
-          "guess": "WIGAN"
+          "guess": "MADDEN"
         },
         {
           "word": "6A",
-          "guess": ""
+          "guess": "REGNEY"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "1A",
+          "guess": "BULLISH"
+        },
+        {
+          "word": "1D",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "3A",
+          "guess": "DURHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "BEGEB"
         }
       ],
       "gave_up": false,
@@ -209,32 +209,32 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "WIGAN"
-        },
-        {
-          "word": "2D",
-          "guess": "ARBELOA"
-        },
-        {
-          "word": "3D",
-          "guess": "RECORD"
-        },
-        {
-          "word": "4D",
-          "guess": "BEST"
-        },
-        {
-          "word": "5A",
-          "guess": "SCHEME"
+          "word": "5D",
+          "guess": "TENEO"
         },
         {
           "word": "7A",
-          "guess": "MEDIOCRE"
+          "guess": "BAYER"
         },
         {
-          "word": "6D",
-          "guess": "ALOE"
+          "word": "1A",
+          "guess": "BULLISH"
+        },
+        {
+          "word": "2D",
+          "guess": "PATER"
+        },
+        {
+          "word": "1D",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "3A",
+          "guess": "DURHAM"
+        },
+        {
+          "word": "4D",
+          "guess": ""
         },
         {
           "word": "6A",

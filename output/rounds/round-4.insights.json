@@ -1,50 +1,50 @@
 {
   "insights": {
-    "1D": {
-      "articleId": "technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-      "clueClass": "headline",
-      "guessability": 1,
-      "appeal": 1
-    },
-    "2A": {
+    "1A": {
       "articleId": "film/2026/dec/27/lgbtq-queer-cinema-film",
-      "clueClass": "hinted",
-      "guessability": 2,
-      "appeal": 1
-    },
-    "2D": {
-      "articleId": "sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
-      "clueClass": "headline",
-      "guessability": 2,
-      "appeal": 1
-    },
-    "3D": {
-      "articleId": "sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
       "clueClass": "deep",
       "guessability": 1,
       "appeal": 1
     },
-    "4A": {
-      "articleId": "politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+    "2D": {
+      "articleId": "sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+      "clueClass": "hinted",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "3A": {
+      "articleId": "football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
       "clueClass": "headline",
       "guessability": 1,
+      "appeal": 1
+    },
+    "4D": {
+      "articleId": "football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+      "clueClass": "headline",
+      "guessability": 3,
       "appeal": 1
     },
     "5D": {
       "articleId": "business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-      "clueClass": "headline",
-      "guessability": 1,
+      "clueClass": "deep",
+      "guessability": 0,
       "appeal": 1
     },
-    "6A": {
-      "articleId": "world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "6D": {
+      "articleId": "film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
       "clueClass": "deep",
       "guessability": 1,
       "appeal": 1
     },
     "7A": {
-      "articleId": "lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell",
+      "articleId": "technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
       "clueClass": "headline",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "8A": {
+      "articleId": "sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+      "clueClass": "deep",
       "guessability": 1,
       "appeal": 1
     }
@@ -52,43 +52,11 @@
   "review": {
     "words": [
       {
-        "id": "1D",
-        "answer": "WEAK",
-        "clue": "Descriptor of Britain's AI defence measures",
-        "topic": "current_affairs",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "WEAK"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "WEAK"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "THIN",
-              "WEAK"
-            ]
-          }
-        }
-      },
-      {
-        "id": "2A",
-        "answer": "FLEE",
-        "clue": "Afghan-set animation that Neon steered to three Oscar nominations",
+        "id": "1A",
+        "answer": "CROISETTE",
+        "clue": "Festival promenade named as site of the strong queer lineup",
         "topic": "entertainment",
-        "clueClass": "hinted",
+        "clueClass": "deep",
         "answerInHeadline": false,
         "outcomes": {
           "sports_fan": {
@@ -100,9 +68,9 @@
           },
           "entertainment_fan": {
             "access": "fan",
-            "result": "solved",
+            "result": "missed",
             "guesses": [
-              "FLEE"
+              ""
             ]
           },
           "current_affairs_fan": {
@@ -116,140 +84,111 @@
       },
       {
         "id": "2D",
-        "answer": "FREAKISH",
-        "clue": "Describing the unusual bat-to-fan incident in South Africa",
+        "answer": "ROOT",
+        "clue": "England batter, former captain, top-scored among the top six with 46",
         "topic": "sports",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "FREAKISH"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "FREAKISH"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "FREAKISH"
-            ]
-          }
-        }
-      },
-      {
-        "id": "3D",
-        "answer": "EXECRABLE",
-        "clue": "Word describing Markram's ill-fated shot that led to his dismissal",
-        "topic": "sports",
-        "clueClass": "deep",
+        "clueClass": "hinted",
         "answerInHeadline": false,
         "outcomes": {
           "sports_fan": {
             "access": "fan",
-            "result": "missed",
+            "result": "solved",
             "guesses": [
-              ""
+              "ROOT"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
-            "result": "missed",
+            "result": "solved",
             "guesses": [
-              ""
+              "ROOT"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
-            "result": "missed",
+            "result": "solved",
             "guesses": [
-              "DISMISSED"
+              "ROOT"
             ]
           }
         }
       },
       {
-        "id": "4A",
-        "answer": "HARVESTED",
-        "clue": "Party accused of gathering petition signers' details",
-        "topic": "current_affairs",
+        "id": "3A",
+        "answer": "DOWMAN",
+        "clue": "Player suggested as answer to Arteta's problems in headline claim",
+        "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
         "outcomes": {
           "sports_fan": {
-            "access": "outsider",
-            "result": "missed",
+            "access": "fan",
+            "result": "solved",
             "guesses": [
-              ""
+              "DOWMAN"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
-            "result": "missed",
+            "result": "solved",
             "guesses": [
-              ""
+              "DOWMAN"
             ]
           },
           "current_affairs_fan": {
-            "access": "fan",
-            "result": "missed",
+            "access": "outsider",
+            "result": "solved",
             "guesses": [
-              ""
+              "DOWMAN"
+            ]
+          }
+        }
+      },
+      {
+        "id": "4D",
+        "answer": "MIRROR",
+        "clue": "What Arteta said Arsenal need to look in after draw",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "MIRROR"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "MIRROR"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "MIRROR"
             ]
           }
         }
       },
       {
         "id": "5D",
-        "answer": "DARK",
-        "clue": "Descriptor of gloomy outlook over Australian economy",
-        "topic": "current_affairs",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "DARK"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "missed",
-            "guesses": [
-              ""
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "DARK"
-            ]
-          }
-        }
-      },
-      {
-        "id": "6A",
-        "answer": "BARIC",
-        "clue": "Town devastated by an arms factory explosion mentioned in winner's statement",
+        "answer": "YEAMAN",
+        "clue": "Commonwealth Bank chief economist expecting the country to avoid recession",
         "topic": "current_affairs",
         "clueClass": "deep",
         "answerInHeadline": false,
         "outcomes": {
           "sports_fan": {
             "access": "outsider",
-            "result": "unreached",
-            "guesses": []
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
           },
           "entertainment_fan": {
             "access": "outsider",
@@ -262,16 +201,47 @@
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "BARIC"
+              "YEAMAN"
+            ]
+          }
+        }
+      },
+      {
+        "id": "6D",
+        "answer": "PANDAL",
+        "clue": "Place of worship where the disputed combat sequence was first set",
+        "topic": "entertainment",
+        "clueClass": "deep",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "PANDAL"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
             ]
           }
         }
       },
       {
         "id": "7A",
-        "answer": "HELL",
-        "clue": "Word used in the headline to describe the disastrous party",
-        "topic": "entertainment",
+        "answer": "BRITAIN",
+        "clue": "Country said to have safeguards against AI attacks that are too weak",
+        "topic": "current_affairs",
         "clueClass": "headline",
         "answerInHeadline": true,
         "outcomes": {
@@ -279,36 +249,67 @@
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "HELL"
+              "BRITAIN"
             ]
           },
           "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "BRITAIN"
+            ]
+          },
+          "current_affairs_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "HELL"
+              "BRITAIN"
+            ]
+          }
+        }
+      },
+      {
+        "id": "8A",
+        "answer": "RABADA",
+        "clue": "Proteas quick who said the bat incident was not intentional",
+        "topic": "sports",
+        "clueClass": "deep",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "RABADA"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "RABADA"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "HELL"
+              "RABADA"
             ]
           }
         }
       }
     ],
     "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 5
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
     },
     "gaveUp": {
       "sports_fan": true,
-      "entertainment_fan": true,
+      "entertainment_fan": false,
       "current_affairs_fan": false
     },
-    "bandMiss": 2
+    "bandMiss": 0
   }
 }

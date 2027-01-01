@@ -8,9 +8,9 @@
         "blueprint": "sports: 4 headline; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep",
         "pool": {
           "drafted": 45,
-          "usable": 42,
+          "usable": 36,
           "rejections": {
-            "answer_length": 3
+            "answer_length": 2
           }
         },
         "forecast": {
@@ -19,62 +19,44 @@
           "current_affairs_fan": 5.37
         },
         "solved": {
-          "sports_fan": 6,
+          "sports_fan": 7,
           "entertainment_fan": 7,
-          "current_affairs_fan": 7
+          "current_affairs_fan": 8
         },
         "gaveUp": {
           "sports_fan": false,
           "entertainment_fan": false,
           "current_affairs_fan": false
         },
-        "personasInBand": 1,
-        "bandMiss": 2,
-        "forecastError": 1.33
+        "personasInBand": 0,
+        "bandMiss": 4,
+        "forecastError": 2
       },
       "diagnoses": [
         {
           "persona": "sports_fan",
           "wordId": "1A",
-          "answer": "MAMMA",
+          "answer": "KUSHER",
           "guesses": [
             ""
           ],
           "cause": "no_access"
         },
         {
-          "persona": "current_affairs_fan",
-          "wordId": "1A",
-          "answer": "MAMMA",
-          "guesses": [
-            "MUMMY"
-          ],
-          "cause": "vague_clue"
-        },
-        {
-          "persona": "sports_fan",
-          "wordId": "5A",
-          "answer": "ALTRIA",
-          "guesses": [
-            "ALTRUA"
-          ],
-          "cause": "near_miss"
-        },
-        {
           "persona": "entertainment_fan",
-          "wordId": "5A",
-          "answer": "ALTRIA",
+          "wordId": "1A",
+          "answer": "KUSHER",
           "guesses": [
-            "ALTRUA"
+            ""
           ],
-          "cause": "near_miss"
+          "cause": "no_access"
         }
       ],
       "changes": {
         "takeaways": [
-          "Headline clues consistently reached all solvers when they described the headline without using the answer.",
-          "Deep clues correctly blocked headline‑only solvers when they relied on body‑only facts.",
-          "Mis‑cluing (multiple possible answers) caused a deep clue to be missed, so ambiguity must be eliminated."
+          "Headline clues worked reliably: every headline-only solver got all six of them.",
+          "The entertainment deep clue misbehaved because headline-only solvers could infer the answer from broad world knowledge rather than the article.",
+          "Overall difficulty was too low, so deep clues need article-specific details that point to one printed word only."
         ],
         "solveRates": [
           {
@@ -99,24 +81,23 @@
             "reader": "outsider",
             "clueClass": "deep",
             "before": 0.1,
-            "after": 0.05
+            "after": 0.3
           }
         ],
         "playbookAdded": [
-          "For headline clues, describe the story’s headline context without using the answer word.",
-          "Use only answers that appear verbatim in the article’s headline for headline clues.",
-          "Keep every clue to fourteen words or fewer.",
-          "For deep clues, base the clue on a fact that appears only in the article body, never in the headline.",
-          "Avoid wording that could plausibly match more than one answer.",
-          "For hinted clues, reference a detail mentioned in the headline but require crossing letters to resolve."
+          "Describe the headline story plainly enough that a headline-only solver can recognise it and supply the missing headline word.",
+          "For headline clues, use the story's distinctive dispute, ranking, or claim rather than generic topic wording.",
+          "For deep clues, anchor the clue in a detail stated in the article body but absent from the headline.",
+          "Avoid deep clues solvable by general knowledge or broad category cues; require a specific article detail instead.",
+          "Phrase every clue so one printed article word fits better than any plausible alternative."
         ],
         "playbookDropped": [],
         "playbookKept": 0,
-        "nextBlueprint": "sports: 3 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep",
+        "nextBlueprint": "sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
         "nextForecast": {
-          "sports_fan": 5.8,
-          "entertainment_fan": 5.81,
-          "current_affairs_fan": 5.81
+          "sports_fan": 5.74,
+          "entertainment_fan": 5.48,
+          "current_affairs_fan": 5.41
         }
       }
     },
@@ -125,260 +106,57 @@
       "result": {
         "puzzleId": "round-2",
         "newsDate": "2026-12-25",
-        "blueprint": "sports: 2 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 2 hinted",
+        "blueprint": "sports: 1 headline + 1 hinted + 1 deep; entertainment: 1 headline + 2 deep; current_affairs: 1 headline + 1 deep",
         "pool": {
           "drafted": 45,
-          "usable": 40,
+          "usable": 33,
           "rejections": {
-            "answer_not_in_article": 2
+            "answer_length": 5,
+            "answer_not_in_article": 1
           }
         },
         "forecast": {
-          "sports_fan": 5.81,
-          "entertainment_fan": 5.41,
-          "current_affairs_fan": 5.88
+          "sports_fan": 5.7,
+          "entertainment_fan": 5.63,
+          "current_affairs_fan": 5.41
         },
         "solved": {
-          "sports_fan": 4,
-          "entertainment_fan": 3,
-          "current_affairs_fan": 4
-        },
-        "gaveUp": {
-          "sports_fan": true,
-          "entertainment_fan": true,
-          "current_affairs_fan": false
-        },
-        "personasInBand": 0,
-        "bandMiss": 4,
-        "forecastError": 2.03
-      },
-      "diagnoses": [
-        {
-          "persona": "sports_fan",
-          "wordId": "1D",
-          "answer": "ALBUMS",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "1D",
-          "answer": "ALBUMS",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "1D",
-          "answer": "ALBUMS",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "2D",
-          "answer": "CROCKERY",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "2D",
-          "answer": "CROCKERY",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "3A",
-          "answer": "GALLAGHER",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "3A",
-          "answer": "GALLAGHER",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "sports_fan",
-          "wordId": "4A",
-          "answer": "SPEM",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "4A",
-          "answer": "SPEM",
-          "guesses": [
-            "SUIT"
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "sports_fan",
-          "wordId": "6D",
-          "answer": "RBC",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "6D",
-          "answer": "RBC",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        }
-      ],
-      "changes": {
-        "takeaways": [
-          "Headline clues that omit a clear headline phrase fail for headline‑only solvers.",
-          "Hinted clues need an explicit headline fragment to give the intended half‑success rate.",
-          "Deep clues behaved as expected, confirming the body‑only fact rule."
-        ],
-        "solveRates": [
-          {
-            "reader": "fan",
-            "clueClass": "headline",
-            "before": 0.97,
-            "after": 0.9
-          },
-          {
-            "reader": "fan",
-            "clueClass": "hinted",
-            "before": 0.9,
-            "after": 0.96
-          },
-          {
-            "reader": "outsider",
-            "clueClass": "headline",
-            "before": 0.93,
-            "after": 0.85
-          },
-          {
-            "reader": "outsider",
-            "clueClass": "hinted",
-            "before": 0.4,
-            "after": 0.13
-          }
-        ],
-        "playbookAdded": [
-          "For headline clues, reference a distinctive word or phrase from the headline so solvers can identify the missing answer without reading the article.",
-          "The answer must appear verbatim in the article’s headline, and the clue must not contain the answer word itself.",
-          "For hinted clues, include an exact headline phrase plus a crossing‑dependent detail, allowing headline‑only solvers to succeed about half the time.",
-          "For deep clues, base the clue on a fact that appears only in the article body and never in the headline."
-        ],
-        "playbookDropped": [
-          "For headline clues, describe the story’s headline context without using the answer word.",
-          "Use only answers that appear verbatim in the article’s headline for headline clues.",
-          "For deep clues, base the clue on a fact that appears only in the article body, never in the headline.",
-          "For hinted clues, reference a detail mentioned in the headline but require crossing letters to resolve."
-        ],
-        "playbookKept": 2,
-        "nextBlueprint": "sports: 3 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 1 headline + 1 deep",
-        "nextForecast": {
-          "sports_fan": 5.45,
-          "entertainment_fan": 5.52,
-          "current_affairs_fan": 5.38
-        }
-      }
-    },
-    {
-      "round": 3,
-      "result": {
-        "puzzleId": "round-3",
-        "newsDate": "2026-12-26",
-        "blueprint": "sports: 3 headline + 1 hinted; entertainment: 1 headline + 1 hinted; current_affairs: 1 headline + 1 deep",
-        "pool": {
-          "drafted": 45,
-          "usable": 40,
-          "rejections": {
-            "answer_length": 4
-          }
-        },
-        "forecast": {
-          "sports_fan": 5.58,
-          "entertainment_fan": 5.62,
-          "current_affairs_fan": 5.47
-        },
-        "solved": {
-          "sports_fan": 4,
+          "sports_fan": 6,
           "entertainment_fan": 5,
           "current_affairs_fan": 5
         },
         "gaveUp": {
-          "sports_fan": true,
+          "sports_fan": false,
           "entertainment_fan": false,
           "current_affairs_fan": false
         },
-        "personasInBand": 2,
-        "bandMiss": 1,
-        "forecastError": 0.89
+        "personasInBand": 3,
+        "bandMiss": 0,
+        "forecastError": 0.45
       },
       "diagnoses": [
         {
-          "persona": "sports_fan",
-          "wordId": "1D",
-          "answer": "WANDERERS",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
           "persona": "entertainment_fan",
-          "wordId": "1D",
-          "answer": "WANDERERS",
+          "wordId": "2D",
+          "answer": "RECITAL",
           "guesses": [
             ""
           ],
-          "cause": "no_access"
+          "cause": "obscure_answer"
         },
         {
           "persona": "current_affairs_fan",
-          "wordId": "1D",
-          "answer": "WANDERERS",
+          "wordId": "2D",
+          "answer": "RECITAL",
           "guesses": [
             ""
           ],
-          "cause": "no_access"
+          "cause": "obscure_answer"
         },
         {
           "persona": "sports_fan",
           "wordId": "3D",
-          "answer": "BOUNDARY",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "3D",
-          "answer": "BOUNDARY",
+          "answer": "SYBIL",
           "guesses": [
             ""
           ],
@@ -387,211 +165,34 @@
         {
           "persona": "current_affairs_fan",
           "wordId": "3D",
-          "answer": "BOUNDARY",
+          "answer": "SYBIL",
           "guesses": [
             ""
           ],
           "cause": "no_access"
         },
         {
-          "persona": "sports_fan",
+          "persona": "entertainment_fan",
           "wordId": "4A",
-          "answer": "BACKROOMS",
+          "answer": "CROCKERY",
           "guesses": [
-            ""
+            "CRICKETY"
           ],
-          "cause": "no_access"
+          "cause": "near_miss"
         },
         {
           "persona": "current_affairs_fan",
           "wordId": "4A",
-          "answer": "BACKROOMS",
+          "answer": "CROCKERY",
           "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "7A",
-          "answer": "KORAM",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        }
-      ],
-      "changes": {
-        "takeaways": [
-          "Hinted clues that omitted a headline phrase failed for all headline‑only solvers, so the phrase must be mandatory.",
-          "Deep clues performed as intended; keeping the fact exclusive to the article body prevents accidental solves.",
-          "Four drafts were discarded for answer length, confirming the need for an explicit length rule."
-        ],
-        "solveRates": [
-          {
-            "reader": "fan",
-            "clueClass": "headline",
-            "before": 0.9,
-            "after": 0.87
-          },
-          {
-            "reader": "fan",
-            "clueClass": "hinted",
-            "before": 0.96,
-            "after": 0.87
-          },
-          {
-            "reader": "fan",
-            "clueClass": "deep",
-            "before": 0.9,
-            "after": 0.91
-          },
-          {
-            "reader": "outsider",
-            "clueClass": "headline",
-            "before": 0.85,
-            "after": 0.84
-          },
-          {
-            "reader": "outsider",
-            "clueClass": "hinted",
-            "before": 0.13,
-            "after": 0.1
-          },
-          {
-            "reader": "outsider",
-            "clueClass": "deep",
-            "before": 0.05,
-            "after": 0.04
-          }
-        ],
-        "playbookAdded": [
-          "For hinted clues, include an exact phrase from the headline and add a crossing‑dependent detail, letting headline‑only solvers succeed about half the time.",
-          "All answers must be a single word of three to nine letters that appears in the article."
-        ],
-        "playbookDropped": [
-          "For hinted clues, include an exact headline phrase plus a crossing‑dependent detail, allowing headline‑only solvers to succeed about half the time.",
-          "Avoid wording that could plausibly match more than one answer."
-        ],
-        "playbookKept": 4,
-        "nextBlueprint": "sports: 1 headline + 1 deep; entertainment: 1 headline + 1 deep; current_affairs: 3 headline + 1 deep",
-        "nextForecast": {
-          "sports_fan": 5.22,
-          "entertainment_fan": 5.3,
-          "current_affairs_fan": 5.39
-        }
-      }
-    },
-    {
-      "round": 4,
-      "result": {
-        "puzzleId": "round-4",
-        "newsDate": "2026-12-27",
-        "blueprint": "sports: 1 headline + 1 deep; entertainment: 1 headline + 1 hinted; current_affairs: 3 headline + 1 deep",
-        "pool": {
-          "drafted": 45,
-          "usable": 40,
-          "rejections": {
-            "answer_length": 3,
-            "answer_not_in_article": 2
-          }
-        },
-        "forecast": {
-          "sports_fan": 5.26,
-          "entertainment_fan": 5.28,
-          "current_affairs_fan": 5.41
-        },
-        "solved": {
-          "sports_fan": 4,
-          "entertainment_fan": 4,
-          "current_affairs_fan": 5
-        },
-        "gaveUp": {
-          "sports_fan": true,
-          "entertainment_fan": true,
-          "current_affairs_fan": false
-        },
-        "personasInBand": 1,
-        "bandMiss": 2,
-        "forecastError": 0.98
-      },
-      "diagnoses": [
-        {
-          "persona": "sports_fan",
-          "wordId": "2A",
-          "answer": "FLEE",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "2A",
-          "answer": "FLEE",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "sports_fan",
-          "wordId": "3D",
-          "answer": "EXECRABLE",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "3D",
-          "answer": "EXECRABLE",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "3D",
-          "answer": "EXECRABLE",
-          "guesses": [
-            "DISMISSED"
+            "CRACKERS"
           ],
           "cause": "near_miss"
         },
         {
           "persona": "sports_fan",
-          "wordId": "4A",
-          "answer": "HARVESTED",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "4A",
-          "answer": "HARVESTED",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "current_affairs_fan",
-          "wordId": "4A",
-          "answer": "HARVESTED",
-          "guesses": [
-            ""
-          ],
-          "cause": "no_access"
-        },
-        {
-          "persona": "entertainment_fan",
-          "wordId": "5D",
-          "answer": "DARK",
+          "wordId": "6A",
+          "answer": "PALMER",
           "guesses": [
             ""
           ],
@@ -600,98 +201,87 @@
         {
           "persona": "entertainment_fan",
           "wordId": "6A",
-          "answer": "BARIC",
+          "answer": "PALMER",
           "guesses": [
             ""
           ],
-          "cause": "obscure_answer"
+          "cause": "no_access"
         }
       ],
       "changes": {
         "takeaways": [
-          "Headline clues failed when the chosen answer was a common word; distinctiveness is essential.",
-          "Hinted clues must contain a verbatim headline fragment to give headline‑only solvers a foothold.",
-          "Deep clues behaved as intended, confirming the body‑only fact requirement."
+          "One deep clue was too gettable from general knowledge, so deep clues must avoid famous standalone references that bypass the article.",
+          "The hinted clue invited equally plausible near-fits, so hinted clues need a sharper article-specific pointer to one printed word.",
+          "Headline clues worked as intended: headline-only solvers consistently recognised the story and supplied the answer."
         ],
         "solveRates": [
           {
             "reader": "fan",
             "clueClass": "headline",
-            "before": 0.87,
-            "after": 0.86
+            "before": 0.97,
+            "after": 0.98
           },
           {
             "reader": "fan",
             "clueClass": "hinted",
-            "before": 0.87,
-            "after": 0.88
+            "before": 0.9,
+            "after": 0.92
           },
           {
             "reader": "fan",
             "clueClass": "deep",
-            "before": 0.91,
-            "after": 0.82
+            "before": 0.9,
+            "after": 0.94
           },
           {
             "reader": "outsider",
             "clueClass": "headline",
-            "before": 0.84,
-            "after": 0.8
+            "before": 0.93,
+            "after": 0.95
           },
           {
             "reader": "outsider",
             "clueClass": "hinted",
-            "before": 0.1,
-            "after": 0.09
+            "before": 0.4,
+            "after": 0.27
           },
           {
             "reader": "outsider",
             "clueClass": "deep",
-            "before": 0.04,
-            "after": 0.03
+            "before": 0.3,
+            "after": 0.28
           }
         ],
         "playbookAdded": [
-          "Choose a distinctive, non‑generic word from the headline as the answer.",
-          "Phrase the headline clue using a recognizable word or phrase from that headline, without using the answer itself.",
-          "For hinted clues, embed an exact phrase from the headline and rely on crossing letters to supply the answer, which does not appear in the headline.",
-          "For deep clues, base the clue on a fact that occurs only in the article body and never in the headline.",
-          "Ensure the answer is a single word of three to nine letters that appears somewhere in the article."
+          "For hinted clues, add one article-specific detail that singles out the answer from close plausible variants."
         ],
-        "playbookDropped": [
-          "For headline clues, reference a distinctive word or phrase from the headline so solvers can identify the missing answer without reading the article.",
-          "The answer must appear verbatim in the article’s headline, and the clue must not contain the answer word itself.",
-          "For hinted clues, include an exact phrase from the headline and add a crossing‑dependent detail, letting headline‑only solvers succeed about half the time.",
-          "For deep clues, base the clue on a fact that appears only in the article body and never in the headline.",
-          "All answers must be a single word of three to nine letters that appears in the article."
-        ],
-        "playbookKept": 1,
-        "nextBlueprint": "sports: 1 headline + 1 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 1 headline + 1 hinted",
+        "playbookDropped": [],
+        "playbookKept": 5,
+        "nextBlueprint": "sports: 3 headline + 1 deep; entertainment: 2 hinted; current_affairs: 1 headline + 1 deep",
         "nextForecast": {
-          "sports_fan": 5.01,
-          "entertainment_fan": 5.12,
-          "current_affairs_fan": 5.2
+          "sports_fan": 5.73,
+          "entertainment_fan": 6.11,
+          "current_affairs_fan": 5.68
         }
       }
     },
     {
-      "round": 5,
+      "round": 3,
       "result": {
-        "puzzleId": "round-5",
-        "newsDate": "2026-12-28",
-        "blueprint": "sports: 2 headline + 1 hinted; entertainment: 2 headline + 1 hinted; current_affairs: 1 headline + 1 deep",
+        "puzzleId": "round-3",
+        "newsDate": "2026-12-26",
+        "blueprint": "sports: 3 headline + 1 hinted; entertainment: 2 hinted; current_affairs: 1 headline + 1 deep",
         "pool": {
           "drafted": 45,
-          "usable": 38,
+          "usable": 39,
           "rejections": {
-            "answer_length": 6,
-            "answer_not_in_article": 1
+            "answer_length": 2
           }
         },
         "forecast": {
-          "sports_fan": 5.04,
-          "entertainment_fan": 5.02,
-          "current_affairs_fan": 5.17
+          "sports_fan": 5.71,
+          "entertainment_fan": 6.15,
+          "current_affairs_fan": 5.55
         },
         "solved": {
           "sports_fan": 7,
@@ -705,13 +295,22 @@
         },
         "personasInBand": 1,
         "bandMiss": 2,
-        "forecastError": 1.59
+        "forecastError": 0.86
       },
       "diagnoses": [
         {
+          "persona": "sports_fan",
+          "wordId": "3A",
+          "answer": "MORAN",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
           "persona": "entertainment_fan",
-          "wordId": "6A",
-          "answer": "MARATHON",
+          "wordId": "4D",
+          "answer": "MURPHY",
           "guesses": [
             ""
           ],
@@ -719,8 +318,158 @@
         },
         {
           "persona": "current_affairs_fan",
-          "wordId": "6A",
-          "answer": "MARATHON",
+          "wordId": "4D",
+          "answer": "MURPHY",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "wordId": "8A",
+          "answer": "YORKSHIRE",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        }
+      ],
+      "changes": {
+        "takeaways": [
+          "Headline clues worked as intended, but hinted clues split: one was too hard for headline-only solvers while two were too easy through broad cultural knowledge.",
+          "One deep clue was gettable without the article because the clue named a uniquely identifying public figure and stance.",
+          "The only discarded drafts were overlength answers, so no clue-phrasing rule needs changing for writer-check reasons."
+        ],
+        "solveRates": [
+          {
+            "reader": "fan",
+            "clueClass": "headline",
+            "before": 0.98,
+            "after": 0.98
+          },
+          {
+            "reader": "fan",
+            "clueClass": "hinted",
+            "before": 0.92,
+            "after": 0.95
+          },
+          {
+            "reader": "fan",
+            "clueClass": "deep",
+            "before": 0.94,
+            "after": 0.95
+          },
+          {
+            "reader": "outsider",
+            "clueClass": "headline",
+            "before": 0.95,
+            "after": 0.96
+          },
+          {
+            "reader": "outsider",
+            "clueClass": "hinted",
+            "before": 0.27,
+            "after": 0.38
+          },
+          {
+            "reader": "outsider",
+            "clueClass": "deep",
+            "before": 0.28,
+            "after": 0.3
+          }
+        ],
+        "playbookAdded": [
+          "Avoid deep clues solvable from a uniquely identifying public figure, office, or widely reported stance; require a less famous article detail instead.",
+          "For hinted clues, use a clueable detail from the article body that narrows the answer without making it inferable from broad cultural knowledge alone."
+        ],
+        "playbookDropped": [
+          "Avoid deep clues solvable by general knowledge or broad category cues; require a specific article detail instead.",
+          "For hinted clues, add one article-specific detail that singles out the answer from close plausible variants."
+        ],
+        "playbookKept": 4,
+        "nextBlueprint": "sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
+        "nextForecast": {
+          "sports_fan": 5.81,
+          "entertainment_fan": 5.72,
+          "current_affairs_fan": 5.44
+        }
+      }
+    },
+    {
+      "round": 4,
+      "result": {
+        "puzzleId": "round-4",
+        "newsDate": "2026-12-27",
+        "blueprint": "sports: 2 headline + 1 hinted + 1 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
+        "pool": {
+          "drafted": 45,
+          "usable": 38,
+          "rejections": {
+            "answer_length": 2,
+            "answer_not_in_article": 1
+          }
+        },
+        "forecast": {
+          "sports_fan": 5.82,
+          "entertainment_fan": 5.73,
+          "current_affairs_fan": 5.39
+        },
+        "solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "gaveUp": {
+          "sports_fan": true,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "personasInBand": 3,
+        "bandMiss": 0,
+        "forecastError": 0.57
+      },
+      "diagnoses": [
+        {
+          "persona": "sports_fan",
+          "wordId": "1A",
+          "answer": "CROISETTE",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "entertainment_fan",
+          "wordId": "1A",
+          "answer": "CROISETTE",
+          "guesses": [
+            ""
+          ],
+          "cause": "obscure_answer"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "wordId": "1A",
+          "answer": "CROISETTE",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "sports_fan",
+          "wordId": "5D",
+          "answer": "YEAMAN",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "entertainment_fan",
+          "wordId": "5D",
+          "answer": "YEAMAN",
           "guesses": [
             ""
           ],
@@ -729,7 +478,7 @@
         {
           "persona": "sports_fan",
           "wordId": "6D",
-          "answer": "MELE",
+          "answer": "PANDAL",
           "guesses": [
             ""
           ],
@@ -738,71 +487,184 @@
         {
           "persona": "current_affairs_fan",
           "wordId": "6D",
-          "answer": "MELE",
+          "answer": "PANDAL",
           "guesses": [
-            "ALOE"
+            ""
           ],
-          "cause": "near_miss"
+          "cause": "no_access"
         }
       ],
       "changes": {
         "takeaways": [
-          "Deep clues leaked when solvers could infer the answer from headline context, so the rule was tightened.",
-          "Headline clues consistently worked: every headline‑only solver got them.",
-          "Hinted clues behaved as intended, being solved about half the time by headline‑only solvers."
+          "One deep clue failed because the article reader knew the fact but still could not retrieve an unfamiliar answer from it.",
+          "Another deep clue was too guessable from broad sports knowledge and a distinctive role label, so headline-only solvers all got it.",
+          "The headline clues worked well when they pointed to a distinctive claim or image from the headline story."
         ],
         "solveRates": [
           {
             "reader": "fan",
-            "clueClass": "headline",
-            "before": 0.86,
-            "after": 0.88
-          },
-          {
-            "reader": "fan",
             "clueClass": "hinted",
-            "before": 0.88,
-            "after": 0.9
+            "before": 0.95,
+            "after": 0.96
           },
           {
             "reader": "fan",
             "clueClass": "deep",
-            "before": 0.82,
-            "after": 0.84
+            "before": 0.95,
+            "after": 0.89
           },
           {
             "reader": "outsider",
             "clueClass": "headline",
-            "before": 0.8,
-            "after": 0.84
+            "before": 0.96,
+            "after": 0.97
           },
           {
             "reader": "outsider",
             "clueClass": "hinted",
-            "before": 0.09,
-            "after": 0.07
+            "before": 0.38,
+            "after": 0.47
           },
           {
             "reader": "outsider",
             "clueClass": "deep",
-            "before": 0.03,
-            "after": 0.17
+            "before": 0.3,
+            "after": 0.28
           }
         ],
         "playbookAdded": [
-          "For hinted clues, embed an exact phrase from the headline; the answer must not appear in the headline and crossing letters complete it.",
-          "For deep clues, ensure the answer never appears in the headline and the clue contains no wording that appears in the headline; only article‑body facts should be used."
+          "Avoid deep clues solvable from a uniquely identifying public figure, office, role label, or widely reported stance; require a less famous article detail instead.",
+          "For deep clues with unfamiliar answers, include a concrete article detail that strongly points to that printed word."
         ],
         "playbookDropped": [
-          "For hinted clues, embed an exact phrase from the headline and rely on crossing letters to supply the answer, which does not appear in the headline.",
-          "For deep clues, base the clue on a fact that occurs only in the article body and never in the headline."
+          "Avoid deep clues solvable from a uniquely identifying public figure, office, or widely reported stance; require a less famous article detail instead.",
+          "For hinted clues, use a clueable detail from the article body that narrows the answer without making it inferable from broad cultural knowledge alone."
         ],
         "playbookKept": 4,
-        "nextBlueprint": "sports: 1 headline + 1 hinted; entertainment: 3 headline + 1 hinted; current_affairs: 1 headline + 1 hinted",
+        "nextBlueprint": "sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
         "nextForecast": {
-          "sports_fan": 5.21,
-          "entertainment_fan": 5.29,
+          "sports_fan": 5.54,
+          "entertainment_fan": 5.6,
           "current_affairs_fan": 5.35
+        }
+      }
+    },
+    {
+      "round": 5,
+      "result": {
+        "puzzleId": "round-5",
+        "newsDate": "2026-12-28",
+        "blueprint": "sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
+        "pool": {
+          "drafted": 45,
+          "usable": 42,
+          "rejections": {
+            "answer_length": 1,
+            "answer_not_in_article": 1
+          }
+        },
+        "forecast": {
+          "sports_fan": 5.54,
+          "entertainment_fan": 5.6,
+          "current_affairs_fan": 5.35
+        },
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 6
+        },
+        "gaveUp": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "personasInBand": 2,
+        "bandMiss": 1,
+        "forecastError": 0.84
+      },
+      "diagnoses": [
+        {
+          "persona": "sports_fan",
+          "wordId": "4D",
+          "answer": "MADDEN",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "wordId": "4D",
+          "answer": "MADDEN",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "sports_fan",
+          "wordId": "5D",
+          "answer": "TENEO",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        },
+        {
+          "persona": "entertainment_fan",
+          "wordId": "5D",
+          "answer": "TENEO",
+          "guesses": [
+            "BEGEB"
+          ],
+          "cause": "obscure_answer"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "wordId": "6A",
+          "answer": "REGNEY",
+          "guesses": [
+            ""
+          ],
+          "cause": "no_access"
+        }
+      ],
+      "changes": {
+        "takeaways": [
+          "Deep clues failed when a headline-only solver could identify the answer from a named person, team, or role without needing the article body.",
+          "Headline clues worked when they described a distinctive event or action from the story rather than generic topic language.",
+          "For unfamiliar deep answers, article-only clues still worked when they gave a specific body detail that uniquely pointed to the printed word."
+        ],
+        "solveRates": [
+          {
+            "reader": "fan",
+            "clueClass": "deep",
+            "before": 0.89,
+            "after": 0.92
+          },
+          {
+            "reader": "outsider",
+            "clueClass": "deep",
+            "before": 0.28,
+            "after": 0.34
+          }
+        ],
+        "playbookAdded": [
+          "For headline clues, use the story's distinctive dispute, ranking, claim, or decisive event rather than generic topic wording.",
+          "Anchor every deep clue in a body detail absent from the headline and unnecessary to anyone who only saw it.",
+          "Avoid deep clues solvable from a named person, team, employer, role label, or other easily recognised identifier; use a less exposed body detail instead."
+        ],
+        "playbookDropped": [
+          "For headline clues, use the story's distinctive dispute, ranking, or claim rather than generic topic wording.",
+          "For deep clues, anchor the clue in a detail stated in the article body but absent from the headline.",
+          "Avoid deep clues solvable from a uniquely identifying public figure, office, role label, or widely reported stance; require a less famous article detail instead."
+        ],
+        "playbookKept": 3,
+        "nextBlueprint": "sports: 2 headline + 2 deep; entertainment: 2 deep; current_affairs: 1 headline + 1 deep",
+        "nextForecast": {
+          "sports_fan": 5.72,
+          "entertainment_fan": 5.96,
+          "current_affairs_fan": 5.59
         }
       }
     }
