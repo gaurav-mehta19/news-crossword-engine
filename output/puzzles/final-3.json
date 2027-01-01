@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "I########",
+    "RABADA###",
+    "A#R###T##",
+    "N#I#CROSS",
+    "##C###R#T",
+    "##K#B#O#A",
+    "##E#A#N#T",
+    "##L#L#T#U",
+    "#ELSINORE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "IRAN",
+      "clue": "Country facing possible fresh US strikes as crude prices jump",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "RABADA",
+      "clue": "Proteas fast bowler rebounded with seven wickets at Centurion",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BRICKELL",
+      "clue": "Questioned why parliamentarians should be exceptional under outside-employment rules",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Second jobs may be a boon for MPs, but they are a lifeline for many",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/second-jobs-may-be-a-boon-for-mps-but-they-are-a-lifeline-for-many",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "TORONTO",
+      "clue": "University city where an accidentally running computer helped launch the AI era",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "CROSS",
+      "clue": "Former world champion Rob ended Beau's historic run",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "STATUE",
+      "clue": "Bavuma resembles this until moving at the last moment",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "BALI",
+      "clue": "Indonesian island hosting national-board presentations in November",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ELSINORE",
+      "clue": "Oscar-tipped biopic Andrew Scott discusses on Graham Norton's red couch",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "5A",
+          "guess": "CROSS"
+        },
+        {
+          "word": "6D",
+          "guess": "STATUE"
+        },
+        {
+          "word": "7D",
+          "guess": "BALI"
+        },
+        {
+          "word": "1D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BACKBONE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "1D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "7D",
+          "guess": "BALI"
+        },
+        {
+          "word": "6D",
+          "guess": "STATUE"
+        },
+        {
+          "word": "5A",
+          "guess": "CROSS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BRICKELL"
+        },
+        {
+          "word": "7D",
+          "guess": "BALI"
+        },
+        {
+          "word": "2A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "6D",
+          "guess": "STATUE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -107,7 +107,7 @@ export class PlayerAgent {
         noteMisfit,
       );
       if (moves.length === 0) {
-        if (retriesLeft === 0) break;
+        if (retriesLeft === 0 || pass > 1) break;
         retriesLeft -= 1;
         nudge = EMPTY_REPLY_NUDGE;
         continue;

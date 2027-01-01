@@ -16,7 +16,7 @@ export type Beliefs = z.infer<typeof BeliefsSchema>;
 
 export const PRIOR_RATE: Record<Access, Record<ClueClass, number>> = {
   fan: { headline: 0.92, hinted: 0.9, deep: 0.85 },
-  outsider: { headline: 0.7, hinted: 0.4, deep: 0.1 },
+  outsider: { headline: 0.7, hinted: 0.6, deep: 0.1 },
 };
 
 const PRIOR_STRENGTH = 4;

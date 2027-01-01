@@ -5,6 +5,7 @@ import { createRng } from "../../shared/random";
 import type { Logger } from "../ports";
 import type { CandidateJudge } from "./candidateJudge";
 import { REJECTION_REASONS, type RejectionReason, screenDrafts } from "./candidateScreen";
+import type { ClosedBookProbe } from "./closedBookProbe";
 import type { ClueWriter } from "./clueWriter";
 import type { CreatorState } from "./creatorState";
 import type { Composition, PuzzleComposer } from "./puzzleComposer";
@@ -15,6 +16,7 @@ export interface PoolReport {
   readonly drafted: number;
   readonly usable: number;
   readonly rejections: Partial<Record<RejectionReason, number>>;
+  readonly closedBook: { readonly tested: number; readonly leaked: number };
 }
 
 export interface Creation extends Composition {
@@ -24,6 +26,7 @@ export interface Creation extends Composition {
 export class CreatorAgent {
   constructor(
     private readonly clueWriter: ClueWriter,
+    private readonly closedBook: ClosedBookProbe,
     private readonly judge: CandidateJudge,
     private readonly composer: PuzzleComposer,
     private readonly logger: Logger,
@@ -51,7 +54,8 @@ export class CreatorAgent {
         answers.add(candidate.answer);
         return true;
       });
-    const pool = await this.judge.judge(screened);
+    const probe = await this.closedBook.probe(puzzleId, screened);
+    const pool = await this.judge.judge(screened, probe.leaked);
     const rejections: Partial<Record<RejectionReason, number>> = {};
     for (const reason of REJECTION_REASONS) {
       const count = perTopic.reduce((sum, topic) => sum + (topic.rejections[reason] ?? 0), 0);
@@ -61,6 +65,7 @@ export class CreatorAgent {
       drafted: perTopic.reduce((sum, topic) => sum + topic.drafted, 0),
       usable: pool.length,
       rejections,
+      closedBook: { tested: probe.tested, leaked: probe.leaked.size },
     };
     this.logger.info("clue pool ready", { puzzleId, ...report });
     const composition = this.composer.compose(

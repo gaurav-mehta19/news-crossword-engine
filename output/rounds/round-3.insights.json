@@ -1,60 +1,60 @@
 {
   "insights": {
-    "1D": {
+    "1A": {
       "articleId": "football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
       "clueClass": "headline",
-      "guessability": 2,
-      "appeal": 2
+      "guessability": 1,
+      "appeal": 1
     },
-    "2D": {
-      "articleId": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
-      "clueClass": "headline",
+    "1D": {
+      "articleId": "media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+      "clueClass": "deep",
       "guessability": 1,
       "appeal": 2
     },
-    "3A": {
-      "articleId": "us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+    "2D": {
+      "articleId": "politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
       "clueClass": "deep",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "3A": {
+      "articleId": "technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "3D": {
+      "articleId": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "clueClass": "headline",
       "guessability": 1,
       "appeal": 1
     },
     "4D": {
-      "articleId": "football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-      "clueClass": "hinted",
-      "guessability": 2,
-      "appeal": 2
-    },
-    "5A": {
-      "articleId": "us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-      "clueClass": "headline",
-      "guessability": 3,
+      "articleId": "sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+      "clueClass": "deep",
+      "guessability": 1,
       "appeal": 1
     },
-    "6D": {
-      "articleId": "culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
-      "clueClass": "hinted",
-      "guessability": 2,
-      "appeal": 2
-    },
-    "7A": {
-      "articleId": "football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+    "5D": {
+      "articleId": "sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
       "clueClass": "headline",
-      "guessability": 3,
-      "appeal": 2
-    },
-    "8A": {
-      "articleId": "tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
-      "clueClass": "hinted",
       "guessability": 2,
+      "appeal": 1
+    },
+    "6A": {
+      "articleId": "culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+      "clueClass": "hinted",
+      "guessability": 1,
       "appeal": 1
     }
   },
   "review": {
     "words": [
       {
-        "id": "1D",
+        "id": "1A",
         "answer": "DOKU",
-        "clue": "Scorer whose strike beat Newcastle despite goalkeeper's latest blunder",
+        "clue": "Match-winner who spared City's goalkeeper after his latest blunder",
         "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -78,45 +78,45 @@
             "result": "solved",
             "guesses": [
               "DOKU"
+            ]
+          }
+        }
+      },
+      {
+        "id": "1D",
+        "answer": "DYLAN",
+        "clue": "Musician providing The Idiot's theme",
+        "topic": "entertainment",
+        "clueClass": "deep",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "DYLAN"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
             ]
           }
         }
       },
       {
         "id": "2D",
-        "answer": "BAVUMA",
-        "clue": "Captain's defiance resisted England after South Africa reeled at 18 for two",
-        "topic": "sports",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "BAVUMA"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "BAVUMA"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "BAVUMA"
-            ]
-          }
-        }
-      },
-      {
-        "id": "3A",
-        "answer": "MORAN",
-        "clue": "Kansas Republican senator saying no imminent threat was shown",
+        "answer": "CHANNEL",
+        "clue": "Philp ventured within 400 metres of a French warship here",
         "topic": "current_affairs",
         "clueClass": "deep",
         "answerInHeadline": false,
@@ -132,53 +132,22 @@
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "MORAN"
+              "CHANNEL"
             ]
           },
           "current_affairs_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "MORAN"
+              "CHANNEL"
             ]
           }
         }
       },
       {
-        "id": "4D",
-        "answer": "MURPHY",
-        "clue": "Newcastle winger gifted an equaliser by a wayward throw",
-        "topic": "sports",
-        "clueClass": "hinted",
-        "answerInHeadline": false,
-        "outcomes": {
-          "sports_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "MURPHY"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "missed",
-            "guesses": [
-              ""
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "missed",
-            "guesses": [
-              ""
-            ]
-          }
-        }
-      },
-      {
-        "id": "5A",
-        "answer": "CUBA",
-        "clue": "Island nation Trump suggested could face US military action",
+        "id": "3A",
+        "answer": "BACKLASH",
+        "clue": "Public pushback against big tech that became tangible in 2026",
         "topic": "current_affairs",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -187,60 +156,29 @@
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "CUBA"
+              "BACKLASH"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "CUBA"
+              "BACKLASH"
             ]
           },
           "current_affairs_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "CUBA"
+              "BACKLASH"
             ]
           }
         }
       },
       {
-        "id": "6D",
-        "answer": "BYRDS",
-        "clue": "Band whose lyrics made Ecclesiastes phrase iconic for modern listeners",
-        "topic": "entertainment",
-        "clueClass": "hinted",
-        "answerInHeadline": false,
-        "outcomes": {
-          "sports_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "BYRDS"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "BYRDS"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "BYRDS"
-            ]
-          }
-        }
-      },
-      {
-        "id": "7A",
-        "answer": "ARTETA",
-        "clue": "Manager preferring 3-2 wins still demanded total control at the back",
+        "id": "3D",
+        "answer": "BAVUMA",
+        "clue": "Captain whose defiance could not prevent England seizing the upper hand",
         "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -249,45 +187,45 @@
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "ARTETA"
+              "BAVUMA"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "ARTETA"
+              "BAVUMA"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "ARTETA"
+              "BAVUMA"
             ]
           }
         }
       },
       {
-        "id": "8A",
-        "answer": "YORKSHIRE",
-        "clue": "County where John, Lucy and Henry head for a Christmas break",
-        "topic": "entertainment",
-        "clueClass": "hinted",
+        "id": "4D",
+        "answer": "CURRY",
+        "clue": "Flanker making his 200th club appearance in the back-row battle",
+        "topic": "sports",
+        "clueClass": "deep",
         "answerInHeadline": false,
         "outcomes": {
           "sports_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "YORKSHIRE"
-            ]
-          },
-          "entertainment_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "YORKSHIRE"
+              "CURRY"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "CURRY"
             ]
           },
           "current_affairs_fan": {
@@ -298,11 +236,73 @@
             ]
           }
         }
+      },
+      {
+        "id": "5D",
+        "answer": "SALE",
+        "clue": "Club whose red mist helped Gloucester reach the Prem top four",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "SALE"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SALE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SALE"
+            ]
+          }
+        }
+      },
+      {
+        "id": "6A",
+        "answer": "JEWEL",
+        "clue": "Gem and obscure Tyrannosaurus Rex song inspiring Electric Blue",
+        "topic": "entertainment",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "JEWEL"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "JEWEL"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "JEWEL"
+            ]
+          }
+        }
       }
     ],
     "solved": {
-      "sports_fan": 7,
-      "entertainment_fan": 7,
+      "sports_fan": 6,
+      "entertainment_fan": 8,
       "current_affairs_fan": 6
     },
     "gaveUp": {

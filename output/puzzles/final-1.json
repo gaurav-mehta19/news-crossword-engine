@@ -2,108 +2,24 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-29",
   "grid": [
-    "#OECD####",
-    "##V##D###",
-    "##EUROPE#",
-    "##R##W###",
-    "WTTW#M#I#",
-    "##O##A#T#",
-    "##NGONDA#",
-    "#######L#",
-    "BOUNDARY#"
+    "ALBUMS###",
+    "U##P##B#D",
+    "S##S#MOJO",
+    "T##T##U#C",
+    "E##R##N#T",
+    "N#DECIDER",
+    "###A##A#I",
+    "###MACRON",
+    "######Y#E"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "OECD",
-      "clue": "Body reporting London lost most residents among industrialised capitals",
-      "topic": "current_affairs",
-      "source": {
-        "title": "London has had biggest exodus of residents among global capitals, says OECD",
-        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 3,
-      "answer": "EVERTON",
-      "clue": "Opponents in March when teenager became youngest Premier League scorer",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 6,
-      "answer": "DOWMAN",
-      "clue": "Teen Arsenal talent Arteta hinted may play more",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "EUROPE",
-      "clue": "Continent urged to show cohesion and courage over China trade threat",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
       "col": 1,
-      "answer": "WTTW",
-      "clue": "Chicago public broadcaster that aired her 1981 interview",
-      "topic": "entertainment",
-      "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 8,
-      "answer": "ITALY",
-      "clue": "Country where 60% of manufacturing output was exposed, commission said",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "NGONDA",
-      "clue": "Singer praised for Doctrine of Love and Burning Temptation",
+      "answer": "ALBUMS",
+      "clue": "Readers selected their favourite LPs of 2026",
       "topic": "entertainment",
       "source": {
         "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
@@ -112,16 +28,100 @@
       }
     },
     {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
       "col": 1,
+      "answer": "AUSTEN",
+      "clue": "Jane whose relatives ran one prize won by the Brisbane writer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "UPSTREAM",
+      "clue": "Supply-chain direction encompassing research, standards-setting and design",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
       "answer": "BOUNDARY",
-      "clue": "Cricket themed Chelsea pub at centre of allegations",
+      "clue": "Cricket-themed pub co-owned by Brendon McCullum and Jos Buttler",
       "topic": "sports",
       "source": {
         "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
         "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "DOCTRINE",
+      "clue": "Ngonda's late-60s R&B throwback bears this title, followed by \"of Love\"",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "MOJO",
+      "clue": "What O'Neill said the capital must rediscover to prevent wider stagnation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "DECIDER",
+      "clue": "Series-settling match scheduled for Sunday in Cape Town",
+      "topic": "sports",
+      "source": {
+        "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MACRON",
+      "clue": "Leader told to concentrate on his own \"French Revolution\"",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
         "published_date": "2026-12-29"
       }
     }
@@ -132,34 +132,34 @@
       "attempts": [
         {
           "word": "3D",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "8A",
           "guess": "BOUNDARY"
         },
         {
-          "word": "1A",
-          "guess": "OECD"
-        },
-        {
-          "word": "4A",
-          "guess": "EUROPE"
+          "word": "6A",
+          "guess": "DECIDER"
         },
         {
           "word": "2D",
-          "guess": "EVERTON"
+          "guess": "UPSTREAM"
         },
         {
-          "word": "5A",
-          "guess": "WTTW"
+          "word": "1A",
+          "guess": "ALBUMS"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "1D",
+          "guess": "AUSTEN"
         },
         {
           "word": "7A",
+          "guess": "MACRON"
+        },
+        {
+          "word": "5A",
+          "guess": "SOUL"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "WTTW"
-        },
-        {
-          "word": "7A",
-          "guess": "NGONDA"
+          "word": "4D",
+          "guess": "DOCTRINE"
         },
         {
           "word": "1A",
-          "guess": "OECD"
+          "guess": "ALBUMS"
         },
         {
-          "word": "3D",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "4A",
-          "guess": "EUROPE"
+          "word": "7A",
+          "guess": "MACRON"
         },
         {
           "word": "2D",
-          "guess": "EVERTON"
+          "guess": "UPSTREAM"
         },
         {
-          "word": "8A",
-          "guess": "CRICKETS"
+          "word": "6A",
+          "guess": "DECIDER"
         },
         {
-          "word": "6D",
+          "word": "1D",
+          "guess": "ASTLEY"
+        },
+        {
+          "word": "5A",
+          "guess": "MOJO"
+        },
+        {
+          "word": "3D",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "OECD"
-        },
-        {
-          "word": "4A",
-          "guess": "EUROPE"
-        },
-        {
-          "word": "6D",
-          "guess": "ITALY"
-        },
-        {
-          "word": "3D",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "5A",
-          "guess": "WTTW"
+          "word": "1D",
+          "guess": "AUSTEN"
         },
         {
           "word": "2D",
-          "guess": "EVERTON"
+          "guess": "UPSTREAM"
         },
         {
-          "word": "8A",
-          "guess": "BOUNDARY"
+          "word": "5A",
+          "guess": "MOJO"
         },
         {
           "word": "7A",
+          "guess": "MACRON"
+        },
+        {
+          "word": "1A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "6A",
+          "guess": "DECIDER"
+        },
+        {
+          "word": "3D",
+          "guess": "BOUNDARY"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],

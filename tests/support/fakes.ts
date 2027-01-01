@@ -110,6 +110,23 @@ export class FakeTextModel implements TextModel {
         ),
       };
     }
+    if (kind === "closed-book") {
+      return {
+        guesses: request.prompt
+          .split("\n")
+          .filter((line) => line.includes(" | clue: "))
+          .map((line) => {
+            const [topic, , article, clueKind] = String(line.split(" | clue: ")[1]).split(" ");
+            return {
+              id: String(line.split(" | ")[0]),
+              answer:
+                clueKind === "hinted"
+                  ? answerFor(topic as FanTopic, Number(article), clueKind)
+                  : "UNKNOWN",
+            };
+          }),
+      };
+    }
     if (kind === "judge-clues") {
       return {
         results: [...request.prompt.matchAll(/CASE (\S+)\n(.*)/g)].map((match) => ({

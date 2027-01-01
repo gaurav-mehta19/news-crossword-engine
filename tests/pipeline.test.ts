@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { CandidateJudge } from "../src/application/creator/candidateJudge";
+import { ClosedBookProbe } from "../src/application/creator/closedBookProbe";
 import { ClueWriter } from "../src/application/creator/clueWriter";
 import { CreatorAgent } from "../src/application/creator/creatorAgent";
 import { CreatorStateSchema } from "../src/application/creator/creatorState";
@@ -30,6 +31,7 @@ const build = () => {
   const decisionModel = new LlmDecisionModel(textModel);
   const creator = new CreatorAgent(
     new ClueWriter(textModel),
+    new ClosedBookProbe(textModel),
     new CandidateJudge(decisionModel),
     new PuzzleComposer(),
     silent,

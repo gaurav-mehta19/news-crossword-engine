@@ -1,51 +1,51 @@
 {
   "insights": {
     "1A": {
-      "articleId": "business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "articleId": "business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
       "clueClass": "deep",
-      "guessability": 1,
+      "guessability": 0,
       "appeal": 1
+    },
+    "1D": {
+      "articleId": "tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 2
     },
     "2D": {
       "articleId": "sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
       "clueClass": "headline",
-      "guessability": 3,
+      "guessability": 2,
       "appeal": 1
     },
     "3D": {
-      "articleId": "business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+      "articleId": "business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
       "clueClass": "headline",
       "guessability": 2,
       "appeal": 1
     },
-    "4A": {
-      "articleId": "music/2026/dec/24/the-10-best-folk-albums-of-2026",
+    "4D": {
+      "articleId": "football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
       "clueClass": "headline",
       "guessability": 3,
-      "appeal": 0
+      "appeal": 1
     },
-    "5D": {
-      "articleId": "sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+    "5A": {
+      "articleId": "sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
       "clueClass": "headline",
-      "guessability": 3,
+      "guessability": 0,
       "appeal": 1
     },
     "6A": {
-      "articleId": "football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-      "clueClass": "headline",
-      "guessability": 3,
-      "appeal": 1
-    },
-    "7D": {
-      "articleId": "sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+      "articleId": "sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
       "clueClass": "headline",
       "guessability": 2,
       "appeal": 1
     },
-    "8A": {
-      "articleId": "film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+    "7A": {
+      "articleId": "music/2026/dec/24/the-10-best-folk-albums-of-2026",
       "clueClass": "deep",
-      "guessability": 1,
+      "guessability": 0,
       "appeal": 1
     }
   },
@@ -53,8 +53,8 @@
     "words": [
       {
         "id": "1A",
-        "answer": "KUSHER",
-        "clue": "Independent economist saying demand may not recover before 2028 without cuts",
+        "answer": "MAILE",
+        "clue": "Peel Hunt analyst called the offer thin Christmas gruel",
         "topic": "current_affairs",
         "clueClass": "deep",
         "answerInHeadline": false,
@@ -75,9 +75,41 @@
           },
           "current_affairs_fan": {
             "access": "fan",
-            "result": "solved",
+            "result": "missed",
             "guesses": [
-              "KUSHER"
+              "GRUEL",
+              "FEAST"
+            ]
+          }
+        }
+      },
+      {
+        "id": "1D",
+        "answer": "MIRANDA",
+        "clue": "Hart hosting a half-hour burst of festive nonsense",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
             ]
           }
         }
@@ -85,7 +117,7 @@
       {
         "id": "2D",
         "answer": "HALES",
-        "clue": "Batter considering legal challenge to ECB policy",
+        "clue": "Former England batter considering civil action over ECB policy",
         "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -115,8 +147,8 @@
       },
       {
         "id": "3D",
-        "answer": "IMPERIAL",
-        "clue": "Brands group said to have capitulated too cheaply",
+        "answer": "AUSTRALIA",
+        "clue": "Country facing its steepest property downturn in about 40 years",
         "topic": "current_affairs",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -125,60 +157,29 @@
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "IMPERIAL"
+              "AUSTRALIA"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "IMPERIAL"
+              "AUSTRALIA"
             ]
           },
           "current_affairs_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "IMPERIAL"
+              "AUSTRALIA"
             ]
           }
         }
       },
       {
-        "id": "4A",
-        "answer": "ALBUMS",
-        "clue": "The headline ranks the 10 best folk ones of 2026",
-        "topic": "entertainment",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "ALBUMS"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "ALBUMS"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "ALBUMS"
-            ]
-          }
-        }
-      },
-      {
-        "id": "5D",
-        "answer": "MOEEN",
-        "clue": "Former England all-rounder who lost appeal over ECB block",
+        "id": "4D",
+        "answer": "PREMIER",
+        "clue": "Top-flight competition offering 10 weekend talking points",
         "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -187,29 +188,60 @@
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "MOEEN"
+              "PREMIER"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "MOEEN"
+              "PREMIER"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "MOEEN"
+              "PREMIER"
+            ]
+          }
+        }
+      },
+      {
+        "id": "5A",
+        "answer": "TRIBE",
+        "clue": "Fearless debutant compared with Alastair Cook",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "TRIBE"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "TRIBE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "TRIBE"
             ]
           }
         }
       },
       {
         "id": "6A",
-        "answer": "FOREST",
-        "clue": "Rivals held up as model for sane recruitment",
+        "answer": "DOUMBE",
+        "clue": "Former kickboxing champion who brutally stopped the YouTuber",
         "topic": "sports",
         "clueClass": "headline",
         "answerInHeadline": true,
@@ -218,98 +250,67 @@
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "FOREST"
+              "DOUMBE"
             ]
           },
           "entertainment_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "FOREST"
+              "DOUMBE"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
             "result": "solved",
             "guesses": [
-              "FOREST"
+              "DOUMBE"
             ]
           }
         }
       },
       {
-        "id": "7D",
-        "answer": "TRIBE",
-        "clue": "Fearless debutant urged to keep his England place if fit",
-        "topic": "sports",
-        "clueClass": "headline",
-        "answerInHeadline": true,
-        "outcomes": {
-          "sports_fan": {
-            "access": "fan",
-            "result": "solved",
-            "guesses": [
-              "TRIBE"
-            ]
-          },
-          "entertainment_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "TRIBE"
-            ]
-          },
-          "current_affairs_fan": {
-            "access": "outsider",
-            "result": "solved",
-            "guesses": [
-              "TRIBE"
-            ]
-          }
-        }
-      },
-      {
-        "id": "8A",
-        "answer": "NAMIBIA",
-        "clue": "African country visited on the film's expansive canvas",
+        "id": "7A",
+        "answer": "RABABA",
+        "clue": "Eritrean instrumental described as having an energetic itch",
         "topic": "entertainment",
         "clueClass": "deep",
         "answerInHeadline": false,
         "outcomes": {
           "sports_fan": {
             "access": "outsider",
-            "result": "solved",
+            "result": "missed",
             "guesses": [
-              "NAMIBIA"
+              ""
             ]
           },
           "entertainment_fan": {
             "access": "fan",
             "result": "solved",
             "guesses": [
-              "NAMIBIA"
+              "RABABA"
             ]
           },
           "current_affairs_fan": {
             "access": "outsider",
-            "result": "solved",
+            "result": "missed",
             "guesses": [
-              "NAMIBIA"
+              ""
             ]
           }
         }
       }
     ],
     "solved": {
-      "sports_fan": 7,
-      "entertainment_fan": 7,
-      "current_affairs_fan": 8
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
     },
     "gaveUp": {
-      "sports_fan": false,
+      "sports_fan": true,
       "entertainment_fan": false,
       "current_affairs_fan": false
     },
-    "bandMiss": 4
+    "bandMiss": 0
   }
 }

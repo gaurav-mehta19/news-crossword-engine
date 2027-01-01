@@ -2,66 +2,24 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-30",
   "grid": [
-    "###J#####",
-    "ANDERSON#",
-    "C##N#####",
-    "AMORIM##C",
-    "S##I#E##H",
-    "T##C#T##I",
-    "E#UKRAINE",
-    "R#######S",
-    "####OMDIA"
+    "#########",
+    "R#H##G###",
+    "ACASTER##",
+    "S#N##N###",
+    "H#D#MINGS",
+    "FISH#U#U#",
+    "O####S#C#",
+    "R######C#",
+    "D##LEONI#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "JENRICK",
-      "clue": "Reform shadow chancellor saying the strike had literally nothing to do with Britain",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
       "row": 2,
       "col": 1,
-      "answer": "ANDERSON",
-      "clue": "Veteran whose vintage display set up clash with Ross Smith",
-      "topic": "sports",
-      "source": {
-        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "ACASTER",
-      "clue": "Comic said to have been allowed to don the franchise cloak",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "AMORIM",
-      "clue": "Manager under whom the forward lost his place in December 2024",
+      "answer": "RASHFORD",
+      "clue": "United forward praised for always playing joyfully after vital win",
       "topic": "sports",
       "source": {
         "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
@@ -70,26 +28,54 @@
       }
     },
     {
-      "id": "4D",
+      "id": "2D",
       "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "META",
-      "clue": "Tech giant whose AI chief apologized for insulting people",
+      "row": 2,
+      "col": 3,
+      "answer": "HANDS",
+      "clue": "What veteran employees were reportedly asked to raise before being blamed",
       "topic": "current_affairs",
       "source": {
-        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "5D",
+      "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "CHIESA",
-      "clue": "Liverpool substitute who scored with his first touch",
+      "row": 2,
+      "col": 6,
+      "answer": "GENIUS",
+      "clue": "Supposed hidden brilliance examined in Hannah Fry's pointless spinoff",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ACASTER",
+      "clue": "James deemed the franchise's worst cloak-wearing choice",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "MINGS",
+      "clue": "Villa defender whose red card triggered Liverpool's five-goal fightback",
       "topic": "sports",
       "source": {
         "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
@@ -98,30 +84,44 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "UKRAINE",
-      "clue": "Country struck before the second holiday ceasefire began",
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "GUCCI",
+      "clue": "Luxury brand whose boss disparaged his biggest-spending customers",
       "topic": "current_affairs",
       "source": {
-        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "OMDIA",
-      "clue": "Research firm cited for the best year since 2019 forecast",
-      "topic": "entertainment",
+      "row": 6,
+      "col": 1,
+      "answer": "FISH",
+      "clue": "Aquatic nickname for Gurney's crowd-thrilling 170 checkout",
+      "topic": "sports",
       "source": {
-        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "LEONI",
+      "clue": "Twenty-year-old defender who revelled in his league debut",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
         "published_date": "2026-12-30"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ANDERSON"
+          "word": "1D",
+          "guess": "RASHFORD"
         },
         {
-          "word": "3A",
-          "guess": "AMORIM"
+          "word": "5A",
+          "guess": "MINGS"
         },
         {
-          "word": "4D",
-          "guess": "META"
-        },
-        {
-          "word": "5D",
-          "guess": "CHIESA"
-        },
-        {
-          "word": "6A",
-          "guess": "UKRAINE"
+          "word": "6D",
+          "guess": "GUCCI"
         },
         {
           "word": "7A",
-          "guess": "OPINA"
+          "guess": "FISH"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "8A",
+          "guess": "LEONI"
+        },
+        {
+          "word": "3D",
+          "guess": "GENIUS"
         },
         {
           "word": "2D",
           "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ANDERSON"
+          "word": "3D",
+          "guess": "GENIUS"
         },
         {
-          "word": "2D",
+          "word": "4A",
           "guess": "ACASTER"
         },
         {
-          "word": "4D",
-          "guess": "META"
+          "word": "5A",
+          "guess": "MINGS"
         },
         {
-          "word": "6A",
-          "guess": "UKRAINE"
-        },
-        {
-          "word": "7A",
-          "guess": "OMDIA"
+          "word": "6D",
+          "guess": "GUCCI"
         },
         {
           "word": "1D",
-          "guess": "REESMUK"
+          "guess": "RASHFORD"
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "2D",
+          "guess": "HANDS"
         },
         {
-          "word": "5D",
+          "word": "7A",
+          "guess": "FISH"
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "6D",
+          "guess": "GUCCI"
+        },
+        {
           "word": "1D",
-          "guess": "JENRICK"
+          "guess": "RASHFORD"
         },
         {
-          "word": "2A",
-          "guess": "ANDERSON"
-        },
-        {
-          "word": "4D",
-          "guess": "META"
-        },
-        {
-          "word": "6A",
-          "guess": "UKRAINE"
-        },
-        {
-          "word": "7A",
-          "guess": "GFKUK"
+          "word": "5A",
+          "guess": "MINGS"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "HANDS"
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "3D",
+          "guess": "GENIUS"
         },
         {
-          "word": "5D",
+          "word": "7A",
+          "guess": "FISH"
+        },
+        {
+          "word": "4A",
+          "guess": "ALANDEL"
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     }
   ]
 }

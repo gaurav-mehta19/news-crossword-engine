@@ -2,28 +2,28 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-27",
   "grid": [
-    "CROISETTE",
-    "#O#######",
-    "DOWMAN###",
-    "#T#I##Y#P",
-    "###R##E#A",
-    "##BRITAIN",
-    "###O##M#D",
-    "###RABADA",
-    "######N#L"
+    "##VINYL##",
+    "#Y#P###D#",
+    "#ELSINORE",
+    "#A#W###A#",
+    "#M#I#S#Y#",
+    "SAICIC#T#",
+    "#N#H#E#O#",
+    "#####N#N#",
+    "WHISPER##"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 1,
-      "answer": "CROISETTE",
-      "clue": "Festival promenade named as site of the strong queer lineup",
+      "col": 3,
+      "answer": "VINYL",
+      "clue": "UK record format enjoying a revival and rising sales",
       "topic": "entertainment",
       "source": {
-        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
         "published_date": "2026-12-27"
       }
     },
@@ -31,37 +31,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "ROOT",
-      "clue": "England batter, former captain, top-scored among the top six with 46",
-      "topic": "sports",
-      "source": {
-        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "DOWMAN",
-      "clue": "Player suggested as answer to Arteta's problems in headline claim",
-      "topic": "sports",
-      "source": {
-        "title": "Dowman may solve Arteta’s problems but Carragher’s canteen warning rings true",
-        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
       "col": 4,
-      "answer": "MIRROR",
-      "clue": "What Arteta said Arsenal need to look in after draw",
+      "answer": "IPSWICH",
+      "clue": "Managerless club left propping up the Premier League table",
       "topic": "sports",
       "source": {
         "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
@@ -70,12 +42,12 @@
       }
     },
     {
-      "id": "5D",
+      "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 7,
+      "row": 2,
+      "col": 2,
       "answer": "YEAMAN",
-      "clue": "Commonwealth Bank chief economist expecting the country to avoid recession",
+      "clue": "Luke who expects the country to avoid recession",
       "topic": "current_affairs",
       "source": {
         "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
@@ -84,12 +56,40 @@
       }
     },
     {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DRAYTON",
+      "clue": "Jack who faced the history-making darts player in a titanic tussle",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ELSINORE",
+      "clue": "Aids-era drama whose screening left Oprah Winfrey needing a towel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
       "id": "6D",
       "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "PANDAL",
-      "clue": "Place of worship where the disputed combat sequence was first set",
+      "row": 5,
+      "col": 6,
+      "answer": "SCENE",
+      "clue": "Part of Bollywood blockbuster removed following Hindu nationalist protests",
       "topic": "entertainment",
       "source": {
         "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
@@ -101,27 +101,27 @@
       "id": "7A",
       "direction": "across",
       "row": 6,
-      "col": 3,
-      "answer": "BRITAIN",
-      "clue": "Country said to have safeguards against AI attacks that are too weak",
+      "col": 1,
+      "answer": "SAICIC",
+      "clue": "Political newcomer declaring victory in Serbia's presidential contest",
       "topic": "current_affairs",
       "source": {
-        "title": "Britain’s safeguards against AI attacks are too weak",
-        "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "RABADA",
-      "clue": "Proteas quick who said the bat incident was not intentional",
-      "topic": "sports",
+      "row": 9,
+      "col": 1,
+      "answer": "WHISPER",
+      "clue": "Jo Twist said the format's revival began as this",
+      "topic": "entertainment",
       "source": {
-        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
         "published_date": "2026-12-27"
       }
     }
@@ -131,31 +131,27 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ROOT"
+          "word": "1A",
+          "guess": "VINYL"
         },
         {
-          "word": "3A",
-          "guess": "DOWMAN"
+          "word": "2D",
+          "guess": "IPSWICH"
         },
         {
           "word": "4D",
-          "guess": "MIRROR"
-        },
-        {
-          "word": "8A",
-          "guess": "RABADA"
+          "guess": "DRAYTON"
         },
         {
           "word": "7A",
-          "guess": "BRITAIN"
+          "guess": "SAICIC"
         },
         {
-          "word": "1A",
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "5A",
           "guess": ""
         },
         {
@@ -164,41 +160,41 @@
         }
       ],
       "gave_up": true,
-      "words_solved": 5
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "PANDAL"
-        },
-        {
-          "word": "4D",
-          "guess": "MIRROR"
-        },
-        {
-          "word": "7A",
-          "guess": "BRITAIN"
-        },
-        {
-          "word": "3A",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "2D",
-          "guess": "ROOT"
+          "word": "1A",
+          "guess": "VINYL"
         },
         {
           "word": "8A",
-          "guess": "RABADA"
+          "guess": "WHISPER"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "5A",
+          "guess": "ELSINORE"
         },
         {
-          "word": "5D",
+          "word": "6D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "7A",
+          "guess": "SAICIC"
+        },
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "3D",
+          "guess": "REEDAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -209,40 +205,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "MIRROR"
-        },
-        {
-          "word": "5D",
-          "guess": "YEAMAN"
-        },
-        {
-          "word": "3A",
-          "guess": "DOWMAN"
+          "word": "1A",
+          "guess": "VINYL"
         },
         {
           "word": "7A",
-          "guess": "BRITAIN"
+          "guess": "SAICIC"
         },
         {
-          "word": "8A",
-          "guess": "RABADA"
+          "word": "3D",
+          "guess": "YEAMAN"
         },
         {
           "word": "2D",
-          "guess": "ROOT"
-        },
-        {
-          "word": "1A",
-          "guess": ""
+          "guess": "IPSWICH"
         },
         {
           "word": "6D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

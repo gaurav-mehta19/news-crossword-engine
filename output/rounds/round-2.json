@@ -2,15 +2,15 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-25",
   "grid": [
-    "BALDING##",
-    "R########",
-    "E##ROOT##",
-    "A##E###S#",
-    "CROCKERY#",
-    "H##I###B#",
-    "E##TALLIS",
-    "S##A###L#",
-    "#PALMER##"
+    "CODLING##",
+    "#####I#P#",
+    "#R###C#H#",
+    "MILLIE#O#",
+    "#B#O###N#",
+    "#B#ROGUE#",
+    "BOND###Y#",
+    "#N#S#####",
+    "#########"
   ],
   "words": [
     {
@@ -18,50 +18,92 @@
       "direction": "across",
       "row": 1,
       "col": 1,
-      "answer": "BALDING",
-      "clue": "New Desert Island Discs host praised in readers' letters",
-      "topic": "entertainment",
-      "source": {
-        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 1,
-      "answer": "BREACHES",
-      "clue": "Accusations of these followed ceasefire's end",
+      "answer": "CODLING",
+      "clue": "RBC analyst who declared house prices had run out of puff",
       "topic": "current_affairs",
       "source": {
-        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "ROOT",
-      "clue": "England captain wanting his side to be \"fluid\"",
-      "topic": "sports",
-      "source": {
-        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "2D",
       "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NICE",
+      "clue": "French Riviera club added to Ineos's football portfolio",
+      "topic": "sports",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "PHONEY",
+      "clue": "Counterfeit side of sport's defining contrast in a frightening year",
+      "topic": "sports",
+      "source": {
+        "title": "The real vs the phoney: in a frightening year, sport mattered more than ever",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
       "row": 3,
+      "col": 2,
+      "answer": "RIBBON",
+      "clue": "Perfectly curled decoration likened to this festive comedy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MILLIE",
+      "clue": "Old school pal unexpectedly encountered in a pretentious homewares shop",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
       "col": 4,
-      "answer": "RECITAL",
-      "clue": "American term for a lengthy health update from older people",
+      "answer": "LORDS",
+      "clue": "Parliamentary chamber whose replacement must be handled correctly",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Replacing the House of Lords has to be done the right way",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "ROGUE",
+      "clue": "Unruly description of OpenAI's poetry-writing test creation",
       "topic": "sports",
       "source": {
         "title": "OpenAI’s rogue model must do better, just like me",
@@ -70,58 +112,16 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "SYBIL",
-      "clue": "New nurse Maxted arriving at the convent ahead of the blitz",
-      "topic": "entertainment",
-      "source": {
-        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "CROCKERY",
-      "clue": "Stored beside indoor nets, adding excitement to England practice",
-      "topic": "sports",
-      "source": {
-        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "5A",
+      "id": "8A",
       "direction": "across",
       "row": 7,
-      "col": 4,
-      "answer": "TALLIS",
-      "clue": "Composer of Spem in Alium, cited by one delighted listener",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "BOND",
+      "clue": "British spy franchise jokingly represented by Tomorrow Always Fingers",
+      "topic": "sports",
       "source": {
-        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "PALMER",
-      "clue": "BTG managing partner Julie who called tax debt a stress signal",
-      "topic": "current_affairs",
-      "source": {
-        "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+        "title": "The real vs the phoney: in a frightening year, sport mattered more than ever",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
         "published_date": "2026-12-25"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ROOT"
-        },
-        {
           "word": "2D",
-          "guess": "RECITAL"
+          "guess": "NICE"
         },
         {
-          "word": "4A",
-          "guess": "CROCKERY"
+          "word": "7A",
+          "guess": "ROGUE"
         },
         {
-          "word": "1A",
-          "guess": "BALDING"
+          "word": "8A",
+          "guess": "BOND"
         },
         {
-          "word": "1D",
-          "guess": "BREACHES"
-        },
-        {
-          "word": "5A",
-          "guess": "TALLIS"
+          "word": "6D",
+          "guess": "LORDS"
         },
         {
           "word": "3D",
+          "guess": "PHONEY"
+        },
+        {
+          "word": "4D",
+          "guess": "RIBBON"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -170,79 +170,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BALDING"
-        },
-        {
-          "word": "2A",
-          "guess": "ROOT"
-        },
-        {
-          "word": "3D",
-          "guess": "SYBIL"
-        },
-        {
           "word": "5A",
-          "guess": "TALLIS"
+          "guess": "MILLIE"
         },
         {
-          "word": "1D",
-          "guess": "BREACHES"
+          "word": "4D",
+          "guess": "RIBBON"
         },
         {
-          "word": "4A",
-          "guess": "CRICKETY"
+          "word": "6D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "ROGUE"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "NICE"
         },
         {
-          "word": "6A",
+          "word": "8A",
+          "guess": "BOND"
+        },
+        {
+          "word": "3D",
+          "guess": "PHONEY"
+        },
+        {
+          "word": "1A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ROOT"
-        },
-        {
-          "word": "5A",
-          "guess": "TALLIS"
-        },
-        {
-          "word": "6A",
-          "guess": "PALMER"
+          "word": "6D",
+          "guess": "LORDS"
         },
         {
           "word": "1A",
-          "guess": "BALDING"
+          "guess": "CODLING"
         },
         {
-          "word": "1D",
-          "guess": "BREACHES"
+          "word": "7A",
+          "guess": "ROGUE"
         },
         {
-          "word": "4A",
-          "guess": "CRACKERS"
+          "word": "8A",
+          "guess": "BOND"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "NICE"
         },
         {
           "word": "3D",
+          "guess": "PHONEY"
+        },
+        {
+          "word": "4D",
+          "guess": "RIBBON"
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     }
   ]
 }

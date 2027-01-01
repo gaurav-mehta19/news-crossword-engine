@@ -2,24 +2,24 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-26",
   "grid": [
-    "#########",
-    "###D####B",
-    "##MORAN#A",
-    "M##K####V",
-    "U#CUBA##U",
-    "R###Y###M",
-    "P##ARTETA",
-    "H###D####",
-    "YORKSHIRE"
+    "#####DOKU",
+    "#####Y###",
+    "#####L#C#",
+    "BACKLASH#",
+    "A#U##N#A#",
+    "V#R#S##N#",
+    "U#R#A##N#",
+    "M#Y#L##E#",
+    "A##JEWEL#"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
       "answer": "DOKU",
-      "clue": "Scorer whose strike beat Newcastle despite goalkeeper's latest blunder",
+      "clue": "Match-winner who spared City's goalkeeper after his latest blunder",
       "topic": "sports",
       "source": {
         "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
@@ -28,12 +28,54 @@
       }
     },
     {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DYLAN",
+      "clue": "Musician providing The Idiot's theme",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chats with strangers, ‘rise and grind’ AI agents and a ‘poop knife’: 19 podcasts to get you through long summer drives",
+        "url": "https://www.theguardian.com/media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
+      "row": 3,
+      "col": 8,
+      "answer": "CHANNEL",
+      "clue": "Philp ventured within 400 metres of a French warship here",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BACKLASH",
+      "clue": "Public pushback against big tech that became tangible in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
       "answer": "BAVUMA",
-      "clue": "Captain's defiance resisted England after South Africa reeled at 18 for two",
+      "clue": "Captain whose defiance could not prevent England seizing the upper hand",
       "topic": "sports",
       "source": {
         "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
@@ -42,86 +84,44 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "MORAN",
-      "clue": "Kansas Republican senator saying no imminent threat was shown",
-      "topic": "current_affairs",
-      "source": {
-        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
       "id": "4D",
       "direction": "down",
       "row": 4,
-      "col": 1,
-      "answer": "MURPHY",
-      "clue": "Newcastle winger gifted an equaliser by a wayward throw",
-      "topic": "sports",
-      "source": {
-        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
       "col": 3,
-      "answer": "CUBA",
-      "clue": "Island nation Trump suggested could face US military action",
-      "topic": "current_affairs",
-      "source": {
-        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "BYRDS",
-      "clue": "Band whose lyrics made Ecclesiastes phrase iconic for modern listeners",
-      "topic": "entertainment",
-      "source": {
-        "title": "The best songs of 2026 … you might not have heard",
-        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 4,
-      "answer": "ARTETA",
-      "clue": "Manager preferring 3-2 wins still demanded total control at the back",
+      "answer": "CURRY",
+      "clue": "Flanker making his 200th club appearance in the back-row battle",
       "topic": "sports",
       "source": {
-        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "8A",
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "SALE",
+      "clue": "Club whose red mist helped Gloucester reach the Prem top four",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "YORKSHIRE",
-      "clue": "County where John, Lucy and Henry head for a Christmas break",
+      "col": 4,
+      "answer": "JEWEL",
+      "clue": "Gem and obscure Tyrannosaurus Rex song inspiring Electric Blue",
       "topic": "entertainment",
       "source": {
-        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
         "published_date": "2026-12-26"
       }
     }
@@ -131,113 +131,113 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
+          "word": "3D",
           "guess": "BAVUMA"
         },
         {
           "word": "4D",
-          "guess": "MURPHY"
+          "guess": "CURRY"
         },
         {
-          "word": "5A",
-          "guess": "CUBA"
+          "word": "5D",
+          "guess": "SALE"
         },
         {
-          "word": "7A",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "6D",
-          "guess": "BYRDS"
-        },
-        {
-          "word": "1D",
+          "word": "1A",
           "guess": "DOKU"
         },
         {
-          "word": "8A",
-          "guess": "YORKSHIRE"
+          "word": "3A",
+          "guess": "BACKLASH"
         },
         {
-          "word": "3A",
+          "word": "6A",
+          "guess": "JEWEL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CUBA"
-        },
-        {
-          "word": "8A",
-          "guess": "YORKSHIRE"
-        },
-        {
-          "word": "2D",
-          "guess": "BAVUMA"
-        },
-        {
-          "word": "6D",
-          "guess": "BYRDS"
-        },
-        {
-          "word": "7A",
-          "guess": "ARTETA"
+          "word": "6A",
+          "guess": "JEWEL"
         },
         {
           "word": "1D",
+          "guess": "DYLAN"
+        },
+        {
+          "word": "1A",
           "guess": "DOKU"
         },
         {
           "word": "3A",
-          "guess": "MORAN"
+          "guess": "BACKLASH"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "SALE"
+        },
+        {
+          "word": "2D",
+          "guess": "CHANNEL"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "CURRY"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CUBA"
+          "word": "3A",
+          "guess": "BACKLASH"
         },
         {
           "word": "2D",
-          "guess": "BAVUMA"
+          "guess": "CHANNEL"
         },
         {
-          "word": "3A",
-          "guess": "MORAN"
-        },
-        {
-          "word": "7A",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "1D",
+          "word": "1A",
           "guess": "DOKU"
         },
         {
-          "word": "6D",
-          "guess": "BYRDS"
+          "word": "5D",
+          "guess": "SALE"
         },
         {
-          "word": "4D",
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": "JEWEL"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "4D",
           "guess": ""
         }
       ],

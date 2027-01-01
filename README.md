@@ -47,7 +47,7 @@ Other commands:
 | `pnpm test` | Unit tests plus an offline end-to-end run with fake news and a fake model |
 | `pnpm typecheck` / `pnpm lint` | Static checks |
 
-A full run makes about 100 model calls (at most 48 by the player) and takes 30 to 40 minutes on a low rate-limit tier. The client reads the provider's rate-limit headers and waits for the per-minute token budget instead of failing. Model responses and news are cached in `.cache/`, so an interrupted run resumes where it stopped and a repeated run is identical. Delete `.cache/` to force fresh calls.
+A full run makes about 110 model calls (48 by the player, plus a repeat only when a first reply is empty) and takes 30 to 40 minutes on a low rate-limit tier. The client reads the provider's rate-limit headers and waits for the per-minute token budget instead of failing. Model responses and news are cached in `.cache/`, so an interrupted run resumes where it stopped and a repeated run is identical. Delete `.cache/` to force fresh calls.
 
 ## What comes out
 
@@ -61,20 +61,21 @@ A full run makes about 100 model calls (at most 48 by the player) and takes 30 t
 | `output/creator-state.json` | The trained creator: solve-rate tallies and the clue-writing playbook |
 | `output/rounds/round-N.json` | Each training puzzle in the same format, plus `round-N.insights.json` |
 | `docs/one-page.md` | Key choices, what was rejected, what the creator learned |
-| `docs/earlier-runs/` | Logs of three earlier runs that were abandoned or stopped by quotas; the write-up explains each |
+| `docs/earlier-runs/` | Logs of four earlier runs, each with a note on why it was abandoned, stopped by a quota or superseded |
 
 ## How the creator works
 
 1. **News.** The Guardian Content API returns that day's articles with full text. Five articles are picked per persona topic (cricket, football and other sport; film, music and celebrity; politics, business and tech) plus four from other sections.
-2. **Clue writing.** One model call per topic drafts three clues per article: one whose answer is printed in the headline, one "hinted" body answer and one "deep" body answer.
+2. **Clue writing.** One model call per topic drafts three clues per article: one whose answer is printed in the headline and two whose answers appear only in the body.
 3. **Screening, in code.** A draft is dropped unless the answer is a single word that really appears in the article, is 3 to 9 letters, is not filler, and is not given away by the clue (the same rule `check_puzzle.py` applies).
-4. **Judging.** A typed decision call scores every surviving clue: is it supported by the article, does it point to one answer, how guessable is it for someone who did not read the article, how appealing is the answer. Unsupported or vague clues are dropped; the rest are classed as `headline`, `hinted` or `deep`.
-5. **Planning the mix.** The creator holds a solve-rate estimate for each reader type (read the article or saw only the headline) and clue class. For every possible mix of 8 words it computes each persona's exact chance of landing on 5 or 6, including the persona's miss limit, and ranks the mixes.
-6. **Building the grid.** A backtracking search picks words from the pool to match the best mix and lays them out, crossing only at shared letters and never forming a stray word. The result is re-read with a port of the official checker before it is accepted.
+4. **Closed-book check.** The creator's own model then tries every body-only clue without the article, seeing only the headline, the length and the first letter. A clue it gets right leaks, so it is classed `hinted`; a clue it cannot get is `deep`, meaning only someone who read the article should solve it. Clues whose answer is in the headline are `headline`.
+5. **Judging.** A typed decision call scores every surviving clue: is it supported by the article, does it point to one answer, how appealing is the answer. Unsupported or vague clues are dropped. It also records an opinion of how guessable the clue looks, kept in the puzzle file for comparison only.
+6. **Planning the mix.** The creator holds a solve-rate estimate for each reader type (read the article or saw only the headline) and clue class. For every possible mix of 8 words it computes each persona's exact chance of landing on 5 or 6, including the persona's miss limit, and ranks the mixes.
+7. **Building the grid.** A backtracking search picks words from the pool to match the best mix and lays them out, crossing only at shared letters and never forming a stray word. The result is re-read with a port of the official checker before it is accepted.
 
 ## How the player works
 
-Each persona gets the first 350 words of the five articles on its own topic and only the headlines of everything else. It never receives the grid letters or the answers: the referee (`PlaySession`) holds the answer key and returns only right or wrong, then reveals crossing letters of solved words. A persona answers what it can, most confident first, then looks once more at what is left with the new crossing letters, and finally leaves blanks. An answer that does not fit the squares is never written in; the persona is told it did not fit. A reply with nothing that fits is asked for once more. Misses in a row are counted against the persona's limit (3, 4 or 6) and play stops there.
+Each persona gets the first 350 words of the five articles on its own topic and only the headlines of everything else. It never receives the grid letters or the answers: the referee (`PlaySession`) holds the answer key and returns only right or wrong, then reveals crossing letters of solved words. A persona answers what it can, most confident first, then looks once more at what is left with the new crossing letters, and finally leaves blanks. An answer that does not fit the squares is never written in; the persona is told it did not fit. A first reply with nothing that fits is asked for once more. Misses in a row are counted against the persona's limit (3, 4 or 6) and play stops there.
 
 The player is a different model from the creator, is stateless and is never changed.
 
@@ -97,7 +98,7 @@ A learned rule can never override the puzzle format. The clue writer is told tha
 Three checks run without any API key.
 
 1. **Puzzle format.** `pnpm check:all` runs the official checker on the assignment's sample puzzle and on every puzzle this engine produced.
-2. **Rules and pipeline.** `pnpm test` runs 28 tests: grid layout and numbering, the port of the checker against the sample puzzle and broken variants of it, the referee's give-up rule, clue screening (including a clue that quotes its own headline), the forecast maths, and a full five-round run plus final run on fake news with a fake model whose puzzles must pass the official checker.
+2. **Rules and pipeline.** `pnpm test` runs 32 tests: grid layout and numbering, the port of the checker against the sample puzzle and broken variants of it, the referee's give-up rule, clue screening (including a clue that quotes its own headline), the closed-book check, the forecast maths, the learning simulation, and a full five-round run plus final run on fake news with a fake model whose puzzles must pass the official checker.
 3. **Learning.** `pnpm simulate` plays the real planner and learning rule against five sample players with known, hidden solve rates: one that matches the creator's starting guesses, one that knows a lot, one whose clues never leak, one strict reader and one careless fan. It reports how often all three personas land in the band before training, in each round, after training, and for a creator that was told the true rates. The last run is saved in `output/simulation.md`.
 
 ## Code layout
@@ -112,7 +113,7 @@ src/
     puzzleRules.ts Port of check_puzzle.py
   application/     Use cases, depends only on domain and ports
     ports.ts       NewsSource, TextModel, DecisionModel, DocumentStore, Logger
-    creator/       Clue writer, screen, judge, composer, creator agent
+    creator/       Clue writer, screen, closed-book check, judge, composer, creator agent
     player/        Reading list, player agent
     learning/      Round review, miss diagnoser, playbook reflector, learner
     simulation/    Offline learning simulation with sample players
@@ -144,8 +145,8 @@ Failures are typed (`AppError` with a code) and mapped to a process exit code. U
 
 | Role | Model | Why |
 | --- | --- | --- |
-| Creator (clues, playbook) | `gpt-5.4` | Strong writer |
-| Player | `gpt-5.1` | A different model, so the creator is not playing against itself |
-| Judge (typed decisions) | `gpt-5.2` | Short structured judgements |
+| Creator (clues, closed-book check, playbook) | `gpt-5.6-sol` | Strong writer with wide general knowledge, which makes the closed-book check strict |
+| Player | `gpt-4.1` | A different model, so the creator is not playing against itself |
+| Judge (typed decisions) | `gpt-4o` | Short structured judgements |
 
-All calls run at temperature 0 with a fixed seed. The models can be changed in `.env`. The LLM adapter speaks the chat-completions API with strict JSON schemas, so `LLM_PROVIDER=groq` with a `GROQ_API_KEY` also works. The model choice was shaped by quotas: the OpenAI account used here allows 50 requests a day per model, so each role runs on its own model and the player is limited to two looks per persona.
+All calls run at temperature 0 with a fixed seed. The models can be changed in `.env`. The LLM adapter speaks the chat-completions API with strict JSON schemas, so `LLM_PROVIDER=groq` with a `GROQ_API_KEY` also works. The model choice was shaped by quotas: the OpenAI account used here allows 50 requests a day per model, so each role runs on its own model and the player is limited to two looks per persona. The submitted run used the models above; the earlier runs used others, named in each file under `docs/earlier-runs/`.

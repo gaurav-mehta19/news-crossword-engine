@@ -31,7 +31,9 @@ const poolLine = (result: RoundResult): string => {
   );
   const rejected =
     reasons.length > 0 ? `; thrown away by its own checks: ${reasons.join(", ")}` : "";
-  return `${result.pool.usable} usable clues from ${result.pool.drafted} drafts${rejected}`;
+  const { tested, leaked } = result.pool.closedBook;
+  const closedBook = `; closed-book check: the creator answered ${leaked} of ${tested} body-only clues without the article, so those count as hinted, not deep`;
+  return `${result.pool.usable} usable clues from ${result.pool.drafted} drafts${rejected}${closedBook}`;
 };
 
 const entrySection = (entry: ImprovementEntry): string => {

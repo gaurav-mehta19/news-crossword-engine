@@ -12,6 +12,7 @@ export const RoundResultSchema = z.object({
     drafted: z.number().int(),
     usable: z.number().int(),
     rejections: z.record(z.string(), z.number().int()),
+    closedBook: z.object({ tested: z.number().int(), leaked: z.number().int() }),
   }),
   forecast: perPersona(z.number()),
   solved: perPersona(z.number().int()),

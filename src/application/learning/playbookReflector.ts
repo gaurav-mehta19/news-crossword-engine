@@ -22,8 +22,8 @@ const SYSTEM = `You coach the clue writer of a daily news crossword. Three solve
 
 A separate statistical model decides how many words of each topic and kind go into the grid, so never write rules about quantities, balance or which topic gets which kind. Your job is only the clue-writing playbook: standing instructions that make each kind of clue behave as intended.
 - headline clues: any solver who glanced at the headline should get them.
-- hinted clues: a headline-only solver should get them about half the time, helped by crossing letters.
-- deep clues: only a solver who read the article should get them; a headline-only solver should not.
+- deep clues: only a solver who read the article should get them. Before the puzzle is built, the writer's own model tries every body-only clue without the article, seeing just the headline and the first letter. A clue it cannot answer is deep.
+- hinted clues: body-only clues that failed that closed-book check, so a headline-only solver often gets them.
 Look for where a kind misbehaved: a deep clue a headline-only solver solved, a headline clue such a solver missed, any clue a solver who read the article missed, or a wrong guess that fitted the clue just as well.
 
 Hard limits the writer can never break. A draft that breaks one is thrown away before the puzzle is built, so a rule that asks for it destroys clues:
@@ -67,7 +67,7 @@ const writerCheck = (pool: PoolReport): string => {
   const reasons = (Object.entries(pool.rejections) as [RejectionReason, number][]).map(
     ([reason, count]) => `- ${count} thrown away: ${REJECTION_MEANING[reason]}`,
   );
-  return `WRITER CHECK\n${pool.usable} of ${pool.drafted} drafts were usable.\n${reasons.length > 0 ? reasons.join("\n") : "- no draft broke a hard limit"}`;
+  return `WRITER CHECK\n${pool.usable} of ${pool.drafted} drafts were usable.\n${reasons.length > 0 ? reasons.join("\n") : "- no draft broke a hard limit"}\n- closed-book check: ${pool.closedBook.leaked} of ${pool.closedBook.tested} body-only clues could be answered without the article`;
 };
 
 export class PlaybookReflector {

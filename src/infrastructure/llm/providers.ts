@@ -16,7 +16,7 @@ export interface LlmProvider {
 }
 
 export const DEFAULT_MODELS: Record<LlmProviderId, ModelSet> = {
-  openai: { creator: "gpt-5.4", player: "gpt-5.1", judge: "gpt-5.2" },
+  openai: { creator: "gpt-5.6-sol", player: "gpt-4.1", judge: "gpt-4o" },
   groq: {
     creator: "openai/gpt-oss-120b",
     player: "qwen/qwen3.8-27b",

@@ -1,4 +1,5 @@
 import { CandidateJudge } from "../application/creator/candidateJudge";
+import { ClosedBookProbe } from "../application/creator/closedBookProbe";
 import { ClueWriter } from "../application/creator/clueWriter";
 import { CreatorAgent } from "../application/creator/creatorAgent";
 import { PuzzleComposer } from "../application/creator/puzzleComposer";
@@ -45,6 +46,7 @@ export const buildContainer = (config: AppConfig, logger: Logger): Container => 
 
   const creator = new CreatorAgent(
     new ClueWriter(textModel),
+    new ClosedBookProbe(textModel),
     new CandidateJudge(decisionModel),
     new PuzzleComposer(),
     logger,

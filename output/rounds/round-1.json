@@ -2,28 +2,42 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-24",
   "grid": [
-    "#KUSHER##",
-    "####A##I#",
-    "###ALBUMS",
-    "#M##E##P#",
-    "FOREST#E#",
-    "#E###R#R#",
-    "#E###I#I#",
-    "#NAMIBIA#",
-    "#####E#L#"
+    "MAILE#H#A",
+    "I#####A#U",
+    "R##P##L#S",
+    "A#TRIBE#T",
+    "N##E##S#R",
+    "DOUMBE##A",
+    "A##I####L",
+    "###E####I",
+    "###RABABA"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "KUSHER",
-      "clue": "Independent economist saying demand may not recover before 2028 without cuts",
+      "col": 1,
+      "answer": "MAILE",
+      "clue": "Peel Hunt analyst called the offer thin Christmas gruel",
       "topic": "current_affairs",
       "source": {
-        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MIRANDA",
+      "clue": "Hart hosting a half-hour burst of festive nonsense",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
         "published_date": "2026-12-24"
       }
     },
@@ -31,9 +45,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 5,
+      "col": 7,
       "answer": "HALES",
-      "clue": "Batter considering legal challenge to ECB policy",
+      "clue": "Former England batter considering civil action over ECB policy",
       "topic": "sports",
       "source": {
         "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
@@ -44,66 +58,38 @@
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "IMPERIAL",
-      "clue": "Brands group said to have capitulated too cheaply",
+      "row": 1,
+      "col": 9,
+      "answer": "AUSTRALIA",
+      "clue": "Country facing its steepest property downturn in about 40 years",
       "topic": "current_affairs",
       "source": {
-        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
-        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
+      "id": "4D",
+      "direction": "down",
       "row": 3,
       "col": 4,
-      "answer": "ALBUMS",
-      "clue": "The headline ranks the 10 best folk ones of 2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "The 10 best folk albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 2,
-      "answer": "MOEEN",
-      "clue": "Former England all-rounder who lost appeal over ECB block",
+      "answer": "PREMIER",
+      "clue": "Top-flight competition offering 10 weekend talking points",
       "topic": "sports",
       "source": {
-        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "6A",
+      "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "FOREST",
-      "clue": "Rivals held up as model for sane recruitment",
-      "topic": "sports",
-      "source": {
-        "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-        "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 5,
-      "col": 6,
+      "row": 4,
+      "col": 3,
       "answer": "TRIBE",
-      "clue": "Fearless debutant urged to keep his England place if fit",
+      "clue": "Fearless debutant compared with Alastair Cook",
       "topic": "sports",
       "source": {
         "title": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his England place if fit",
@@ -112,16 +98,30 @@
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "NAMIBIA",
-      "clue": "African country visited on the film's expansive canvas",
+      "row": 6,
+      "col": 1,
+      "answer": "DOUMBE",
+      "clue": "Former kickboxing champion who brutally stopped the YouTuber",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "RABABA",
+      "clue": "Eritrean instrumental described as having an energetic itch",
       "topic": "entertainment",
       "source": {
-        "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+        "title": "The 10 best folk albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
         "published_date": "2026-12-24"
       }
     }
@@ -131,118 +131,122 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "DOUMBE"
+        },
+        {
           "word": "2D",
           "guess": "HALES"
         },
         {
+          "word": "4D",
+          "guess": "PREMIER"
+        },
+        {
           "word": "3D",
-          "guess": "IMPERIAL"
-        },
-        {
-          "word": "4A",
-          "guess": "ALBUMS"
-        },
-        {
-          "word": "5D",
-          "guess": "MOEEN"
-        },
-        {
-          "word": "6A",
-          "guess": "FOREST"
-        },
-        {
-          "word": "7D",
-          "guess": "TRIBE"
-        },
-        {
-          "word": "8A",
-          "guess": "NAMIBIA"
+          "guess": "AUSTRALIA"
         },
         {
           "word": "1A",
           "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 7
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "ALBUMS"
+          "word": "3D",
+          "guess": "AUSTRALIA"
         },
         {
-          "word": "5D",
-          "guess": "MOEEN"
+          "word": "4D",
+          "guess": "PREMIER"
         },
         {
-          "word": "6A",
-          "guess": "FOREST"
-        },
-        {
-          "word": "7D",
+          "word": "5A",
           "guess": "TRIBE"
         },
         {
-          "word": "8A",
-          "guess": "NAMIBIA"
+          "word": "6A",
+          "guess": "DOUMBE"
+        },
+        {
+          "word": "7A",
+          "guess": "RABABA"
         },
         {
           "word": "2D",
           "guess": "HALES"
         },
         {
-          "word": "3D",
-          "guess": "IMPERIAL"
+          "word": "1A",
+          "guess": ""
         },
         {
-          "word": "1A",
+          "word": "1D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "3D",
+          "guess": "AUSTRALIA"
+        },
+        {
           "word": "1A",
-          "guess": "KUSHER"
+          "guess": "GRUEL"
+        },
+        {
+          "word": "4D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "DOUMBE"
         },
         {
           "word": "2D",
           "guess": "HALES"
         },
         {
-          "word": "3D",
-          "guess": "IMPERIAL"
+          "word": "1A",
+          "guess": "FEAST"
         },
         {
-          "word": "5D",
-          "guess": "MOEEN"
+          "word": "1D",
+          "guess": ""
         },
         {
-          "word": "6A",
-          "guess": "FOREST"
-        },
-        {
-          "word": "7D",
-          "guess": "TRIBE"
-        },
-        {
-          "word": "4A",
-          "guess": "ALBUMS"
-        },
-        {
-          "word": "8A",
-          "guess": "NAMIBIA"
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ]
 }

@@ -8,3 +8,5 @@ scratch_dev
 output-dev
 run.log
 final.log
+.frozen
+output-next

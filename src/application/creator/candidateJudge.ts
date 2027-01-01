@@ -33,7 +33,10 @@ const MAX_APPEAL = QUESTIONS.appeal.rubric.length - 1;
 export class CandidateJudge {
   constructor(private readonly decisionModel: DecisionModel) {}
 
-  async judge(candidates: readonly Candidate[]): Promise<JudgedCandidate[]> {
+  async judge(
+    candidates: readonly Candidate[],
+    leaked: ReadonlySet<string>,
+  ): Promise<JudgedCandidate[]> {
     const verdicts = await this.decisionModel.decide({
       task: "judge-clues",
       context:
@@ -57,7 +60,7 @@ export class CandidateJudge {
       return [
         {
           ...candidate,
-          clueClass: classifyClue(candidate.answerInHeadline, verdict.guessability),
+          clueClass: classifyClue(candidate.answerInHeadline, leaked.has(candidate.id)),
           guessability: verdict.guessability,
           appeal: verdict.appeal,
           quality: 0.4 + 0.4 * (verdict.appeal / MAX_APPEAL) + 0.2 * verdict.specific,
