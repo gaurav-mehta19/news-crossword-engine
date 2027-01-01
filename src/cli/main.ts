@@ -1,11 +1,15 @@
 import { parseArgs } from "node:util";
+import { OUTPUT_PATHS } from "../application/pipeline/outputPaths";
+import { renderSimulationReport } from "../application/reporting/renderSimulation";
+import { SAMPLE_PLAYERS, simulateLearning } from "../application/simulation/learningSimulation";
 import { loadConfig } from "../infrastructure/config/env";
 import { consoleLogger } from "../infrastructure/logging/consoleLogger";
+import { FileDocumentStore } from "../infrastructure/storage/fileDocumentStore";
 import { addDays, daysEndingOn, type IsoDate, IsoDateSchema, yesterday } from "../shared/dates";
 import { AppError, ExitCode, UsageError } from "../shared/errors";
 import { buildContainer } from "./container";
 
-const COMMANDS = ["all", "train", "final"] as const;
+const COMMANDS = ["all", "train", "final", "simulate"] as const;
 type Command = (typeof COMMANDS)[number];
 
 const TRAINING_ROUNDS = 5;
@@ -15,6 +19,7 @@ const USAGE = `Usage: pnpm start [--final-end YYYY-MM-DD]
   pnpm start   five training rounds, then the three final puzzles
   pnpm train   only the five training rounds
   pnpm final   only the three final puzzles, using the trained creator
+  pnpm simulate  offline check of the learning loop against sample players
   --final-end  last news day of the final run (default: yesterday)`;
 
 interface Invocation {
@@ -46,8 +51,26 @@ const parseInvocation = (argv: readonly string[]): Invocation => {
   return { command, trainingDates, finalDates };
 };
 
+const DEFAULT_OUTPUT_DIR = "output";
+
+const simulate = async (): Promise<void> => {
+  const report = renderSimulationReport(
+    SAMPLE_PLAYERS.map((profile) => {
+      consoleLogger.info("simulating", { player: profile.id });
+      return simulateLearning(profile);
+    }),
+  );
+  const store = new FileDocumentStore(process.env.OUTPUT_DIR ?? DEFAULT_OUTPUT_DIR);
+  await store.writeText(OUTPUT_PATHS.simulation, report);
+  process.stdout.write(`\n${report}`);
+};
+
 const main = async (): Promise<void> => {
   const invocation = parseInvocation(process.argv.slice(2));
+  if (invocation.command === "simulate") {
+    await simulate();
+    return;
+  }
   const container = buildContainer(loadConfig(), consoleLogger);
 
   if (invocation.command !== "final") {

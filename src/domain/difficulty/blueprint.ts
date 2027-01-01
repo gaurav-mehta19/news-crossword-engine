@@ -1,9 +1,15 @@
-import type { PersonaId } from "../personas";
+import { ACCESS_LEVELS, type Access, accessOf, mapPersonas, type PersonaId } from "../personas";
 import { WORD_COUNT } from "../puzzle";
 import { FAN_TOPICS, type FanTopic } from "../topics";
-import type { Beliefs } from "./beliefs";
+import { type Beliefs, solveRate } from "./beliefs";
 import { CLUE_CLASSES, type ClueClass } from "./clueClass";
-import { bandScore, type Forecast, type ForecastWord, forecastPuzzle } from "./forecast";
+import {
+  bandScore,
+  type Forecast,
+  type ForecastWord,
+  solvedDistribution,
+  summarizeDistribution,
+} from "./forecast";
 
 export type CellKey = `${FanTopic}:${ClueClass}`;
 
@@ -28,14 +34,6 @@ export interface RankedBlueprint {
 
 const MIN_WORDS_PER_TOPIC = 2;
 const MAX_WORDS_PER_TOPIC = 4;
-
-const blueprintWords = (counts: readonly number[]): ForecastWord[] =>
-  CELLS.flatMap((cell, index) =>
-    Array.from({ length: counts[index] ?? 0 }, () => ({
-      topic: cell.topic,
-      clueClass: cell.clueClass,
-    })),
-  );
 
 const topicTotals = (counts: readonly number[]): number[] =>
   FAN_TOPICS.map((_, topicIndex) =>
@@ -72,13 +70,74 @@ const UNLIMITED: Record<CellKey, number> = Object.fromEntries(
   CELLS.map((cell) => [cell.key, WORD_COUNT]),
 ) as Record<CellKey, number>;
 
+interface ReaderGroup {
+  readonly key: string;
+  readonly counts: Record<Access, number[]>;
+}
+
+const groupCache = new WeakMap<readonly number[], Record<PersonaId, ReaderGroup>>();
+
+const readerGroups = (counts: readonly number[]): Record<PersonaId, ReaderGroup> => {
+  const known = groupCache.get(counts);
+  if (known) return known;
+  const groups = mapPersonas((persona): ReaderGroup => {
+    const perAccess: Record<Access, number[]> = {
+      fan: CLUE_CLASSES.map(() => 0),
+      outsider: CLUE_CLASSES.map(() => 0),
+    };
+    CELLS.forEach((cell, index) => {
+      const slot = perAccess[accessOf(persona, cell.topic)];
+      const classIndex = index % CLUE_CLASSES.length;
+      slot[classIndex] = (slot[classIndex] ?? 0) + (counts[index] ?? 0);
+    });
+    return {
+      key: `${persona.id}|${perAccess.fan.join(",")}|${perAccess.outsider.join(",")}`,
+      counts: perAccess,
+    };
+  });
+  groupCache.set(counts, groups);
+  return groups;
+};
+
+const forecastCounts = (
+  beliefs: Beliefs,
+  counts: readonly number[],
+  memo: Map<string, Forecast>,
+): Record<PersonaId, Forecast> => {
+  const groups = readerGroups(counts);
+  return mapPersonas((persona) => {
+    const group = groups[persona.id];
+    const known = memo.get(group.key);
+    if (known) return known;
+    const rates = ACCESS_LEVELS.flatMap((access) =>
+      CLUE_CLASSES.flatMap((clueClass, classIndex) =>
+        Array.from({ length: group.counts[access][classIndex] ?? 0 }, () =>
+          solveRate(beliefs, persona.id, access, clueClass),
+        ),
+      ),
+    );
+    const forecast = summarizeDistribution(solvedDistribution(rates, persona.missLimit));
+    memo.set(group.key, forecast);
+    return forecast;
+  });
+};
+
+let unlimitedShapes: number[][] | null = null;
+
+const shapesFor = (availability: Record<CellKey, number>): number[][] => {
+  if (availability !== UNLIMITED) return enumerate(availability);
+  unlimitedShapes ??= enumerate(UNLIMITED);
+  return unlimitedShapes;
+};
+
 export const rankBlueprints = (
   beliefs: Beliefs,
   availability: Record<CellKey, number> = UNLIMITED,
-): RankedBlueprint[] =>
-  enumerate(availability)
+): RankedBlueprint[] => {
+  const memo = new Map<string, Forecast>();
+  return shapesFor(availability)
     .map((counts) => {
-      const forecast = forecastPuzzle(beliefs, blueprintWords(counts));
+      const forecast = forecastCounts(beliefs, counts, memo);
       return {
         blueprint: Object.fromEntries(
           CELLS.map((cell, index) => [cell.key, counts[index] ?? 0]),
@@ -88,6 +147,7 @@ export const rankBlueprints = (
       };
     })
     .sort((a, b) => b.score - a.score);
+};
 
 export const describeBlueprint = (blueprint: Blueprint): string =>
   FAN_TOPICS.map((topic) => {

@@ -42,6 +42,8 @@ Other commands:
 | `pnpm train` | Only the five training rounds |
 | `pnpm final` | Only the three final puzzles, using the saved creator |
 | `pnpm check` | Runs the official `check_puzzle.py` on the three final puzzles |
+| `pnpm check:all` | Runs it on the sample puzzle, the five training puzzles and the final puzzles |
+| `pnpm simulate` | Offline check of the learning loop against five sample players; needs no API key |
 | `pnpm test` | Unit tests plus an offline end-to-end run with fake news and a fake model |
 | `pnpm typecheck` / `pnpm lint` | Static checks |
 
@@ -55,6 +57,7 @@ A full run makes about 100 model calls (at most 48 by the player) and takes 30 t
 | `output/improvement-log.md` | One entry per training round: words solved per persona and what the creator changed |
 | `output/improvement-log.json` | The same log as data |
 | `output/final-report.md` | Summary of the final run |
+| `output/simulation.md` | Result of `pnpm simulate` |
 | `output/creator-state.json` | The trained creator: solve-rate tallies and the clue-writing playbook |
 | `output/rounds/round-N.json` | Each training puzzle in the same format, plus `round-N.insights.json` |
 | `docs/one-page.md` | Key choices, what was rejected, what the creator learned |
@@ -89,6 +92,14 @@ The improvement log records the before and after of each of these.
 
 A learned rule can never override the puzzle format. The clue writer is told that the fixed rules win over any lesson, the reflection step is told the hard limits, and it is shown how many of the last round's drafts its own checks threw away and why, so a lesson that damages the clue pool gets rewritten in the next round. `docs/one-page.md` explains the failed run that led to this.
 
+## Sample cases to check
+
+Three checks run without any API key.
+
+1. **Puzzle format.** `pnpm check:all` runs the official checker on the assignment's sample puzzle and on every puzzle this engine produced.
+2. **Rules and pipeline.** `pnpm test` runs 28 tests: grid layout and numbering, the port of the checker against the sample puzzle and broken variants of it, the referee's give-up rule, clue screening (including a clue that quotes its own headline), the forecast maths, and a full five-round run plus final run on fake news with a fake model whose puzzles must pass the official checker.
+3. **Learning.** `pnpm simulate` plays the real planner and learning rule against five sample players with known, hidden solve rates: one that matches the creator's starting guesses, one that knows a lot, one whose clues never leak, one strict reader and one careless fan. It reports how often all three personas land in the band before training, in each round, after training, and for a creator that was told the true rates. The last run is saved in `output/simulation.md`.
+
 ## Code layout
 
 ```
@@ -104,6 +115,7 @@ src/
     creator/       Clue writer, screen, judge, composer, creator agent
     player/        Reading list, player agent
     learning/      Round review, miss diagnoser, playbook reflector, learner
+    simulation/    Offline learning simulation with sample players
     pipeline/      Round runner, training run, final run
     reporting/     Improvement log and final report
   infrastructure/  Adapters: Guardian, chat-completions LLM, file storage, caches, config

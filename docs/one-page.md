@@ -35,7 +35,9 @@ Yes, within the limits of five rounds.
 | Personas in the 5 to 6 band | 0 of 3 | 3 of 3 | 1 of 3 | 3 of 3 | 2 of 3 |
 | Forecast error, words | 2.0 | 0.45 | 0.86 | 0.57 | 0.84 |
 
-The frozen creator on unseen days scored 6, 6, 7 on `final-1` and 5, 5, 4 on `final-2`; `output/final-report.md` has all three. It is not solved: one persona is still a word out in most puzzles, and round 3 slipped when the creator tried "hinted" clues it had little data on. Earlier runs against other player models were noisier (`docs/earlier-runs/`), so part of this result is the player, not the creator. Answer length and the judge's per-clue guessability are the next features the solve-rate model needs.
+The frozen creator on unseen days scored 6, 6, 7 on `final-1` and 5, 5, 4 on `final-2`; `output/final-report.md` has all three. It is not solved: one persona is still a word out in most puzzles.
+
+That is a ceiling of the design, not bad luck. `pnpm simulate` runs the same planner and learning rule against sample players with known solve rates (`output/simulation.md`). Against a player like this one, which gets a third of "deep" clues without reading the article, training lifts "all three in the band" from 5% of puzzles to about 30%, and a creator told the true rates does no better. When deep clues do not leak, the same loop reaches about 70% after one round. So the next fix is a closed-book check that throws away deep clues the creator's own model can answer without the article, not more tuning of the mix. Earlier runs against other player models were noisier (`docs/earlier-runs/`).
 
 ## Where the player is unlike a real person
 

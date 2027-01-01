@@ -8,43 +8,40 @@ export interface Forecast {
   readonly inBand: number;
 }
 
-const emptyTable = (rows: number, cols: number): number[][] =>
-  Array.from({ length: rows }, () => new Array<number>(cols).fill(0));
-
-const read = (table: readonly number[][], row: number, col: number): number =>
-  table[row]?.[col] ?? 0;
-
-const add = (table: number[][], row: number, col: number, mass: number): void => {
-  const cells = table[row];
-  if (cells) cells[col] = (cells[col] ?? 0) + mass;
-};
-
 export const solvedDistribution = (rates: readonly number[], missLimit: number): number[] => {
   const ordered = [...rates].sort((a, b) => b - a);
   const size = ordered.length + 1;
-  let live = emptyTable(size, missLimit);
-  const halted = emptyTable(size, 1);
-  add(live, 0, 0, 1);
+  let live = new Float64Array(size * missLimit);
+  let next = new Float64Array(size * missLimit);
+  const halted = new Float64Array(size);
+  live[0] = 1;
 
   for (const rate of ordered) {
-    const next = emptyTable(size, missLimit);
-    for (let solved = 0; solved < size; solved += 1) {
+    next.fill(0);
+    for (let solved = 0; solved < size - 1; solved += 1) {
       for (let streak = 0; streak < missLimit; streak += 1) {
-        const mass = read(live, solved, streak);
+        const mass = live[solved * missLimit + streak] as number;
         if (mass === 0) continue;
-        add(next, solved + 1, 0, mass * rate);
-        if (streak + 1 >= missLimit) add(halted, solved, 0, mass * (1 - rate));
-        else add(next, solved, streak + 1, mass * (1 - rate));
+        const hit = (solved + 1) * missLimit;
+        next[hit] = (next[hit] as number) + mass * rate;
+        if (streak + 1 >= missLimit) {
+          halted[solved] = (halted[solved] as number) + mass * (1 - rate);
+        } else {
+          const miss = solved * missLimit + streak + 1;
+          next[miss] = (next[miss] as number) + mass * (1 - rate);
+        }
       }
     }
-    live = next;
+    [live, next] = [next, live];
   }
 
-  return Array.from(
-    { length: size },
-    (_, solved) =>
-      read(halted, solved, 0) + (live[solved] ?? []).reduce((sum, value) => sum + value, 0),
-  );
+  return Array.from({ length: size }, (_, solved) => {
+    let mass = halted[solved] as number;
+    for (let streak = 0; streak < missLimit; streak += 1) {
+      mass += live[solved * missLimit + streak] as number;
+    }
+    return mass;
+  });
 };
 
 export const summarizeDistribution = (distribution: readonly number[]): Forecast => ({
