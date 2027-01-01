@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#W##D#B##",
+    "BACKROOMS",
+    "#N##A#U##",
+    "#DEFIANCE",
+    "#E##N#D##",
+    "#RED##A##",
+    "#E##KORAM",
+    "#R####Y##",
+    "#SONGS###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "WANDERERS",
+      "clue": "Stadium where Bavuma was first out by a short ball in the previous innings",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DRAIN",
+      "clue": "Descriptor of drug impact on national finances in the headline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BOUNDARY",
+      "clue": "Pitch feature whose metal posts were taken down after captain's fall",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BACKROOMS",
+      "clue": "Inventive horror film that began as an online urban legend about strange rooms",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "DEFIANCE",
+      "clue": "South Africa's captain showed this when resisting England's pressure",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "RED",
+      "clue": "Colour of scarves waved by supporters during Gloucester's victory celebration",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "KORAM",
+      "clue": "Professor urging MPs to break silence on drug fallout",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SONGS",
+      "clue": "What this list ranks as the year's top selections",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best songs of 2026 … you might not have heard",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RED"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAIN"
+        },
+        {
+          "word": "5A",
+          "guess": "DEFIANCE"
+        },
+        {
+          "word": "8A",
+          "guess": "SONGS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BACKROOMS"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAIN"
+        },
+        {
+          "word": "5A",
+          "guess": "DEFIANCE"
+        },
+        {
+          "word": "8A",
+          "guess": "SONGS"
+        },
+        {
+          "word": "6A",
+          "guess": "RED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DRAIN"
+        },
+        {
+          "word": "5A",
+          "guess": "DEFIANCE"
+        },
+        {
+          "word": "7A",
+          "guess": "KORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "SONGS"
+        },
+        {
+          "word": "6A",
+          "guess": "RED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

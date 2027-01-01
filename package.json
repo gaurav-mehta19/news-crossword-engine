@@ -1,0 +1,29 @@
+{
+  "name": "crossword-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "start": "tsx src/cli/main.ts all",
+    "train": "tsx src/cli/main.ts train",
+    "final": "tsx src/cli/main.ts final",
+    "check": "python3 check_puzzle.py output/puzzles/final-1.json output/puzzles/final-2.json output/puzzles/final-3.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src tests",
+    "format": "biome check --write src tests",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

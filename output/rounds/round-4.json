@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#W##FLEE#",
+    "#E##R##X#",
+    "HARVESTED",
+    "#K##A##C#",
+    "##D#K##R#",
+    "#BARIC#A#",
+    "##R#S##B#",
+    "##K#HELL#",
+    "#######E#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "WEAK",
+      "clue": "Descriptor of Britain's AI defence measures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Britain’s safeguards against AI attacks are too weak",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "FLEE",
+      "clue": "Afghan-set animation that Neon steered to three Oscar nominations",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "FREAKISH",
+      "clue": "Describing the unusual bat-to-fan incident in South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EXECRABLE",
+      "clue": "Word describing Markram's ill-fated shot that led to his dismissal",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "HARVESTED",
+      "clue": "Party accused of gathering petition signers' details",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+        "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "DARK",
+      "clue": "Descriptor of gloomy outlook over Australian economy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+        "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "BARIC",
+      "clue": "Town devastated by an arms factory explosion mentioned in winner's statement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "HELL",
+      "clue": "Word used in the headline to describe the disastrous party",
+      "topic": "entertainment",
+      "source": {
+        "title": "The party that went wrong: it started at 11am – and no one wanted to be there. Welcome to hell",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FREAKISH"
+        },
+        {
+          "word": "1D",
+          "guess": "WEAK"
+        },
+        {
+          "word": "7A",
+          "guess": "HELL"
+        },
+        {
+          "word": "5D",
+          "guess": "DARK"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FLEE"
+        },
+        {
+          "word": "1D",
+          "guess": "WEAK"
+        },
+        {
+          "word": "2D",
+          "guess": "FREAKISH"
+        },
+        {
+          "word": "7A",
+          "guess": "HELL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "THIN"
+        },
+        {
+          "word": "2D",
+          "guess": "FREAKISH"
+        },
+        {
+          "word": "3D",
+          "guess": "DISMISSED"
+        },
+        {
+          "word": "1D",
+          "guess": "WEAK"
+        },
+        {
+          "word": "5D",
+          "guess": "DARK"
+        },
+        {
+          "word": "6A",
+          "guess": "BARIC"
+        },
+        {
+          "word": "7A",
+          "guess": "HELL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

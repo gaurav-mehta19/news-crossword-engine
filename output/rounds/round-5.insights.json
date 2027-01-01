@@ -1,0 +1,315 @@
+{
+  "insights": {
+    "1A": {
+      "articleId": "politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+      "clueClass": "deep",
+      "guessability": 1,
+      "appeal": 1
+    },
+    "2D": {
+      "articleId": "football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "3D": {
+      "articleId": "music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "4D": {
+      "articleId": "culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "5A": {
+      "articleId": "business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "clueClass": "headline",
+      "guessability": 1,
+      "appeal": 1
+    },
+    "6A": {
+      "articleId": "sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "6D": {
+      "articleId": "music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "7A": {
+      "articleId": "football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    }
+  },
+  "review": {
+    "words": [
+      {
+        "id": "1A",
+        "answer": "WIGAN",
+        "clue": "Metropolitan borough where Ashton-in-Makerfield lies",
+        "topic": "current_affairs",
+        "clueClass": "deep",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "WIGAN"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "WIGAN"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "WIGAN"
+            ]
+          }
+        }
+      },
+      {
+        "id": "2D",
+        "answer": "ARBELOA",
+        "clue": "Surname of Fulham's under-fire manager mentioned in the headline",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "ARBELOA"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "ARBELOA"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "ARBELOA"
+            ]
+          }
+        }
+      },
+      {
+        "id": "3D",
+        "answer": "RECORD",
+        "clue": "What Bing Crosby broke with his US No 1 album",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "RECORD"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "RECORD"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "RECORD"
+            ]
+          }
+        }
+      },
+      {
+        "id": "4D",
+        "answer": "BEST",
+        "clue": "Superlative used to describe the 2026 film list",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "BEST"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "BEST"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "BEST"
+            ]
+          }
+        }
+      },
+      {
+        "id": "5A",
+        "answer": "SCHEME",
+        "clue": "Bayer to resume this giving UK patients early access to cancer drugs",
+        "topic": "current_affairs",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SCHEME"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SCHEME"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "SCHEME"
+            ]
+          }
+        }
+      },
+      {
+        "id": "6A",
+        "answer": "MARATHON",
+        "clue": "Length of Bedingham's innings described as this",
+        "topic": "sports",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "MARATHON"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "6D",
+        "answer": "MELE",
+        "clue": "Hawaiian-style Christmas song included on Crosby's compilation",
+        "topic": "entertainment",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "MELE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              "ALOE"
+            ]
+          }
+        }
+      },
+      {
+        "id": "7A",
+        "answer": "MEDIOCRE",
+        "clue": "Word the coach says the average use when talking about luck",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "MEDIOCRE"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "MEDIOCRE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "MEDIOCRE"
+            ]
+          }
+        }
+      }
+    ],
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "gaveUp": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "bandMiss": 2
+  }
+}

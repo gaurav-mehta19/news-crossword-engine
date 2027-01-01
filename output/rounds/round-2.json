@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###A####C",
+    "GALLAGHER",
+    "H##B####O",
+    "O##U####C",
+    "SPEM##L#K",
+    "T##S##E#E",
+    "#R####A#R",
+    "#BALITSKY",
+    "#C####E##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ALBUMS",
+      "clue": "Category highlighted in list of top releases for the year",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best experimental albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CROCKERY",
+      "clue": "Items stored near high-speed cricket balls in the indoor nets during training",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "GALLAGHER",
+      "clue": "Midfielder signed for £35m from Atlético Madrid, struggling for minutes this season",
+      "topic": "sports",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "GHOST",
+      "clue": "Spectral figure mentioned in title of holiday sitcom review",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SPEM",
+      "clue": "Latin choral work cited as favourite on programme",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "LEASE",
+      "clue": "Word indicating fresh start in title about new host",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "RBC",
+      "clue": "Bank whose analyst said house prices have run out of puff",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BALITSKY",
+      "clue": "Moscow-installed head of Zaporizhzhia who reported drone injury",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GALLAGHER"
+        },
+        {
+          "word": "2D",
+          "guess": "CROCKERY"
+        },
+        {
+          "word": "3D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "5D",
+          "guess": "LEASE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "5D",
+          "guess": "LEASE"
+        },
+        {
+          "word": "4A",
+          "guess": "SPEM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "6D",
+          "guess": "RBC"
+        },
+        {
+          "word": "7A",
+          "guess": "BALITSKY"
+        },
+        {
+          "word": "5D",
+          "guess": "LEASE"
+        },
+        {
+          "word": "4A",
+          "guess": "SUIT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "insights": {
+    "1D": {
+      "articleId": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "2D": {
+      "articleId": "business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1.5
+    },
+    "3D": {
+      "articleId": "sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 2
+    },
+    "4A": {
+      "articleId": "film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "5A": {
+      "articleId": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "6A": {
+      "articleId": "sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "7A": {
+      "articleId": "business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "clueClass": "deep",
+      "guessability": 1,
+      "appeal": 1.5
+    },
+    "8A": {
+      "articleId": "culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1.5
+    }
+  },
+  "review": {
+    "words": [
+      {
+        "id": "1D",
+        "answer": "WANDERERS",
+        "clue": "Stadium where Bavuma was first out by a short ball in the previous innings",
+        "topic": "sports",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "2D",
+        "answer": "DRAIN",
+        "clue": "Descriptor of drug impact on national finances in the headline",
+        "topic": "current_affairs",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "DRAIN"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "DRAIN"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "DRAIN"
+            ]
+          }
+        }
+      },
+      {
+        "id": "3D",
+        "answer": "BOUNDARY",
+        "clue": "Pitch feature whose metal posts were taken down after captain's fall",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "4A",
+        "answer": "BACKROOMS",
+        "clue": "Inventive horror film that began as an online urban legend about strange rooms",
+        "topic": "entertainment",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "BACKROOMS"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "5A",
+        "answer": "DEFIANCE",
+        "clue": "South Africa's captain showed this when resisting England's pressure",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "DEFIANCE"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "DEFIANCE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "DEFIANCE"
+            ]
+          }
+        }
+      },
+      {
+        "id": "6A",
+        "answer": "RED",
+        "clue": "Colour of scarves waved by supporters during Gloucester's victory celebration",
+        "topic": "sports",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "RED"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "RED"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "RED"
+            ]
+          }
+        }
+      },
+      {
+        "id": "7A",
+        "answer": "KORAM",
+        "clue": "Professor urging MPs to break silence on drug fallout",
+        "topic": "current_affairs",
+        "clueClass": "deep",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "unreached",
+            "guesses": []
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "KORAM"
+            ]
+          }
+        }
+      },
+      {
+        "id": "8A",
+        "answer": "SONGS",
+        "clue": "What this list ranks as the year's top selections",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SONGS"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "SONGS"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "SONGS"
+            ]
+          }
+        }
+      }
+    ],
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "gaveUp": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "bandMiss": 1
+  }
+}

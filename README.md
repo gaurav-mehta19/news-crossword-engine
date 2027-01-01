@@ -1,0 +1,139 @@
+# Crossword engine that learns
+
+Two agents. The **creator** turns one day of news into a 9×9 crossword with exactly 8 connected words. The **player** solves it three times, as a sports fan, an entertainment fan and a current affairs fan. After every round the creator reads how the three personas played and updates itself, with no human step in between.
+
+Target: each persona solves 5 or 6 of the 8 words.
+
+## Run it
+
+Requirements: Node.js 22.15 or newer, pnpm, Python 3 (only for the official checker).
+
+```bash
+pnpm install
+```
+
+```bash
+cp .env.example .env
+```
+
+Fill in `.env`:
+
+| Variable | Where to get it |
+| --- | --- |
+| `GUARDIAN_API_KEY` | Free key from https://open-platform.theguardian.com/access/ |
+| `GROQ_API_KEY` | Free key from https://console.groq.com/keys |
+
+One command runs all five training rounds and then the three final puzzles:
+
+```bash
+pnpm start
+```
+
+By default the final run covers the three days ending yesterday and training covers the five days before that. To pin the dates:
+
+```bash
+pnpm start --final-end 2026-12-31
+```
+
+Other commands:
+
+| Command | What it does |
+| --- | --- |
+| `pnpm train` | Only the five training rounds |
+| `pnpm final` | Only the three final puzzles, using the saved creator |
+| `pnpm check` | Runs the official `check_puzzle.py` on the three final puzzles |
+| `pnpm test` | Unit tests plus an offline end-to-end run with fake news and a fake model |
+| `pnpm typecheck` / `pnpm lint` | Static checks |
+
+A full run makes about 100 model calls and takes about 25 minutes on Groq's free tier, because the client waits for the per-minute token budget instead of failing. The free tier also caps each model at 200,000 tokens a day and one full run uses most of the player model's share, so a second run on the same day stops with exit code 75. Run the same command again later and it carries on. Model responses and news are cached in `.cache/`, so an interrupted run resumes where it stopped and a repeated run is identical. Delete `.cache/` to force fresh calls.
+
+## What comes out
+
+| File | Content |
+| --- | --- |
+| `output/puzzles/final-1.json` … `final-3.json` | The three submitted puzzles, with each persona's play |
+| `output/improvement-log.md` | One entry per training round: words solved per persona and what the creator changed |
+| `output/improvement-log.json` | The same log as data |
+| `output/final-report.md` | Summary of the final run |
+| `output/creator-state.json` | The trained creator: solve-rate tallies and the clue-writing playbook |
+| `output/rounds/round-N.json` | Each training puzzle in the same format, plus `round-N.insights.json` |
+| `docs/one-page.md` | Key choices, what was rejected, what the creator learned |
+| `docs/first-run/improvement-log.md` | Log of the first run, which was abandoned; the write-up explains why |
+
+## How the creator works
+
+1. **News.** The Guardian Content API returns that day's articles with full text. Five articles are picked per persona topic (cricket, football and other sport; film, music and celebrity; politics, business and tech) plus four from other sections.
+2. **Clue writing.** One model call per topic drafts three clues per article: one whose answer is printed in the headline, one "hinted" body answer and one "deep" body answer.
+3. **Screening, in code.** A draft is dropped unless the answer is a single word that really appears in the article, is 3 to 9 letters, is not filler, and is not given away by the clue (the same rule `check_puzzle.py` applies).
+4. **Judging.** A typed decision call scores every surviving clue: is it supported by the article, does it point to one answer, how guessable is it for someone who did not read the article, how appealing is the answer. Unsupported or vague clues are dropped; the rest are classed as `headline`, `hinted` or `deep`.
+5. **Planning the mix.** The creator holds a solve-rate estimate for each reader type (read the article or saw only the headline) and clue class. For every possible mix of 8 words it computes each persona's exact chance of landing on 5 or 6, including the persona's miss limit, and ranks the mixes.
+6. **Building the grid.** A backtracking search picks words from the pool to match the best mix and lays them out, crossing only at shared letters and never forming a stray word. The result is re-read with a port of the official checker before it is accepted.
+
+## How the player works
+
+Each persona gets the first 350 words of the five articles on its own topic and only the headlines of everything else. It never receives the grid letters or the answers: the referee (`PlaySession`) holds the answer key and returns only right or wrong, then reveals crossing letters of solved words. A persona answers what it can, most confident first, gets one more look at what is left with the new letters, and finally leaves blanks. An answer that does not fit the squares is never written in, and a reply with nothing that fits is asked for once more. Misses in a row are counted against the persona's limit (3, 4 or 6) and play stops there.
+
+The player model is a different family from the creator model, is stateless and is never changed.
+
+## How the creator improves
+
+After each round, with no human input:
+
+1. **Read the play.** Every word becomes solved, missed or never reached, per persona.
+2. **Diagnose.** A typed decision call labels each miss: fact never read, vague clue, near miss or obscure answer.
+3. **Update solve rates.** Attempted words update a Beta-style tally per persona, reader type and clue class, partially pooled across personas. Words a persona never reached are left out, because giving up says nothing about that clue.
+4. **Rewrite the playbook.** The creator model reads the play log and returns a revised list of at most six clue-writing rules, which are injected into the next round's clue-writing prompt.
+5. **Re-plan.** The next puzzle's word mix is recomputed from the new rates.
+
+The improvement log records the before and after of each of these.
+
+A learned rule can never override the puzzle format. The clue writer is told that the fixed rules win over any lesson, the reflection step is told the hard limits, and it is shown how many of the last round's drafts its own checks threw away and why, so a lesson that damages the clue pool gets rewritten in the next round. `docs/one-page.md` explains the failed run that led to this.
+
+## Code layout
+
+```
+src/
+  domain/          Pure rules, no I/O
+    grid/          Run extraction, numbering, connectivity, layout search
+    play/          Referee: attempts, streaks, revealed letters
+    difficulty/    Solve-rate beliefs, exact forecast, word-mix ranking
+    puzzle.ts      Zod schemas for the puzzle file format
+    puzzleRules.ts Port of check_puzzle.py
+  application/     Use cases, depends only on domain and ports
+    ports.ts       NewsSource, TextModel, DecisionModel, DocumentStore, Logger
+    creator/       Clue writer, screen, judge, composer, creator agent
+    player/        Reading list, player agent
+    learning/      Round review, miss diagnoser, playbook reflector, learner
+    pipeline/      Round runner, training run, final run
+    reporting/     Improvement log and final report
+  infrastructure/  Adapters: Guardian, Groq, file storage, caches, config
+  cli/             Composition root and command line
+tests/             Unit tests and an offline end-to-end test
+```
+
+Every model response is validated against a Zod schema, and the same schema is sent to the model as a strict JSON schema. Decisions go through a small typed `DecisionModel` port with three question types (yes/no probability, rubric score, choice), so the answer type is inferred from the question. The adapter behind it currently asks the LLM; a dedicated decision model can replace it without touching the callers.
+
+## Errors and exit codes
+
+Failures are typed (`AppError` with a code) and mapped to a process exit code. Upstream HTTP statuses are handled explicitly: 401/403 stop with an auth error, 429 waits for `retry-after` (or stops if the daily quota is gone), 408 and 5xx retry with backoff, other 4xx stop as rejected.
+
+| Exit code | Meaning |
+| --- | --- |
+| 0 | Success |
+| 64 | Wrong command-line usage |
+| 65 | Missing or invalid saved state, news or puzzle data |
+| 69 | Upstream service unavailable or returned unusable output |
+| 70 | Could not build a valid puzzle, or an unexpected failure |
+| 75 | Rate limit or quota reached; run again later to resume |
+| 77 | An API key was rejected |
+| 78 | Missing or invalid configuration |
+
+## Models
+
+| Role | Model | Why |
+| --- | --- | --- |
+| Creator (clues, playbook) | `openai/gpt-oss-120b` | Strongest writer available on the key |
+| Player | `qwen/qwen3.8-27b` | A different model family, so the creator cannot lean on shared quirks |
+| Judge (typed decisions) | `openai/gpt-oss-20b` | Short structured judgements; cheap and fast |
+
+All three can be changed in `.env`.

@@ -1,0 +1,103 @@
+{
+  "roundsLearned": 5,
+  "beliefs": {
+    "sports_fan": {
+      "fan": {
+        "headline": {
+          "solved": 9,
+          "missed": 1
+        },
+        "hinted": {
+          "solved": 3,
+          "missed": 1
+        },
+        "deep": {
+          "solved": 0,
+          "missed": 1
+        }
+      },
+      "outsider": {
+        "headline": {
+          "solved": 12,
+          "missed": 2
+        },
+        "hinted": {
+          "solved": 0,
+          "missed": 5
+        },
+        "deep": {
+          "solved": 1,
+          "missed": 2
+        }
+      }
+    },
+    "entertainment_fan": {
+      "fan": {
+        "headline": {
+          "solved": 7,
+          "missed": 1
+        },
+        "hinted": {
+          "solved": 4,
+          "missed": 0
+        },
+        "deep": {
+          "solved": 1,
+          "missed": 0
+        }
+      },
+      "outsider": {
+        "headline": {
+          "solved": 13,
+          "missed": 3
+        },
+        "hinted": {
+          "solved": 0,
+          "missed": 5
+        },
+        "deep": {
+          "solved": 1,
+          "missed": 4
+        }
+      }
+    },
+    "current_affairs_fan": {
+      "fan": {
+        "headline": {
+          "solved": 5,
+          "missed": 1
+        },
+        "hinted": {
+          "solved": 2,
+          "missed": 0
+        },
+        "deep": {
+          "solved": 4,
+          "missed": 0
+        }
+      },
+      "outsider": {
+        "headline": {
+          "solved": 16,
+          "missed": 2
+        },
+        "hinted": {
+          "solved": 0,
+          "missed": 8
+        },
+        "deep": {
+          "solved": 0,
+          "missed": 2
+        }
+      }
+    }
+  },
+  "playbook": [
+    "Choose a distinctive, non‑generic word from the headline as the answer.",
+    "Phrase the headline clue using a recognizable word or phrase from that headline, without using the answer itself.",
+    "Keep every clue to fourteen words or fewer.",
+    "For hinted clues, embed an exact phrase from the headline; the answer must not appear in the headline and crossing letters complete it.",
+    "For deep clues, ensure the answer never appears in the headline and the clue contains no wording that appears in the headline; only article‑body facts should be used.",
+    "Ensure the answer is a single word of three to nine letters that appears somewhere in the article."
+  ]
+}

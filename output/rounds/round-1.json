@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#MAMMA###",
+    "#O#I#####",
+    "#E#R##P#J",
+    "#E#ALTRIA",
+    "#N#N##E#K",
+    "###DOUMBE",
+    "###A##I##",
+    "######E##",
+    "SHELTER##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MAMMA",
+      "clue": "Film series referenced in final season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MOEEN",
+      "clue": "One of the two England internationals who lost an appeal over the APL block",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MIRANDA",
+      "clue": "Host returning in Celebrity Parlour Games",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "PREMIER",
+      "clue": "Word opening the headline about ten things to watch this weekend",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "JAKE",
+      "clue": "First name in the headline about a boxer's career at a crossroads",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "ALTRIA",
+      "clue": "Marlboro parent involved in £40-per-share takeover offer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DOUMBE",
+      "clue": "Former kickboxing champion who knocked out Paul in Dubai",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SHELTER",
+      "clue": "Charity on Reform's anti-party blocklist",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOEEN"
+        },
+        {
+          "word": "2D",
+          "guess": "MIRANDA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAKE"
+        },
+        {
+          "word": "6A",
+          "guess": "DOUMBE"
+        },
+        {
+          "word": "7A",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRUA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MIRANDA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAKE"
+        },
+        {
+          "word": "7A",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "1A",
+          "guess": "MAMMA"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "1D",
+          "guess": "MOEEN"
+        },
+        {
+          "word": "6A",
+          "guess": "DOUMBE"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRUA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOEEN"
+        },
+        {
+          "word": "2D",
+          "guess": "MIRANDA"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "4D",
+          "guess": "JAKE"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "6A",
+          "guess": "DOUMBE"
+        },
+        {
+          "word": "7A",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "1A",
+          "guess": "MUMMY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

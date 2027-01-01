@@ -1,0 +1,311 @@
+{
+  "insights": {
+    "1D": {
+      "articleId": "music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+      "clueClass": "headline",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "2D": {
+      "articleId": "sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+      "clueClass": "hinted",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "3A": {
+      "articleId": "football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "clueClass": "hinted",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "3D": {
+      "articleId": "tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+      "clueClass": "headline",
+      "guessability": 3,
+      "appeal": 1
+    },
+    "4A": {
+      "articleId": "tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "5D": {
+      "articleId": "tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+      "clueClass": "headline",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "6D": {
+      "articleId": "business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    },
+    "7A": {
+      "articleId": "world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "clueClass": "hinted",
+      "guessability": 2,
+      "appeal": 1
+    }
+  },
+  "review": {
+    "words": [
+      {
+        "id": "1D",
+        "answer": "ALBUMS",
+        "clue": "Category highlighted in list of top releases for the year",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "2D",
+        "answer": "CROCKERY",
+        "clue": "Items stored near high-speed cricket balls in the indoor nets during training",
+        "topic": "sports",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "CROCKERY"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "3A",
+        "answer": "GALLAGHER",
+        "clue": "Midfielder signed for £35m from Atlético Madrid, struggling for minutes this season",
+        "topic": "sports",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "GALLAGHER"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          }
+        }
+      },
+      {
+        "id": "3D",
+        "answer": "GHOST",
+        "clue": "Spectral figure mentioned in title of holiday sitcom review",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "GHOST"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "GHOST"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "GHOST"
+            ]
+          }
+        }
+      },
+      {
+        "id": "4A",
+        "answer": "SPEM",
+        "clue": "Latin choral work cited as favourite on programme",
+        "topic": "entertainment",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "SPEM"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              "SUIT"
+            ]
+          }
+        }
+      },
+      {
+        "id": "5D",
+        "answer": "LEASE",
+        "clue": "Word indicating fresh start in title about new host",
+        "topic": "entertainment",
+        "clueClass": "headline",
+        "answerInHeadline": true,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "LEASE"
+            ]
+          },
+          "entertainment_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "LEASE"
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "outsider",
+            "result": "solved",
+            "guesses": [
+              "LEASE"
+            ]
+          }
+        }
+      },
+      {
+        "id": "6D",
+        "answer": "RBC",
+        "clue": "Bank whose analyst said house prices have run out of puff",
+        "topic": "current_affairs",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "missed",
+            "guesses": [
+              ""
+            ]
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "RBC"
+            ]
+          }
+        }
+      },
+      {
+        "id": "7A",
+        "answer": "BALITSKY",
+        "clue": "Moscow-installed head of Zaporizhzhia who reported drone injury",
+        "topic": "current_affairs",
+        "clueClass": "hinted",
+        "answerInHeadline": false,
+        "outcomes": {
+          "sports_fan": {
+            "access": "outsider",
+            "result": "unreached",
+            "guesses": []
+          },
+          "entertainment_fan": {
+            "access": "outsider",
+            "result": "unreached",
+            "guesses": []
+          },
+          "current_affairs_fan": {
+            "access": "fan",
+            "result": "solved",
+            "guesses": [
+              "BALITSKY"
+            ]
+          }
+        }
+      }
+    ],
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+    },
+    "gaveUp": {
+      "sports_fan": true,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "bandMiss": 4
+  }
+}
